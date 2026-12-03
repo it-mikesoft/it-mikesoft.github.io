@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vino Berlina · Nebbiolo di Maroggia</title>
+<meta name="description" content="Vino Berlina: Nebbiolo in purezza dai terrazzamenti di Maroggia, Valtellina. Fatto in casa da Mondora.">
+<meta property="og:title" content="Vino Berlina">
+<meta property="og:description" content="Nebbiolo · Maroggia · Riserva. Senti l’odore della terra d’estate.">
+<meta property="og:image" content="https://it-mikesoft.github.io/berlina/etichetta-fronte.jpg">
+<meta property="og:url" content="https://it-mikesoft.github.io/berlina/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f6efdf">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --carta: #f6efdf;
+    --carta-2: #efe4cc;
+    --inchiostro: #4a2e1a;
+    --testo: #3b2a1e;
+    --tenue: #7a6450;
+    --vite: #7d8a5a;
+    --sole: #d9a441;
+    --filo: #cdbb97;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    background: var(--carta);
+    background-image: linear-gradient(180deg, #fbf6ea 0, var(--carta) 900px, var(--carta-2) 100%);
+    color: var(--testo);
+    font-family: "EB Garamond", Georgia, serif;
+    font-size: 1.15rem;
+    line-height: 1.65;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 0 16px 4rem; }
+  .eyebrow {
+    text-align: center; letter-spacing: .28em; text-transform: uppercase;
+    font-size: .78rem; color: var(--tenue); padding-top: 2.2rem;
+  }
+  h1 {
+    font-family: "Cormorant Garamond", Georgia, serif; font-weight: 500;
+    font-size: clamp(3rem, 11vw, 5.2rem); line-height: 1; text-align: center;
+    color: var(--inchiostro); margin: .6rem 0 .4rem;
+  }
+  .vitigno {
+    text-align: center; font-size: clamp(1.1rem, 4vw, 1.35rem); color: var(--inchiostro);
+    letter-spacing: .04em;
+  }
+  .ornamento {
+    display: block; margin: 1.4rem auto; width: 180px; height: 18px; color: var(--vite);
+  }
+  .etichetta {
+    margin: 1.6rem auto 0; max-width: 620px;
+    border-radius: 6px; overflow: hidden;
+    box-shadow: 0 1px 2px rgba(74,46,26,.08), 0 18px 40px -18px rgba(74,46,26,.35);
+  }
+  .etichetta img { display: block; width: 100%; height: auto; }
+  .motto {
+    font-family: "Cormorant Garamond", Georgia, serif; font-style: italic;
+    font-size: clamp(1.45rem, 5vw, 1.9rem); text-align: center; color: var(--inchiostro);
+    margin: 2.2rem 0 .4rem;
+  }
+  section { margin-top: 3rem; }
+  h2 {
+    font-family: "Cormorant Garamond", Georgia, serif; font-weight: 500;
+    font-size: 1.9rem; color: var(--inchiostro); text-align: center; margin-bottom: 1rem;
+  }
+  .racconto p { max-width: 34em; margin: 0 auto 1rem; text-align: center; }
+  .scheda {
+    background: rgba(255,252,244,.7); border: 1px solid var(--filo); border-radius: 8px;
+    padding: 1.4rem 1.2rem; max-width: 560px; margin: 0 auto;
+  }
+  .scheda dl { display: grid; grid-template-columns: max-content 1fr; gap: .55rem 1.2rem; }
+  .scheda dt { color: var(--tenue); font-size: .95rem; letter-spacing: .06em; text-transform: uppercase; padding-top: .15rem; }
+  .scheda dd { color: var(--testo); }
+  .nota { text-align: center; font-style: italic; color: var(--tenue); margin-top: 1rem; font-size: 1rem; }
+  .retro { max-width: 520px; }
+  .qr { text-align: center; }
+  .qr img {
+    width: 200px; height: 200px; background: #fbf6ea; padding: 8px; border-radius: 8px;
+    border: 1px solid var(--filo);
+  }
+  .qr p { color: var(--tenue); font-size: 1rem; margin-top: .6rem; }
+  .qr a { color: var(--inchiostro); }
+  footer {
+    text-align: center; color: var(--tenue); font-size: .95rem; margin-top: 3.5rem;
+    padding-top: 1.4rem; border-top: 1px solid var(--filo);
+  }
+  footer .bevi { font-size: .85rem; margin-top: .4rem; }
+  @media (max-width: 480px) {
+    body { font-size: 1.07rem; }
+    .scheda dl { grid-template-columns: 1fr; gap: .1rem; }
+    .scheda dd { margin-bottom: .6rem; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <p class="eyebrow">Valtellina · Pedemonte</p>
+  <h1>Vino Berlina</h1>
+  <p class="vitigno">Nebbiolo · Maroggia · Riserva</p>
+
+  <figure class="etichetta">
+    <img src="etichetta-fronte.jpg" width="1400" height="1400"
+         alt="Etichetta frontale di Vino Berlina: montagne, vigneti a terrazze, il sole e un padre che tiene per mano un bambino, avvolti da onde color vino.">
+  </figure>
+
+  <p class="motto">Senti l’odore della terra d’estate</p>
+
+  <svg class="ornamento" viewBox="0 0 180 18" aria-hidden="true">
+    <path d="M2 9 H72 M108 9 H178" stroke="currentColor" stroke-width="1" fill="none"/>
+    <path d="M90 2 C84 6 80 9 76 9 C80 9 84 12 90 16 C96 12 100 9 104 9 C100 9 96 6 90 2 Z" fill="currentColor" opacity=".75"/>
+  </svg>
+
+  <section class="racconto">
+    <h2>La vigna</h2>
+    <p>Nato sui terrazzamenti ripidi di Maroggia, esposti a sud, dove il sole scalda la terra
+       e le piogge estive portano l’odore della valle.</p>
+    <p>Nebbiolo in purezza. Note minerali, frutti rossi e ciliegia selvatica.</p>
+  </section>
+
+  <section>
+    <h2>Scheda</h2>
+    <div class="scheda">
+      <dl>
+        <dt>Vitigno</dt><dd>Nebbiolo in purezza</dd>
+        <dt>Vigna</dt><dd>Terrazzamenti di Maroggia, esposti a sud</dd>
+        <dt>Zona</dt><dd>Valtellina · Pedemonte</dd>
+        <dt>Tipologia</dt><dd>Riserva</dd>
+        <dt>Al naso</dt><dd>Note minerali, frutti rossi, ciliegia selvatica</dd>
+        <dt>In cantina</dt><dd>Lieviti indigeni, fermentazione spontanea</dd>
+        <dt>Solfiti</dt><dd>Nessun solfito aggiunto. Contiene solfiti naturali.</dd>
+        <dt>Altro</dt><dd>Vegano</dd>
+        <dt>Bottiglia</dt><dd>12,5% vol · 0,75 L</dd>
+      </dl>
+    </div>
+    <p class="nota">Fatto in casa da Mondora.</p>
+  </section>
+
+  <section>
+    <h2>L’etichetta sul retro</h2>
+    <figure class="etichetta retro">
+      <img src="etichetta-retro.jpg" width="1400" height="1400" loading="lazy"
+           alt="Retro dell’etichetta di Vino Berlina con il testo della scheda, tralci di vite, un grappolo e fiori rosa.">
+    </figure>
+  </section>
+
+  <section class="qr">
+    <h2>Passaparola</h2>
+    <img src="qr-berlina.png" width="200" height="200" alt="QR code che apre questa pagina">
+    <p>Inquadra per aprire questa pagina<br>
+       <a href="https://it-mikesoft.github.io/berlina/">it-mikesoft.github.io/berlina</a></p>
+  </section>
+
+  <footer>
+    <p>Vino Berlina · fatto in casa da Mondora · Valtellina</p>
+    <p class="bevi">Bevi responsabilmente.</p>
+  </footer>
+</main>
+</body>
+</html>
