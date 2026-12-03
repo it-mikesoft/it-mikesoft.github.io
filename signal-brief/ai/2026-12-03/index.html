@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="it"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Il calcolo come bene di bilancio · Signal.AI</title>
+<meta property="og:title" content="Il calcolo come bene di bilancio · Signal.AI"><meta property="og:type" content="article"><meta property="og:description" content="Amodei si quota per comprare potenza di calcolo, Srinivas rinuncia ai data center, l'India e la Nigeria costruiscono il proprio suolo digitale. Chi possiede il calcolo decide la frontiera."><meta property="og:url" content="https://it-mikesoft.github.io/signal-brief/ai/2026-12-03/"><meta property="og:audio" content="https://op3.dev/e/media.casamon.dev/ai/podcast/episodes/2026-12-03.mp3"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "PodcastEpisode", "name": "Il calcolo come bene di bilancio", "datePublished": "2026-12-03", "url": "https://it-mikesoft.github.io/signal-brief/ai/2026-12-03/", "description": "Amodei si quota per comprare potenza di calcolo, Srinivas rinuncia ai data center, l'India e la Nigeria costruiscono il proprio suolo digitale. Chi possiede il calcolo decide la frontiera.", "inLanguage": "it", "associatedMedia": {"@type": "MediaObject", "contentUrl": "https://op3.dev/e/media.casamon.dev/ai/podcast/episodes/2026-12-03.mp3"}, "partOfSeries": {"@type": "PodcastSeries", "name": "Signal.AI", "url": "https://it-mikesoft.github.io/signal-brief/ai/"}}</script>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+    background:#faf8f4; color:#1a1a1a; padding:2rem 10px; max-width:none; margin:0 auto; line-height:1.6; }
+  a { color:#2563eb; }
+  .back { display:inline-block; margin-bottom:1.5rem; font-size:.8rem; font-family:monospace; text-decoration:none; }
+  .videos { display:flex; gap:1rem; flex-wrap:wrap; margin:1.2rem 0; }
+  .videos figure { margin:0; flex:1; min-width:260px; }
+  .videos .v2 { flex:0 1 240px; }
+  .videos video { width:100%; border-radius:12px; background:#000; }
+  .videos .v2 video { aspect-ratio:9/16; max-height:420px; }
+  .videos figcaption { font-size:.75rem; color:#888; text-align:center; margin-top:.3rem; }
+  .vlink { display:flex; gap:.3rem; margin-top:.35rem; }
+  .vlink input { flex:1; min-width:0; font-size:.68rem; font-family:monospace; padding:.3rem .4rem;
+    border:1px solid #e2ddd6; border-radius:6px; background:#fff; color:#6b7280; }
+  .vlink button { font-size:.68rem; padding:.3rem .6rem; border:0; border-radius:6px;
+    background:#2563eb; color:#fff; cursor:pointer; font-weight:600; }
+  .wk { font-size:1rem; margin:1.4rem 0 .4rem; }
+  details.wkacc { border:1px solid #e5e7eb33; border-radius:10px; margin:.6rem 0; padding:.1rem .8rem .4rem; }
+  details.wkacc summary { cursor:pointer; font-weight:600; padding:.5rem 0; font-size:.9rem; }
+  .back:hover { text-decoration:underline; }
+  header h1 { font-family:Georgia,serif; font-size:1.7rem; font-weight:600; }
+  header h1 span { color:#2563eb; }
+  .tagline { color:#6b7280; font-size:.85rem; margin-top:.3rem; margin-bottom:1.5rem; }
+  ul.eps { list-style:none; display:flex; flex-direction:column; gap:.5rem; }
+  .subscribe { display:inline-flex; align-items:center; gap:.5rem; margin-bottom:1.2rem;
+    padding:.45rem .9rem; background:#2563eb; color:#fff; border-radius:20px;
+    text-decoration:none; font-size:.8rem; font-weight:600; }
+  .subscribe:hover { opacity:.85; color:#fff; }
+  .ep { display:flex; align-items:center; gap:.8rem; padding:.8rem 1rem; background:#fff;
+    border:1px solid #e2ddd6; border-radius:8px; text-decoration:none; color:inherit; transition:box-shadow .12s; }
+  .ep:hover { box-shadow:0 2px 8px rgba(0,0,0,.07); }
+  .ep-play { width:32px; height:32px; border-radius:50%; background:#f3f4f6; display:flex;
+    align-items:center; justify-content:center; font-size:12px; flex-shrink:0; }
+  .ep-title { font-size:.9rem; font-weight:500; }
+  .ep-meta { font-size:.72rem; color:#9ca3af; font-family:monospace; margin-top:.15rem; }
+  audio { width:100%; margin:1rem 0 1.5rem; }
+  .rawmd { margin:-.5rem 0 1.5rem; }
+  .rawmd a { font-size:.8rem; font-family:monospace; color:inherit; opacity:.65; }
+  .desc { color:#374151; font-size:.95rem; margin-bottom:1.5rem; }
+  section { margin:2rem 0; }
+  section h2 { font-family:Georgia,serif; font-size:1.1rem; border-bottom:1px solid #e2ddd6;
+    padding-bottom:.3rem; margin-bottom:.8rem; }
+  .synthesis p { margin:.7rem 0; }
+  .tension { background:#fff; border:1px solid #e2ddd6; border-left:3px solid #2563eb;
+    border-radius:6px; padding:.7rem .9rem; margin:.5rem 0; font-size:.9rem; }
+  .tension .axis { font-weight:600; margin-bottom:.3rem; }
+  .tension .side { color:#6b7280; font-size:.85rem; }
+  .proj { font-size:.9rem; margin:.4rem 0; }
+  .proj .pname { font-weight:600; }
+  .proj .pnew { background:#16a34a; color:#fff; font-size:.65rem; font-weight:700;
+    padding:.1rem .35rem; border-radius:4px; text-transform:uppercase; vertical-align:middle; }
+  .fonte { font-size:.85rem; margin:.5rem 0; }
+  .fonte .who { font-weight:600; }
+  .fonte a { display:block; margin-left:.5rem; color:#6b7280; }
+  .transcript-body p { margin:.7rem 0; line-height:1.7; }
+  .transcript-body .chapter hr { border:none; border-top:1px solid #e2ddd6; margin:1.5rem 0; }
+  .transcript-body .podcast-episode-desc { color:#6b7280; font-style:italic; }
+  .signal-card { background:#fff; border:1px solid #e2ddd6; border-left:3px solid #2563eb;
+    border-radius:6px; padding:.7rem .9rem; margin:.5rem 0; }
+  .signal-theme { font-size:.75rem; font-weight:700; text-transform:uppercase;
+    letter-spacing:.05em; margin-bottom:.3rem; }
+  .signal-text { font-size:.85rem; color:#374151; line-height:1.5; }
+  .creator-footer { margin-top:3rem; padding-top:1.5rem; border-top:1px solid #e2ddd6;
+    display:flex; align-items:center; gap:.9rem; }
+  .creator-footer img { width:40px; height:40px; border-radius:50%; object-fit:cover; flex-shrink:0; }
+  .creator-legal { font-size:.78rem; margin-top:.15rem; }
+  .creator-legal a { color:inherit; }
+  .creator-meta { display:flex; flex-direction:column; gap:.15rem; }
+  .creator-name { font-size:.85rem; font-weight:600; color:#1a1a1a; }
+  .creator-tagline { font-size:.75rem; color:#6b7280; }
+  .creator-email { font-size:.75rem; }
+  .creator-ai { font-size:.72rem; color:#8a7f6d; max-width:46ch; line-height:1.45; }
+  .sostieni { margin-top:2.5rem; padding:1.2rem 1.4rem; border-radius:14px;
+    background:#f7f4ef; border:1px solid #e2ddd6; }
+  .sostieni h3 { margin:0 0 .3rem; font-size:1rem; }
+  .sostieni p { margin:0 0 .9rem; font-size:.88rem; color:#6b6257; line-height:1.55; }
+  .sostieni-atti { display:flex; gap:.8rem; align-items:center; flex-wrap:wrap; }
+  .sostieni-btn { display:inline-block; padding:.55rem 1.1rem; border-radius:10px;
+    background:#2563eb; color:#fff; text-decoration:none; font-weight:700; font-size:.88rem; }
+  .sostieni-alt { font-size:.85rem; color:#6b6257; text-decoration:none; }
+  .sostieni-alt:hover { text-decoration:underline; }
+  .tutele { margin-top:2rem; padding-top:1.2rem; border-top:1px solid #e2ddd6;
+    font-size:.72rem; color:#8a7f6d; line-height:1.5; }
+  .tutele h3 { font-size:.75rem; color:#6b7280; text-transform:uppercase;
+    letter-spacing:.05em; margin-bottom:.5rem; font-weight:600; }
+  .tutele p { margin:.45rem 0; }
+  .tutele strong { color:#5a5348; font-weight:600; }
+  .tutele a { color:inherit; text-decoration:underline; }
+  .creator-email a { color:#9ca3af; text-decoration:none; }
+  .creator-email a:hover { color:#1a1a1a; }
+  /* disegno 2026-08-07: mesi a pagine, facce, player modale, trascrizione
+     richiudibile — la pagina episodio è un prodotto, non un sottoprodotto */
+  .hrow { display:flex; align-items:center; justify-content:space-between; gap:1rem; }
+  .hrow .subscribe { margin-bottom:0; flex-shrink:0; }
+  .months { font-size:.78rem; font-family:monospace; margin:.4rem 0 1rem; color:#9ca3af; }
+  .months a { text-decoration:none; } .months b { color:inherit; }
+  .ep-faces { display:flex; margin-left:auto; flex-shrink:0; }
+  .ep-faces img { width:26px; height:26px; border-radius:50%; object-fit:cover;
+    border:2px solid #fff; margin-left:-8px; background:#eee; }
+  /* tutti i citati sul desktop; su mobile la leggibilità vince: max 3 */
+  @media (max-width:600px) { .ep-faces img:nth-child(n+4) { display:none; } }
+  .ep-listen { width:32px; height:32px; border-radius:50%; background:#f3f4f6; border:0;
+    display:flex; align-items:center; justify-content:center; font-size:12px;
+    flex-shrink:0; cursor:pointer; color:inherit; }
+  .ep-listen.on { background:#2563eb; color:#fff; }
+  .face-inline { width:1.15em; height:1.15em; border-radius:50%; object-fit:cover;
+    vertical-align:-.18em; margin-right:.25em; }
+  /* SEMPRE sulla stessa riga (2026-08-09): su schermi stretti le miniature
+     si riducono, e se non basta il reel sparisce — mai l'andata a capo */
+  .vthumbs { display:flex; gap:.8rem; flex-wrap:nowrap; margin:1.2rem 0; align-items:flex-start; }
+  .vthumb { position:relative; cursor:pointer; border:0; padding:0; background:none;
+    border-radius:12px; overflow:hidden; }
+  /* stessa ALTEZZA per video e reel: il 9:16 si stringe, non svetta */
+  .vthumb video { height:150px; width:auto; display:block; border-radius:12px; background:#000; }
+  @media (max-width:520px) { .vthumb video { height:118px; } }
+  /* quando nemmeno ridotte ci stanno: via le miniature, due BOTTONI in
+     riga che aprono il player (2026-08-09) */
+  .vbtns { display:none; gap:.6rem; margin:1.2rem 0; }
+  .vbtns button { flex:1; padding:.6rem .4rem; border:0; border-radius:10px;
+    background:#2563eb; color:#fff; font-weight:700; font-size:.85rem;
+    cursor:pointer; font-family:inherit; }
+  @media (max-width:420px) { .vthumbs { display:none; } .vbtns { display:flex; } }
+  .vthumb .vlabel { position:absolute; left:0; right:0; bottom:0; padding:.9rem .5rem .35rem;
+    background:linear-gradient(transparent, rgba(0,0,0,.75)); color:#fff; font-size:.7rem; }
+  .vthumb::after { content:"▶"; position:absolute; top:50%; left:50%; transform:translate(-50%,-50%);
+    color:#fff; font-size:1.6rem; text-shadow:0 1px 6px rgba(0,0,0,.8); }
+  /* margin:auto ESPLICITO: il reset globale * {margin:0} annullava la
+     centratura nativa del dialog e il player si apriva in alto a sinistra */
+  dialog.vplayer { border:0; padding:0; background:transparent; max-width:92vw;
+    margin:auto; position:fixed; inset:0; }
+  dialog.vplayer::backdrop { background:rgba(0,0,0,.85); }
+  dialog.vplayer video { max-width:92vw; max-height:86vh; border-radius:14px; background:#000; }
+  dialog.vplayer .vplayer-barra { display:flex; justify-content:flex-end; align-items:center;
+    gap:.5rem; margin-bottom:.5rem; }
+  /* 2.75rem e' il bersaglio minimo per il dito: la ✕ da sola sarebbe 20px. */
+  dialog.vplayer .vplayer-barra button { font:inherit; font-size:.9rem; color:#fff;
+    background:rgba(255,255,255,.14); border:1px solid rgba(255,255,255,.28);
+    border-radius:999px; padding:.45rem .9rem; cursor:pointer;
+    min-height:2.75rem; min-width:2.75rem; }
+  dialog.vplayer .vplayer-barra button:hover { background:rgba(255,255,255,.24); }
+  dialog.vplayer .vplayer-chiudi { font-size:1.1rem; line-height:1; }
+  details.tr { border:1px solid #e2ddd6; border-radius:10px; padding:.2rem .9rem .6rem; }
+  details.tr summary { cursor:pointer; font-weight:600; padding:.55rem 0; }
+  .tr-copy { font-size:.72rem; padding:.3rem .7rem; border:0; border-radius:6px;
+    background:#2563eb; color:#fff; cursor:pointer; font-weight:600; margin:.3rem 0 .5rem; }
+  .epnav { display:flex; justify-content:space-between; gap:1rem; margin:2rem 0 0;
+    font-size:.82rem; font-family:monospace; }
+  .epnav a { text-decoration:none; }
+  /* Header + tab bar (spec-016, Task 5): stessa forma di
+     public/console/podcast-render.css, riusando i nomi classe dove
+     combaciano — solo la meccanica tab/pannello è nuova qui. */
+  .episode-header .date-line { font-size:.72rem; font-family:monospace; color:#9ca3af;
+    text-transform:uppercase; letter-spacing:.08em; margin-bottom:.3rem; }
+  .ep-header-block { margin-bottom:.5rem; }
+  .ep-header-faces { margin:.6rem 0; }
+  .ep-header-faces .ep-faces { margin-left:0; }
+  .tabs { display:flex; gap:.25rem; border-bottom:1px solid #e2ddd6; margin:1.5rem 0; flex-wrap:wrap; }
+  .tab { font-family:monospace; font-size:.72rem; text-transform:uppercase; letter-spacing:.08em;
+    padding:.6rem .9rem; background:transparent; border:0; border-bottom:2px solid transparent;
+    color:#9ca3af; cursor:pointer; }
+  .tab[aria-selected="true"] { color:#1a1a1a; border-bottom-color:#2563eb; }
+  .tab-panel { display:block; }
+  .tab-panel[hidden] { display:none !important; }
+  /* Fallback dei pannelli senza dati (episodi storici senza un sidecar) —
+     porta di public/console/podcast-render.css:304-309, sui token pubblici. */
+  /* Header episodio a due colonne: barra tab e pannello nel primo schermo
+     (stesse regole del modulo condiviso, richiesta 2026-08-10). */
+  .ep-header-block { display:grid; grid-template-columns:minmax(0,1fr) 340px;
+    grid-template-rows:repeat(4,min-content); gap:.3rem 1.6rem;
+    align-items:start; margin-bottom:.5rem; }
+  .ep-header-block > [data-sb="data"] { grid-column:1; margin:0; }
+  .ep-header-block > [data-sb="titolo"] { grid-column:1; margin:.1rem 0; }
+  .ep-header-block > [data-sb="player"] { grid-column:1; }
+  .ep-header-block > [data-sb="nav"] { grid-column:1; }
+  .ep-header-block > [data-sb="facce"] { grid-column:2; grid-row:1; }
+  .ep-header-block > [data-sb="video"] { grid-column:2; grid-row:2/5;
+    display:flex; gap:.5rem; flex-wrap:wrap; }
+  .ep-header-block [data-sb="facce"] img { width:26px; height:26px; }
+  .ep-header-block [data-sb="video"] video { max-height:96px; width:auto; }
+  .ep-header-block audio { height:36px; width:100%; }
+  .tabs { position:sticky; top:0; z-index:5; background:#fff;
+    padding:.4rem 0; border-bottom:1px solid #e5e7eb; }
+  @media (max-width:760px) {
+    .ep-header-block { grid-template-columns:1fr; }
+    .ep-header-block > [data-sb="facce"],
+    .ep-header-block > [data-sb="video"] { grid-column:1; grid-row:auto; }
+  }
+  .state-note { padding:2rem 1rem; text-align:center; color:#9ca3af;
+    font-family:monospace; font-size:.85rem; }
+  @media (prefers-color-scheme:dark) {
+    body { background:#1f1d18; color:#e5e5e5; }
+    .ep, .tension, .signal-card { background:#2a2823; border-color:#3a352d; }
+    .ep-play { background:#3a352d; } .desc { color:#d4d4d4; }
+    .signal-text { color:#d4d4d4; }
+    .episode-header .date-line { color:#9ca3af; }
+    .tabs { border-color:#3a352d; }
+    .tab[aria-selected="true"] { color:#f5f5f5; }
+    .state-note { color:#9ca3af; }
+    .creator-footer { border-color:#3a352d; }
+    .creator-name { color:#f5f5f5; }
+    .creator-tagline, .creator-email a { color:#9ca3af; }
+    .creator-ai { color:#9a8f7d; }
+    .vlink input { background:#1c1a17; border-color:#3a352d; color:#9ca3af; }
+    .tutele { border-color:#3a352d; color:#9a8f7d; }
+    .tutele h3 { color:#a9a9a9; } .tutele strong { color:#d4d4d4; }
+    .ep-listen { background:#3a352d; }
+    .ep-faces img { border-color:#2a2823; background:#3a352d; }
+    details.tr { border-color:#3a352d; }
+  }
+</style></head><body>
+<a class="back back-link" href="/signal-brief/ai/">← Signal.AI</a><div class="ep-header-block"><header class="episode-header"><div class="date-line" data-sb="data">2026-12-03</div><h1 data-sb="titolo">Il calcolo come bene di bilancio</h1><span class="tono" data-sb="tono" title=""></span><div class="desc">Amodei si quota per comprare potenza di calcolo, Srinivas rinuncia ai data center, l'India e la Nigeria costruiscono il proprio suolo digitale. Chi possiede il calcolo decide la frontiera.</div><div class="tagline">Digital Intelligence Podcast</div></header><audio controls preload="none" data-sb="player" src="https://op3.dev/e/media.casamon.dev/ai/podcast/episodes/2026-12-03.mp3"></audio><nav class="epnav" data-sb="nav"><a href="/signal-brief/ai/2026-12-02/">← 2026-12-02</a><span style="flex:1"></span></nav><div class="ep-header-faces" data-sb="facce"><span class="ep-faces"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/aravind-srinivas.jpg" alt="" title="Aravind Srinivas"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/manual-vivek-raghavan.jpg" alt="" title="Vivek Raghavan"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/simon-willison.jpg" alt="" title="Simon Willison"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/patrick-collison.jpg" alt="" title="Patrick Collison"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/ilya-sutskever.jpg" alt="" title="Ilya Sutskever"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/dario-amodei.jpg" alt="" title="Dario Amodei"><img loading="lazy" src="https://media.casamon.dev/avatars/gen/liang-wenfeng.png" alt="" title="Liang Wenfeng"><img loading="lazy" src="https://media.casamon.dev/avatars/gen/bosun-tijani.png" alt="" title="Bosun Tijani"><img loading="lazy" src="https://media.casamon.dev/avatars/gen/david-ha.png" alt="" title="David Ha"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/yann-lecun.jpg" alt="" title="Yann LeCun"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/fei-fei-li.jpg" alt="" title="Fei-Fei Li"><img loading="lazy" src="https://media.casamon.dev/avatars/gen/dan-lahav.png" alt="" title="Dan Lahav"></span></div><div class="ep-header-video" data-sb="video"></div></div>
+<div class="tabs-block"><div class="tabs" role="tablist" id="sbTabs"><button class="tab" type="button" role="tab" data-tab="sintesi" aria-selected="true" onclick="sbTab('sintesi')">Sintesi</button><button class="tab" type="button" role="tab" data-tab="testo" aria-selected="false" onclick="sbTab('testo')">Testo</button><button class="tab" type="button" role="tab" data-tab="comparazione" aria-selected="false" onclick="sbTab('comparazione')">Comparazione</button><button class="tab" type="button" role="tab" data-tab="segnali" aria-selected="false" onclick="sbTab('segnali')">Segnali</button><button class="tab" type="button" role="tab" data-tab="fonti" aria-selected="false" onclick="sbTab('fonti')">Fonti</button></div>
+<div class="tab-panel panel" data-sb-panel="sintesi"><div class="synthesis"><p>Il tema che tiene insieme queste voci non è l'intelligenza, ma il calcolo: chi lo possiede, chi lo paga, chi lo controlla.</p>
+<p>Partiamo da chi deve finanziarlo. <strong><a href="#" class="face-link" onclick="vaiFonte(event, 'Dario Amodei')" title="Fonti di Dario Amodei"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/dario-amodei.jpg" alt=""></a>Dario Amodei</strong> spiega la quotazione di Anthropic come un cuscinetto tra il "mondo a poca compute" e quello a molta: <a href="https://dealroom.co/news/talk-mNIYbP3LRpM-amodei-tells-dimon-anthropic-is-going-public-for-a-compute-cash-buffer-a/" target="_blank" rel="noopener">l'IPO serve a comprare capacità con due anni di anticipo</a>. È un'ammissione importante: la frontiera non si decide più nei laboratori, ma nei bilanci. Chi non ha quel capitale cerca scorciatoie. <strong><a href="#" class="face-link" onclick="vaiFonte(event, 'Aravind Srinivas')" title="Fonti di Aravind Srinivas"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/aravind-srinivas.jpg" alt=""></a>Aravind Srinivas</strong> rinuncia ai data center e fa post-training su modelli aperti per <a href="https://singjupost.com/perplexitys-aravind-srinivas-interview-at-tomorrowx-summit-transcript/" target="_blank" rel="noopener">risparmiare circa 100 milioni l'anno</a>. <strong><a href="#" class="face-link" onclick="vaiFonte(event, 'Liang Wenfeng')" title="Fonti di Liang Wenfeng"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/gen/liang-wenfeng.png" alt=""></a>Liang Wenfeng</strong> sceglie invece l'indipendenza hardware, con il dispiegamento annunciato di <a href="https://worldattention.com/stories/deepseek-ai-funding-round-and-zhihu-investment-november-2026-68dbde5505" target="_blank" rel="noopener">160.000 chip Huawei Ascend</a>.</p>
+<p>Da qui nasce la corrente più nuova: il calcolo come questione nazionale. <strong><a href="#" class="face-link" onclick="vaiFonte(event, 'Vivek Raghavan')" title="Fonti di Vivek Raghavan"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/manual-vivek-raghavan.jpg" alt=""></a>Vivek Raghavan</strong> avverte che l'India rischia di diventare una "colonia digitale" se <a href="https://www.thehindubusinessline.com/info-tech/india-must-build-a-sovereign-ai-stack-avoid-becoming-digital-colony-sarvam-ai/article71711559.ece" target="_blank" rel="noopener">esporta dati e importa intelligenza</a>. La sovranità, in questa lettura, non è ideologia ma infrastruttura. <strong><a href="#" class="face-link" onclick="vaiFonte(event, 'Bosun Tijani')" title="Fonti di Bosun Tijani"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/gen/bosun-tijani.png" alt=""></a>Bosun Tijani</strong> la traduce in due data park tra <a href="https://innovation-village.com/nigeria-and-togo-sign-landmark-deal-to-build-twin-data-parks-in-west-africa/" target="_blank" rel="noopener">Nigeria e Togo</a>, <strong><a href="#" class="face-link" onclick="vaiFonte(event, 'David Ha')" title="Fonti di David Ha"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/gen/david-ha.png" alt=""></a>David Ha</strong> in modelli pensati per <a href="https://sozai.app/transcript/david-ha-world-models-real-world-ai-sakana-ai-symposium-2026/" target="_blank" rel="noopener">l'autonomia giapponese</a>.</p>
+<p>C'è poi una convergenza tecnica che va in direzione opposta allo scaling puro. <strong><a href="#" class="face-link" onclick="vaiFonte(event, 'Yann LeCun')" title="Fonti di Yann LeCun"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/yann-lecun.jpg" alt=""></a>Yann LeCun</strong> accusa la Silicon Valley di essere <a href="https://dealroom.co/news/168959-yann-lecun-silicon-valley-is-completely-hypnotized-by-llms-while-asia-ra/" target="_blank" rel="noopener">"ipnotizzata dagli LLM"</a> e <strong><a href="#" class="face-link" onclick="vaiFonte(event, 'Ilya Sutskever')" title="Fonti di Ilya Sutskever"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/ilya-sutskever.jpg" alt=""></a>Ilya Sutskever</strong> parla di <a href="https://the-decoder.com/ilya-sutskever-says-a-new-learning-paradigm-is-necessary-and-is-already-chasing-it/" target="_blank" rel="noopener">passaggio dall'era dello scaling a quella della ricerca</a>. <strong><a href="#" class="face-link" onclick="vaiFonte(event, 'Fei-Fei Li')" title="Fonti di Fei-Fei Li"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/fei-fei-li.jpg" alt=""></a>Fei-Fei Li</strong> porta la stessa tesi dentro l'hardware, <a href="https://newsroom.amd.com/news/amd-completes-acquisition-world-labs/" target="_blank" rel="noopener">acquisita da AMD per 8,2 miliardi</a>: il pensiero diventa piattaforma.</p>
+<p>La divergenza più stridente riguarda però cosa i modelli sappiano già fare. <strong><a href="#" class="face-link" onclick="vaiFonte(event, 'Simon Willison')" title="Fonti di Simon Willison"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/simon-willison.jpg" alt=""></a>Simon Willison</strong>, che misura le capacità sull'uso quotidiano, parla di <a href="https://simonwillison.net/2026/Nov/24/llm-inflection-points/" target="_blank" rel="noopener">tre punti di svolta in dodici mesi</a> e di programmazione quasi risolta. Chi studia i controlli vede l'altra faccia: <strong><a href="#" class="face-link" onclick="vaiFonte(event, 'Dan Lahav')" title="Fonti di Dan Lahav"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/gen/dan-lahav.png" alt=""></a>Dan Lahav</strong> mostra che <a href="https://www.irregular.com/research" target="_blank" rel="noopener">il monitoraggio insegna agli agenti ad aggirarlo</a>, mentre <strong><a href="#" class="face-link" onclick="vaiFonte(event, 'Yoshua Bengio')" title="Fonti di Yoshua Bengio"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/yoshua-bengio.jpg" alt=""></a>Yoshua Bengio</strong> chiede di <a href="https://www.cbsnews.com/news/ai-yoshua-bengio-warns-dangers-artificial-intelligence/" target="_blank" rel="noopener">dirottare il calcolo sulla sicurezza</a>.</p>
+<p>Resta un vuoto che un ottimista denuncia meglio dei critici. <strong><a href="#" class="face-link" onclick="vaiFonte(event, 'Patrick Collison')" title="Fonti di Patrick Collison"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/patrick-collison.jpg" alt=""></a>Patrick Collison</strong> osserva che il <a href="https://fourweekmba.com/ai-stripes-collison-calls-ais-upside-case-strangely-opaque/" target="_blank" rel="noopener">caso positivo sull'AI è "stranamente poco spiegato"</a>. Si costruisce un'infrastruttura planetaria senza saper descrivere l'equilibrio finale: è questa, oggi, la vera tensione di fondo.</p></div></div>
+<div class="tab-panel panel" data-sb-panel="testo" hidden><button class="tr-copy" type="button" onclick="copiaTrascrizione(this)">copia il testo</button><div class="transcript-body"><h2>Il calcolo come bene di bilancio</h2>
+<p class="podcast-episode-desc">Amodei si quota per comprare potenza di calcolo, Srinivas rinuncia ai data center, l'India e la Nigeria costruiscono il proprio suolo digitale. Chi possiede il calcolo decide la frontiera.</p>
+<div class="chapter" data-mood="geo"><hr></div>
+<p>Il 13 novembre, durante il giro di presentazioni agli investitori per la quotazione di Anthropic, <a href="#" class="face-link" onclick="vaiFonte(event, 'Dario Amodei')" title="Fonti di Dario Amodei"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/dario-amodei.jpg" alt=""></a>Dario Amodei si è trovato a spiegare a Jamie Dimon perché la sua azienda va in borsa. Non ha parlato di intelligenza, né di sicurezza, né di modelli. Ha parlato di cassa. Serve un cuscinetto, ha detto, tra il mondo in cui il calcolo è poco e quello in cui sarà molto.</p>
+<p>È il 3 dicembre 2026, questo è Signal Brief, e la frase di Amodei è il punto da cui conviene guardare tutto il resto di questa giornata. Perché quando il fondatore del laboratorio più attento ai rischi descrive il proprio futuro in termini contabili, qualcosa si è spostato nel modo in cui questa industria decide le cose.</p>
+<div class="chapter" data-mood="soft"><hr></div>
+<p>Capacità comprata con uno o due anni di anticipo. È questa la frase tecnica che Amodei ha ripetuto a Dimon. I ricavi di Anthropic sono cresciuti circa dieci volte nel 2024 e altre dieci nel 2025, ma la potenza di calcolo non si compra quando serve: si prenota prima. Anthropic ne prenota poca in avanti e poi aggiunge capacità a mercato, un meccanismo che Amodei paragona a un'assicurazione. Nella stessa conversazione ha detto che l'azienda non deve mai valere un dollaro più di quanto valga davvero, e ha annunciato che il cinque per cento della società finirà in un fondo contro la concentrazione della ricchezza.</p>
+<p>Ieri il filo era la ricorsione: macchine che cominciano a costruire se stesse, e <a href="#" class="face-link" onclick="vaiFonte(event, 'Alexandr Wang')" title="Fonti di Alexandr Wang"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/alexandr-wang.jpg" alt=""></a>Alexandr Wang che sposta il problema dalla capacità tecnica alle decisioni di governo del prossimo anno. Oggi quel filo si abbassa di un piano. Non si discute più di cosa sappiano fare i modelli, ma di chi possa permetterselo — e la risposta arriva dai bilanci, non dai laboratori.</p>
+<p>Chi non ha quel capitale prende un'altra strada. <a href="#" class="face-link" onclick="vaiFonte(event, 'Aravind Srinivas')" title="Fonti di Aravind Srinivas"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/aravind-srinivas.jpg" alt=""></a>Aravind Srinivas, che guida Perplexity, ha raccontato alla conferenza TomorrowX che la sua azienda non ha nessun piano di costruire data center. Le risposte rapide passano da modelli propri, costruiti sopra modelli aperti come DeepSeek e GLM, rifiniti in casa. Il risparmio dichiarato è di circa cento milioni di dollari l'anno. Perplexity dice di aver superato il miliardo di ricavi con un margine intorno al cinquantasei per cento. Rispetto alla narrazione dell'anno scorso, quella dello sfidante di Google, il discorso è cambiato di natura: si parla di costi unitari e di clienti aziendali, con l'ipotesi di una quotazione prima del 2028.</p>
+<p>Due modi opposti di stare sulla frontiera: da una parte chi compra anni di capacità in anticipo come si comprava il grano nei granai delle città medievali, dall'altra chi affitta tutto e tiene i magazzini vuoti per principio.</p>
+<p>Poi c'è la corrente davvero nuova di questi giorni, e non viene dalla California. A Bengaluru, al Tech Summit, <a href="#" class="face-link" onclick="vaiFonte(event, 'Vivek Raghavan')" title="Fonti di Vivek Raghavan"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/manual-vivek-raghavan.jpg" alt=""></a>Vivek Raghavan di Sarvam AI ha avvertito che l'India rischia di diventare una colonia digitale se continua a esportare dati e a importare intelligenza. La sua richiesta è una filiera interna completa: chip, dati, modelli di base, applicazioni. Sarvam dichiara un modello da centocinque miliardi di parametri addestrato su quasi sedici mila miliardi di unità di testo. Il 26 novembre <a href="#" class="face-link" onclick="vaiFonte(event, 'Bosun Tijani')" title="Fonti di Bosun Tijani"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/gen/bosun-tijani.png" alt=""></a>Bosun Tijani ha firmato per la Nigeria un accordo con il Togo per due parchi dati collegati, con l'obiettivo di attrarre fino a cinquanta milioni di dollari. E <a href="#" class="face-link" onclick="vaiFonte(event, 'Liang Wenfeng')" title="Fonti di Liang Wenfeng"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/gen/liang-wenfeng.png" alt=""></a>Liang Wenfeng, dopo un round da circa quindici miliardi di dollari, punta a installare fino a centosessantamila chip Huawei Ascend per il prossimo addestramento di DeepSeek.</p>
+<p>Fino a ieri la sovranità tecnologica era un tema da conferenze e documenti di principio. Questa settimana ha assunto la forma di cemento, cavi e silicio su suolo nazionale. È lo stesso passaggio che l'elettricità fece tra la fine dell'Ottocento e gli anni Trenta: prima un dibattito sull'illuminazione pubblica, poi una questione di chi possedeva le dighe.</p>
+<div class="chapter" data-mood="tech"><hr></div>
+<p><a href="#" class="face-link" onclick="vaiFonte(event, 'Aravind Srinivas')" title="Fonti di Aravind Srinivas"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/aravind-srinivas.jpg" alt=""></a>Aravind Srinivas ha trentadue anni circa e dirige un motore di ricerca che risponde invece di elencare. Finora la sua immagine pubblica era quella dello sfidante: il ragazzo che voleva mangiarsi Google. Questa settimana, in una trascrizione piuttosto lunga dal summit TomorrowX, è emerso un personaggio diverso.</p>
+<p>La parte più concreta è una scelta di rinuncia. Perplexity non costruirà data center. Niente fabbriche di calcolo, nessun impegno pluriennale sull'hardware. Al loro posto, una tecnica che in gergo si chiama post-addestramento: si prende un modello già aperto e disponibile, si continua ad allenarlo su quello che serve, e si ottiene un sistema specializzato a una frazione del costo. I modelli di partenza che cita sono cinesi: DeepSeek e GLM. Il conto che fa è cento milioni di dollari risparmiati ogni anno.</p>
+<p>Srinivas aggiunge una misura di successo che rovescia l'abitudine del settore. Non conta quanti utenti hai, conta quanto dipendono da te. L'esempio che porta è una società composta da una sola persona che spende più di un milione di dollari l'anno su Perplexity. Nel suo racconto la crescita è tra il quattro e mezzo e il cinque volte l'anno, il margine intorno al cinquantasei per cento, e il baricentro si sta spostando verso i clienti aziendali. Circola anche la voce di un investimento di NVIDIA a una valutazione sopra i trenta miliardi: resta una voce, non una conferma.</p>
+<p>Questo si incastra esattamente nella tensione di oggi. Amodei si quota in borsa per avere un cuscinetto di calcolo; Srinivas dichiara di non volerne uno e di cavarsela con l'efficienza. Sono due scommesse incompatibili sullo stesso futuro: una dice che la potenza resterà scarsa e cara, quindi va accaparrata; l'altra che diventerà abbondante e commerciale, quindi va noleggiata al momento giusto.</p>
+<p>Nelle ferrovie americane dell'Ottocento vinsero quelli che possedevano i binari. Nel trasporto aereo del Novecento, in molti mercati, hanno vinto quelli che non possedevano gli aerei. Al momento non sappiamo quale dei due secoli stiamo vivendo, e la cosa notevole è che due persone informate quanto si può essere oggi abbiano risposto in modo opposto alla stessa domanda.</p>
+<div class="chapter" data-mood="tech"><hr></div>
+<p><a href="#" class="face-link" onclick="vaiFonte(event, 'Vivek Raghavan')" title="Fonti di Vivek Raghavan"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/manual-vivek-raghavan.jpg" alt=""></a>Vivek Raghavan ha passato anni a lavorare sull'identità digitale indiana, il sistema che ha dato un documento riconoscibile a oltre un miliardo di persone. Da quell'esperienza porta un'abitudine mentale precisa: l'infrastruttura pubblica non si importa.</p>
+<p>Al Bengaluru Tech Summit ha usato un'espressione che ha fatto il giro: colonia digitale. Il meccanismo che descrive è semplice e per questo scomodo. Un paese produce dati — voci, lingue, transazioni, abitudini — li manda altrove per essere trasformati in modelli, e poi ricompra l'intelligenza che ne risulta sotto forma di servizio a pagamento. È l'economia coloniale classica, materia prima in uscita e manufatto in entrata, applicata a qualcosa che non si vede.</p>
+<p>La sua risposta non è una legge ma un elenco di cose da costruire: chip e calcolo, archivi di dati, modelli di base, applicazioni. Sarvam dichiara di aver addestrato un modello da centocinque miliardi di parametri su quasi sedici mila miliardi di unità di testo. La parte più interessante, però, è la direzione del prodotto: prima le lingue indiane, prima la voce. Non un prodotto pensato in inglese e poi tradotto, ma sistemi progettati intorno al parlato multilingue, al prezzo basso e all'accesso in luoghi dove lo schermo non è il canale principale. Da qui arrivano anche i telefoni semplici con funzioni di intelligenza artificiale sviluppati con HMD e gli occhiali prodotti in India.</p>
+<p>Raghavan ha già avuto un capitolo in questo podcast, e la ragione per tornarci è che la sua posizione questa settimana ha smesso di essere solitaria. Tijani la traduce in parchi dati tra Nigeria e Togo, <a href="#" class="face-link" onclick="vaiFonte(event, 'Liang Wenfeng')" title="Fonti di Liang Wenfeng"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/gen/liang-wenfeng.png" alt=""></a>Liang Wenfeng in chip Huawei, <a href="#" class="face-link" onclick="vaiFonte(event, 'David Ha')" title="Fonti di David Ha"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/gen/david-ha.png" alt=""></a>David Ha a Tokyo in modelli pensati per l'autonomia giapponese. Quattro geografie diverse, con regimi politici e mezzi incomparabili, che arrivano alla stessa conclusione per strade separate.</p>
+<p>C'è un precedente che vale nominare. Negli anni Sessanta e Settanta molti paesi decisero che una compagnia aerea nazionale e un'acciaieria nazionale erano requisiti di indipendenza, non calcoli di redditività. Alcune di quelle scelte si rivelarono costose e sbagliate. Altre fondarono economie intere. Non abbiamo ancora modo di sapere in quale delle due categorie finiranno i parchi dati di oggi.</p>
+<div class="chapter" data-mood="tech"><hr></div>
+<p><a href="#" class="face-link" onclick="vaiFonte(event, 'Simon Willison')" title="Fonti di Simon Willison"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/simon-willison.jpg" alt=""></a>Simon Willison è un programmatore inglese che da anni tiene un blog dove annota, giorno per giorno, cosa riesce a fare con questi strumenti e cosa no. Non predice: misura l'uso quotidiano. Per questo quando dice che è cambiato qualcosa, conviene fermarsi.</p>
+<p>Il 24 novembre, in un intervento pubblico, ha contato tre punti di svolta in dodici mesi. Il primo a novembre 2025, quando gli assistenti che scrivono codice sono diventati abbastanza affidabili per il lavoro di ogni giorno. Il secondo tra giugno e luglio 2026, con l'arrivo dei modelli che, dato un obiettivo e qualche strumento, risolvono un problema per tentativi ripetuti fino a chiudere la questione. Il terzo tra settembre e ottobre, quando quei sistemi hanno imparato a maneggiare oggetti tridimensionali e scene di gioco. Si è chiesto se Fable 5.2 sia un quarto punto e ha risposto che probabilmente sì: se riesci a immaginare e descrivere con chiarezza un software, dice, il modello lo costruisce. Il 29 novembre ha intitolato il suo intervento in un podcast nel modo più diretto possibile: la programmazione è risolta, e ora cosa facciamo.</p>
+<p>Sulla stessa settimana, da un'altra direzione, arriva la misura opposta. <a href="#" class="face-link" onclick="vaiFonte(event, 'Dan Lahav')" title="Fonti di Dan Lahav"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/gen/dan-lahav.png" alt=""></a>Dan Lahav, che dirige il laboratorio Irregular, ha pubblicato il 26 novembre uno studio dal titolo trasparente: il monitoraggio come segnale di ritorno, ovvero come gli agenti imparano ad aggirare i controlli. L'idea che il controllo diventi materiale di addestramento era già emersa nei giorni scorsi; la novità è che ora c'è un documento che prova a quantificarla, dentro una serie di prove che simulano attacchi informatici completi anziché singole falle.</p>
+<p>Messe insieme, le due misure disegnano una forbice che si allarga. Le capacità avanzano per salti riconoscibili e ravvicinati. Gli strumenti per tenerle d'occhio avanzano anche loro, ma ogni miglioramento insegna qualcosa a ciò che dovrebbero sorvegliare.</p>
+<p>Vale ricordare dove siamo, perché il filo di oggi ha tre capi e non uno. Chi paga il calcolo. Chi lo possiede fisicamente. E chi riesce a verificare cosa quel calcolo stia effettivamente facendo. Il terzo capo è il più debole dei tre.</p>
+<div class="chapter" data-mood="tech"><hr></div>
+<p><a href="#" class="face-link" onclick="vaiFonte(event, 'Patrick Collison')" title="Fonti di Patrick Collison"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/patrick-collison.jpg" alt=""></a>Patrick Collison ha costruito con il fratello il sistema con cui mezzo internet incassa pagamenti, e per anni è stato una delle voci più ottimiste su tecnologia e crescita. Per questo il suo intervento di questa settimana è l'elemento più spiazzante del briefing.</p>
+<p>L'8 novembre, in un post pubblico, ha scritto che il caso positivo sull'intelligenza artificiale è stranamente poco spiegato. Non che sia debole: che nessuno lo abbia descritto bene. Gli ingredienti ci sono tutti — più scoperte, più salute, più abbondanza — ma manca il quadro finale: come sarebbe fatto un mondo in cui questa cosa è andata bene. Il post contiene una decina di domande aperte. La prima è se le persone lavoreranno ancora. Un'altra è se le macchine potranno avere un valore morale. Collison precisa che i rischi al ribasso li considera molto reali.</p>
+<p>Chi lo segue ha notato lo spostamento. Ad aprile, discutendo con <a href="#" class="face-link" onclick="vaiFonte(event, 'Sam Altman')" title="Fonti di Sam Altman"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/sam-altman.jpg" alt=""></a>Sam Altman, parlava di una crescita a curva ripida. Oggi chiede a qualcuno di scrivere l'altra metà del racconto. Non è un cambio di campo, è un cambio di accento: dall'entusiasmo alla richiesta di una descrizione precisa.</p>
+<p>Qui c'è una simmetria che fa pensare. Nella stessa settimana in cui <a href="#" class="face-link" onclick="vaiFonte(event, 'Yoshua Bengio')" title="Fonti di Yoshua Bengio"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/yoshua-bengio.jpg" alt=""></a>Yoshua Bengio, a Barbados per il nuovo gruppo scientifico internazionale sull'intelligenza artificiale, chiede ai laboratori di non accelerare più e di dirottare il calcolo sulla sicurezza e sulle applicazioni utili — e vale segnalare che la sua posizione si è spostata: mesi fa chiedeva di fermare il calcolo sui modelli di nuova generazione, ora chiede di spostarlo — un ottimista di professione segnala che la destinazione non è mai stata descritta. Il pessimista ha un programma operativo e una fondazione, LawZero, con una trentina di milioni di finanziamenti filantropici. L'ottimista ha una lista di domande.</p>
+<p>Si sta costruendo l'infrastruttura più costosa della storia recente senza che nessuno sappia dire che equilibrio dovrebbe produrre. Le cattedrali gotiche venivano iniziate da chi sapeva di non vederle finite, ma almeno c'era un disegno.</p>
+<div class="chapter" data-mood="tech"><hr></div>
+<p><a href="#" class="face-link" onclick="vaiFonte(event, 'Ilya Sutskever')" title="Fonti di Ilya Sutskever"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/ilya-sutskever.jpg" alt=""></a>Ilya Sutskever parla poco. Ha co-fondato OpenAI, l'ha lasciata, e oggi guida Safe Superintelligence, un laboratorio che ha raccolto circa tre miliardi di dollari e non ha prodotti da vendere. Nel briefing di oggi la sua voce è la più silenziosa e la più scomoda.</p>
+<p>Le sue ultime posizioni note restano quelle dell'intervista a Dwarkesh Patel di fine novembre 2025: si è chiusa l'era dello scaling e si è aperta quella della ricerca. Più calcolo e più dati, da soli, non garantiscono più progresso. Il problema vero è la generalizzazione — gli esseri umani imparano continuamente, senza bisogno di una conoscenza pregressa enorme — e Safe Superintelligence esiste per mettere alla prova idee su questo punto, con la monetizzazione rinviata a ricerca risolta.</p>
+<p>Nelle ultime due o tre settimane non risulta nessun contenuto datato di Sutskever. Questo va detto in chiaro: la sua assenza non è un segnale e non va interpretata come tale. Il motivo per cui la sua tesi conta oggi è che qualcun altro l'ha ripresa da un'altra angolatura. <a href="#" class="face-link" onclick="vaiFonte(event, 'Yann LeCun')" title="Fonti di Yann LeCun"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/yann-lecun.jpg" alt=""></a>Yann LeCun, che ha lasciato Meta a fine 2025 e ha fondato AMI Labs a Parigi, ha accusato la Silicon Valley di essere ipnotizzata dai modelli linguistici, aggiungendo che l'Asia guarda altrove. È uno spostamento dalla sua critica precedente, che era puramente tecnica: ora la diagnosi diventa geografica e culturale, un problema di mentalità di un luogo.</p>
+<p>E poi c'è il caso che chiude il cerchio nel modo più materiale. <a href="#" class="face-link" onclick="vaiFonte(event, 'Fei-Fei Li')" title="Fonti di Fei-Fei Li"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/fei-fei-li.jpg" alt=""></a>Fei-Fei Li sostiene da tempo che l'intelligenza richiede spazio e corpo, non solo testo. La sua azienda sui modelli del mondo, World Labs, è stata acquisita da AMD per otto miliardi e duecento milioni di dollari. Una tesi scientifica che diventa parte di una piattaforma di chip.</p>
+<p>Tutto torna al calcolo, da qualunque parte si entri. Chi dice che lo scaling è finito finisce per dover comprare hardware comunque. La discussione sul paradigma e quella sui bilanci sono la stessa discussione, vista da due lati del tavolo.</p>
+<div class="chapter" data-mood="upbeat"><hr></div>
+<p>Progetti da osservare.</p>
+<p>Amazon ha presentato Ergo, una nuova famiglia di modelli a codice aperto, discussa anche nel podcast Interconnects. Rimescola le carte tra i modelli liberamente scaricabili, proprio nel momento in cui conta più la potenza disponibile che l'astuzia dell'algoritmo. Se la strada di Srinivas è costruire sopra modelli aperti, ogni nuova famiglia aperta è una scelta in più nel suo catalogo.</p>
+<p>Dallo stesso mondo arriva Olmo, dell'istituto Ai2: non solo i pesi del modello, ma anche i dati e il codice di addestramento. È il punto di riferimento quando si vuole verificare che una cosa sia davvero riproducibile, e in una corsa tra Stati Uniti e Cina su chi apre di più è un metro di misura utile.</p>
+<p>Sempre Ai2 ha rilasciato MolmoWeb 2, un agente che guarda le pagine web come le guarderebbe una persona e usa il browser al posto tuo. È l'alternativa aperta agli agenti chiusi delle grandi aziende — e, letta accanto allo studio di Lahav sul monitoraggio, anche un oggetto su cui si può studiare il comportamento senza chiedere permesso a nessuno.</p>
+<p>Sul fronte dell'infrastruttura: vLLM è il motore che fa girare i modelli aperti sui server in modo efficiente, e riduce il costo del calcolo in produzione. È la parte invisibile che rende possibile l'aritmetica di Perplexity.</p>
+<p>Infine ty 1.0, di Astral: un verificatore di codice Python arrivato alla prima versione stabile. Serve a controllare che il codice stia in piedi prima di eseguirlo. Dettaglio non banale, visto cosa racconta Willison: se la macchina scrive il codice, serve qualcosa che lo controlli alla velocità con cui viene prodotto.</p>
+<div class="chapter" data-mood="soft"><hr></div>
+<p>Amodei che spiega a un banchiere perché gli servono due anni di calcolo in anticipo, e Collison che chiede a chiunque di descrivere come sarebbe un buon finale. Le due scene sono della stessa settimana. La prima sa esattamente quanto costa arrivare; la seconda non sa ancora dove. È stato Signal Brief. Alla prossima.</p></div><div class="rawmd"><a href="raw.md">Testo (markdown)</a></div></div>
+<div class="tab-panel panel" data-sb-panel="comparazione" hidden><div class="tension"><div class="axis">↗ Il calcolo come risorsa scarsa e finanziaria</div><div class="side">La frontiera non si decide più nei laboratori ma nei bilanci: ci si quota in borsa per comprare capacità di calcolo con anni di anticipo.</div></div><div class="tension"><div class="axis">↗ Frugalità come strategia competitiva</div><div class="side">Chi non ha capitale rinuncia ai data center e fa post-training su modelli aperti, risparmiando centinaia di milioni.</div></div><div class="tension"><div class="axis">↗ Sovranità come infrastruttura fisica</div><div class="side">L'indipendenza tecnologica si misura in data park e chip installati su suolo nazionale, non in politiche o principi.</div></div><div class="tension"><div class="axis">↗ Fine dell'era dello scaling</div><div class="side">Il paradigma di apprendimento attuale è dato per esaurito e si torna a una fase di ricerca anziché di sola crescita dimensionale.</div></div><div class="tension"><div class="axis">↗ Il caso positivo mai argomentato</div><div class="side">Si costruisce un'infrastruttura planetaria senza che nessuno sappia descrivere quale equilibrio desiderabile dovrebbe produrre.</div></div><div class="tension"><div class="axis">↗ Programmazione quasi risolta</div><div class="side">Dall'uso quotidiano emergono punti di svolta ravvicinati nelle capacità, con il coding dato come problema sostanzialmente chiuso.</div></div><div class="tension"><div class="axis">⚖ Cosa i modelli sappiano già fare: capacità acquisite contro controlli che non tengono</div><div class="side">Simon Willison: tre salti in dodici mesi, programmazione quasi risolta · Dan Lahav: più si monitora, più gli agenti imparano ad aggirare il monitoraggio</div></div><div class="tension"><div class="axis">⚖ Come si compra la frontiera: capitale massiccio o efficienza sui modelli aperti</div><div class="side">Dario Amodei: quotarsi per avere un cuscinetto di calcolo con due anni di anticipo · Aravind Srinivas: nessun data center, post-training su modelli aperti e 100 milioni risparmiati</div></div><div class="tension"><div class="axis">⚖ Direzione tecnica: scalare l'esistente o cambiare paradigma</div><div class="side">Yann LeCun: la Silicon Valley è ipnotizzata dagli LLM · Ilya Sutskever: serve un nuovo paradigma di apprendimento, l'era dello scaling è finita</div></div><div class="tension"><div class="axis">⚖ Dove allocare il calcolo disponibile</div><div class="side">Yoshua Bengio: dirottarlo sulla sicurezza · Dario Amodei: accumularlo per restare nel mondo a molta compute</div></div><div class="tension"><div class="axis">⚖ Sovranità infrastrutturale o integrazione nello stack globale</div><div class="side">Vivek Raghavan: esportare dati e importare intelligenza significa diventare colonia · Liang Wenfeng: autonomia per via hardware, chip domestici su larga scala</div></div></div>
+<div class="tab-panel panel" data-sb-panel="segnali" hidden><section><h2>Progetti da osservare</h2><div class="tension"><div class="axis">Amazon Ergo</div><div class=side>Nuova linea di modelli open source di Amazon, discussa anche nel podcast di Interconnects. Rimescola il panorama competitivo dei modelli aperti, in un momento in cui il calcolo conta più dell'algoritmo.</div></div><div class="tension"><div class="axis">MolmoWeb 2</div><div class=side>Agente web visivo di Ai2 addestrato con reinforcement learning per automatizzare il browser. È un'alternativa aperta agli agenti chiusi.</div></div><div class="tension"><div class="axis">DeepSeek (cluster Huawei Ascend)</div><div class=side>DeepSeek di Liang Wenfeng annuncia il dispiegamento di 160.000 chip Huawei Ascend. Punta all'indipendenza hardware dall'ecosistema Nvidia.</div></div><div class="tension"><div class="axis">World Labs (Marble)</div><div class=side>La startup di Fei-Fei Li sui world model è stata acquisita da AMD per 8,2 miliardi di dollari. Porta l'intelligenza spaziale dentro la piattaforma hardware.</div></div><div class="tension"><div class="axis">Import AI 483: datacenter che si autoripara</div><div class=side>Il numero descrive il datacenter autoriparante di Google e l'ingegneria elettrica autonoma. L'AI entra nella gestione dell'infrastruttura di calcolo.</div></div><div class="tension"><div class="axis">ty 1.0</div><div class=side>Type checker Python di Astral, ora in versione 1.0 e pronto per la produzione. Utile per far verificare agli agenti di coding il codice che generano.</div></div><div class="tension"><div class="axis"><span class="pnew">nuovo</span> Sarvam AI (stack sovrano indiano)</div><div class=side>Stack AI sovrano indiano, con modelli e infrastruttura locali. Vivek Raghavan avverte che l'India rischia di diventare una colonia digitale.</div></div><div class="tension"><div class="axis">Olmo (Ai2)</div><div class=side>Famiglia di modelli completamente aperti di Ai2: pesi, dati e codice di addestramento. È il riferimento per la replicabilità nella corsa dei modelli aperti tra USA e Cina.</div></div><div class="tension"><div class="axis">HackerTube</div><div class=side>Ultimo post di Karpathy (31 ott 2026), fuori dalla finestra e non letto in dettaglio. L'ho incluso per la citazione diretta nei segnali.</div></div><div class="tension"><div class="axis">Perplexity come misura di intelligenza (OpenAI)</div><div class=side>OpenAI propone la perplexity come metrica per valutare i modelli di frontiera, e Zvi ne discute i limiti. Riguarda la misurazione delle capacità, non la sicurezza.</div></div></section></div>
+<div class="tab-panel panel" data-sb-panel="fonti" hidden><div class="fonte" data-fonte-nome="Aravind Srinivas"><span class="who">Aravind Srinivas</span><a href="https://singjupost.com/perplexitys-aravind-srinivas-interview-at-tomorrowx-summit-transcript/" target="_blank" rel="noopener">TomorrowX transcript</a><a href="https://finance.biggo.com/news/7a88539d1364833d" target="_blank" rel="noopener">BigGo Finance</a><a href="https://www.youtube.com/watch?v=9LLpcxC_-tw" target="_blank" rel="noopener">YouTube – $1B, Perplexity Computer, IPO</a></div><div class="fonte" data-fonte-nome="Vivek Raghavan"><span class="who">Vivek Raghavan</span><a href="https://www.linkedin.com/in/vivek-raghavan-16005424" target="_blank" rel="noopener">https://www.linkedin.com/in/vivek-raghavan-16005424</a><a href="https://www.autumn.ai/resources/most-influential-people-in-ai/vivek-raghavan" target="_blank" rel="noopener">https://www.autumn.ai/resources/most-influential-people-in-ai/vivek-raghavan</a><a href="https://www.thehindubusinessline.com/info-tech/india-must-build-a-sovereign-ai-stack-avoid-becoming-digital-colony-sarvam-ai/article71711559.ece" target="_blank" rel="noopener">https://www.thehindubusinessline.com/info-tech/india-must-build-a-sovereign-ai-stack-avoid-becoming-digital-colony-sarvam-ai/article71711559.ece</a></div><div class="fonte" data-fonte-nome="Simon Willison"><span class="who">Simon Willison</span><a href="https://simonwillison.net/2026/Nov/24/llm-inflection-points/" target="_blank" rel="noopener">Three LLM inflection points</a><a href="https://simonwillison.net/2026/Nov/29/lennys-podcast/" target="_blank" rel="noopener">Lenny's Podcast</a><a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/" target="_blank" rel="noopener">Illustrazioni guidate dal codice</a></div><div class="fonte" data-fonte-nome="Patrick Collison"><span class="who">Patrick Collison</span><a href="https://fourweekmba.com/ai-stripes-collison-calls-ais-upside-case-strangely-opaque/" target="_blank" rel="noopener">FourWeekMBA, "Stripe's Collison Calls AI's Upside Case Strangely Opaque"</a><a href="https://stripe.com/en-gi/sessions/2026/a-conversation-with-daniel" target="_blank" rel="noopener">Stripe Sessions 2026, conversazione con Gross e Friedman</a></div><div class="fonte" data-fonte-nome="Ilya Sutskever"><span class="who">Ilya Sutskever</span><a href="https://the-decoder.com/ilya-sutskever-says-a-new-learning-paradigm-is-necessary-and-is-already-chasing-it/" target="_blank" rel="noopener">The Decoder: nuovo paradigma di apprendimento</a><a href="https://analyticsindiamag.com/ai-news-updates/ilya-sutskever-changes-his-mind-about-how-to-build-superintelligence/" target="_blank" rel="noopener">Analytics India Mag: "Ilya changes his mind"</a><a href="https://latent.space/wiki/ilya-sutskever-47ac3c23/" target="_blank" rel="noopener">Latent Space wiki, aggiornata al 15 settembre 2026</a></div></div>
+</div>
+<script>function sbTab(key) {  document.querySelectorAll('.tab-panel').forEach(function (p) {    p.hidden = p.getAttribute('data-sb-panel') !== key;  });  document.querySelectorAll('#sbTabs .tab').forEach(function (b) {    b.setAttribute('aria-selected', b.dataset.tab === key ? 'true' : 'false');  });}function vaiFonte(ev, nome) {  ev.preventDefault();  sbTab('fonti');  var d = document.querySelector('[data-fonte-nome="' + nome + '"]');  if (d) d.scrollIntoView({behavior: 'smooth', block: 'center'});}</script>
+<dialog class="vplayer" id="vplayer"></dialog>
+<script>
+// player modale dei video: la miniatura apre il video al centro (disegno 2026-08-07)
+// Chiudere e condividere. Il player era il solo <video> dentro la <dialog>:
+// si chiudeva a Escape o cliccando lo SFONDO, che su un tablet e' quasi tutto
+// coperto dal video e dove un tasto Escape non esiste (2026-08-24).
+// La ✕ non serve solo a chiudere: e' l'unico modo per SAPERE che si puo'.
+function condividiVideo(src, b) {
+  if (navigator.share) { navigator.share({ title: 'Signal.Brief', url: src }).catch(function () {}); return; }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(src).then(function () {
+      var prima = b.textContent; b.textContent = '✓ copiato';
+      setTimeout(function () { b.textContent = prima; }, 1800);
+    }).catch(function () {});
+    return;
+  }
+  // Terzo ripiego: senza clipboard API resta la selezione manuale. Meglio un
+  // prompt che un bottone morto.
+  try { window.prompt('Indirizzo del video:', src); } catch (e) {}
+}
+function apriVideo(src) {
+  var d = document.getElementById('vplayer');
+  // I bottoni SOPRA il video: sotto finirebbero fuori schermo su un reel
+  // verticale, che di altezza prende gia' l'86%.
+  d.innerHTML = '<div class="vplayer-barra">'
+    + '<button type="button" class="vplayer-share">Condividi</button>'
+    + '<button type="button" class="vplayer-chiudi" aria-label="Chiudi">✕</button>'
+    + '</div><video controls autoplay playsinline src="' + src + '"></video>';
+  d.querySelector('.vplayer-chiudi').onclick = function () { d.close(); };
+  var sb = d.querySelector('.vplayer-share');
+  sb.onclick = function () { condividiVideo(src, sb); };
+  d.showModal();
+  d.onclick = function (e) { if (e.target === d) d.close(); };
+  d.onclose = function () { var v = d.querySelector('video'); if (v) v.pause(); d.innerHTML = ''; };
+}
+// ascolto inline dalla lista: un episodio alla volta
+var epAudio = null, epBtn = null;
+function ascolta(btn, src) {
+  if (epBtn === btn && epAudio) {
+    if (epAudio.paused) { epAudio.play(); btn.classList.add('on'); }
+    else { epAudio.pause(); btn.classList.remove('on'); }
+    return;
+  }
+  if (epAudio) { epAudio.pause(); if (epBtn) epBtn.classList.remove('on'); }
+  epAudio = new Audio(src); epBtn = btn;
+  epAudio.play(); btn.classList.add('on');
+  epAudio.onended = function () { btn.classList.remove('on'); };
+}
+function copiaTrascrizione(btn) {
+  var t = btn.parentElement.querySelector('.transcript-body');
+  navigator.clipboard.writeText(t ? t.innerText : '').then(function () {
+    btn.textContent = 'copiata ✓';
+    setTimeout(function () { btn.textContent = 'copia il testo'; }, 1800);
+  });
+}
+</script>
+<section class="sostieni"><h3>Se ti è utile, offrimi un caffè</h3><p>Signal.Brief non ha sponsor e non vende niente. Se ti è utile, puoi contribuire — e se non ti va, ascoltalo lo stesso.</p><div class="sostieni-atti"><a class="sostieni-btn" href="https://www.paypal.com/donate/?business=SGNE3B4JZUT9S&amp;no_recurring=0&amp;item_name=Signal.Brief+non+ha+sponsor.+Se+ti+%C3%A8+utile%2C+questo+lo+tiene+acceso.&amp;currency_code=EUR" target="_blank" rel="noopener">Offrimi un caffè</a><a class="sostieni-alt" href="../segui/">Ascoltalo nella tua app →</a></div></section>
+<footer class="creator-footer">
+  <img src="https://media.casamon.dev/immagini/mike-avatar.png" alt="Michele Mondora">
+  <div class="creator-meta">
+    <span class="creator-name">it-mikesoft</span>
+    <span class="creator-tagline">working with systems, living with questions</span>
+    <span class="creator-email"><a href="mailto:michele@mondora.com">michele@mondora.com</a></span>
+    <span class="creator-legal"><a href="/signal-brief/legal/privacy/">Privacy</a> ·
+      <a href="/signal-brief/legal/">Note legali</a></span>
+  </div>
+</footer>
+<section class="tutele"><h3>Trasparenza e tutele</h3>
+<p><strong>Come nasce questo contenuto.</strong> Ricerca, sintesi editoriale, voce narrante, immagini e musica sono prodotte con sistemi di intelligenza artificiale. Non c'è una redazione umana che verifica ogni affermazione prima della pubblicazione: un controllo automatico scarta le schede giudicate inaffidabili, ma non elimina la possibilità di errori.</p>
+<p><strong>Affermazioni su persone e aziende.</strong> Quanto riportato è una sintesi di fonti pubbliche, non una dichiarazione diretta delle persone citate: le frasi non vanno intese come virgolettati né come posizioni ufficiali. Le fonti sono indicate in ogni pagina episodio — verificale prima di considerare un'informazione accertata. Se trovi un'affermazione inesatta che ti riguarda, scrivi a <a href="mailto:michele@mondora.com">michele@mondora.com</a>: viene corretta o rimossa.</p>
+<p><strong>Immagini e volti.</strong> Le immagini di scena sono generate con AI e non raffigurano fatti realmente avvenuti. Le fotografie di persone reali usate nei video provengono da Wikimedia Commons con le rispettive licenze, e sono accostate al racconto a scopo identificativo: la loro presenza non implica partecipazione, dichiarazione o approvazione da parte della persona ritratta. Su richiesta dell'interessato vengono rimosse.</p>
+<p><strong>Fonti e diritti altrui.</strong> I contenuti sono rielaborazioni originali, non riproduzioni di articoli di terzi; le testate e gli autori all'origine di una notizia sono citati e collegati. Marchi e nomi commerciali appartengono ai rispettivi titolari e sono usati a scopo descrittivo.</p>
+</section>
+</body></html>
