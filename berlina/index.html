@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Vino Berlina</title>
-<meta name="description" content="Vino Berlina · Nebbiolo · Maroggia · Riserva. Fatto in casa da Mondora, per consumo familiare, non in vendita.">
+<meta name="description" content="Vino Berlina · Nebbiolo · Maroggia · Riserva. Un vino eroico e biodinamico fatto in casa da Mondora, per consumo familiare, non in vendita.">
 <meta property="og:title" content="Vino Berlina">
 <meta property="og:description" content="Nebbiolo · Maroggia · Riserva. Senti l’odore della terra d’estate.">
 <meta property="og:image" content="https://it-mikesoft.github.io/berlina/etichetta-fronte.jpg">
@@ -13,51 +13,237 @@
 <meta name="theme-color" content="#f6efdf">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 <style>
-  :root { --carta: #f6efdf; --inchiostro: #4a2e1a; --tenue: #7a6450; }
+  :root { --carta: #f6efdf; --inchiostro: #4a2e1a; --tenue: #7a6450; --linea: rgba(74,46,26,.18); }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
     background: var(--carta); color: var(--inchiostro);
-    font-family: "Cormorant Garamond", Georgia, serif;
+    font-family: "Cormorant Garamond", Georgia, serif; font-size: 1.22rem; line-height: 1.6;
   }
-  main { max-width: 680px; margin: 0 auto; padding: 2rem 16px 3rem; }
-  h1 { font-weight: 500; font-size: clamp(2.6rem, 10vw, 4rem); text-align: center; margin-bottom: 1.5rem; }
-  figure {
-    margin: 0 auto 1.6rem; border-radius: 6px; overflow: hidden;
-    box-shadow: 0 1px 2px rgba(74,46,26,.08), 0 16px 36px -18px rgba(74,46,26,.35);
-  }
-  img { display: block; width: 100%; height: auto; }
+  a { color: inherit; }
+  .col { max-width: 720px; margin: 0 auto; padding: 0 16px; }
+  header { text-align: center; padding: 2.4rem 0 1.4rem; }
+  .sopra { letter-spacing: .18em; text-transform: uppercase; font-size: .85rem; color: var(--tenue); }
+  h1 { font-weight: 500; font-size: clamp(2.8rem, 11vw, 4.6rem); line-height: 1.05; margin: .3rem 0 .4rem; }
+  .sotto { font-style: italic; font-size: 1.3rem; }
   .avviso {
-    text-align: center; font-size: 1.15rem; line-height: 1.4;
+    text-align: center; font-size: 1.1rem; line-height: 1.4;
     border: 1px solid rgba(74,46,26,.35); border-radius: 6px;
-    padding: .7rem 1rem; margin: -0.5rem auto 1.8rem;
+    padding: .7rem 1rem; margin: 1.4rem auto 0; max-width: 560px;
   }
-  .annate { margin: 2.4rem 0 1.6rem; }
-  .annate h2 { font-weight: 500; font-size: 2rem; text-align: center; margin-bottom: .8rem; }
-  .annate ul { list-style: none; }
-  .annate li {
-    display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
-    padding: .75rem 0; border-bottom: 1px solid rgba(74,46,26,.18);
+  h2 { font-weight: 500; font-size: 2.1rem; text-align: center; margin-bottom: 1rem; line-height: 1.2; }
+  section { margin: 3.6rem 0; }
+  .testo { max-width: 600px; margin: 0 auto 1.6rem; }
+  .testo p + p { margin-top: .9rem; }
+  .da-scrivere { border: 1px dashed #b4532a; color: #b4532a; border-radius: 6px; padding: 1rem; font-style: italic; }
+  figure { margin: 0; }
+  figure img { display: block; width: 100%; height: auto; border-radius: 6px; }
+  .ombra img { box-shadow: 0 1px 2px rgba(74,46,26,.08), 0 16px 36px -18px rgba(74,46,26,.35); }
+  figcaption { font-size: .95rem; color: var(--tenue); margin-top: .35rem; font-style: italic; line-height: 1.35; }
+  figcaption a { text-decoration-color: var(--linea); }
+  .etichetta { max-width: 560px; margin: 1.6rem auto 0; }
+  .fascia { margin: 3rem auto 0; max-width: 1100px; }
+  .fascia figcaption { text-align: center; padding: 0 16px; }
+  .griglia { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 1.2rem; }
+  .griglia img { aspect-ratio: 4 / 5; object-fit: cover; }
+  .griglia .largo { grid-column: span 3; }
+  .griglia .largo img { aspect-ratio: auto; }
+  .due { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 1.2rem; }
+  .due img { aspect-ratio: 4 / 5; object-fit: cover; }
+  .ritratto { max-width: 480px; margin: 0 auto; }
+  .anno-vigna { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
+  .anno-vigna img { aspect-ratio: 3 / 4; object-fit: cover; }
+  .fase { font-style: normal; color: var(--inchiostro); font-size: 1.1rem; display: block; }
+  .preparati { list-style: none; max-width: 600px; margin: 0 auto 1.4rem; }
+  .preparati li { padding: .7rem 0; border-bottom: 1px solid var(--linea); }
+  .preparati li:first-child { border-top: 1px solid var(--linea); }
+  .preparati b { font-weight: 600; }
+  .cantina { list-style: none; max-width: 600px; margin: 0 auto; }
+  .cantina li { padding: .55rem 0; border-bottom: 1px solid var(--linea); display: flex; justify-content: space-between; gap: 1rem; }
+  .cantina li:first-child { border-top: 1px solid var(--linea); }
+  .cantina span:last-child { color: var(--tenue); text-align: right; }
+  .annate ul { list-style: none; max-width: 600px; margin: 0 auto; }
+  .annate li { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: .75rem 0; border-bottom: 1px solid var(--linea); }
+  .annate li:first-child { border-top: 1px solid var(--linea); }
+  .anno { font-size: 1.7rem; }
+  .nota { color: var(--tenue); text-align: right; }
+  .retro { max-width: 560px; margin: 0 auto; }
+  footer { text-align: center; color: var(--tenue); font-size: 1rem; padding: 2rem 16px 3rem; }
+  footer p + p { margin-top: .4rem; }
+  @media (max-width: 600px) {
+    .griglia { grid-template-columns: 1fr 1fr; }
+    .griglia .largo { grid-column: span 2; }
+    .anno-vigna { grid-template-columns: 1fr 1fr; }
+    .griglia.tre-foto { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .griglia.tre-foto .largo { grid-column: span 3; }
+    .griglia.tre-foto figcaption { font-size: .85rem; }
+    .anno-vigna figure:last-child { grid-column: span 2; }
+    .anno-vigna figure:last-child img { aspect-ratio: 3 / 2; }
   }
-  .annate li:first-child { border-top: 1px solid rgba(74,46,26,.18); }
-  .anno { font-size: 1.6rem; }
-  .nota { color: var(--tenue); font-size: 1.15rem; text-align: right; }
-  footer { text-align: center; color: var(--tenue); font-size: 1rem; margin-top: 1rem; }
 </style>
 </head>
 <body>
-<main>
+
+<header class="col">
+  <div class="sopra">Vino di casa · Valtellina</div>
   <h1>Vino Berlina</h1>
-  <p class="avviso">Vino di produzione propria, destinato esclusivamente al consumo familiare. Non è in vendita.</p>
-  <figure>
-    <img src="etichetta-fronte.jpg" width="1400" height="1400"
-         alt="Etichetta frontale di Vino Berlina: montagne, vigneti a terrazze, il sole e un padre che tiene per mano un bambino. Nebbiolo, Maroggia, Riserva. Senti l’odore della terra d’estate.">
+  <div class="sotto">Nebbiolo · Maroggia · Riserva</div>
+  <p class="avviso">Vino amatoriale, prodotto per uso personale e familiare. Non destinato alla vendita.</p>
+  <figure class="etichetta ombra">
+    <img src="etichetta-fronte.jpg" width="826" height="826"
+         alt="Etichetta frontale di Vino Berlina: le montagne della Valtellina, i terrazzamenti, il sole e un uomo dai capelli mossi che tiene per mano un bambino, dentro le curve della terra e della vite. Nebbiolo, Maroggia, Riserva. Senti l’odore della terra d’estate.">
   </figure>
-  <figure>
-    <img src="etichetta-retro.jpg" width="1400" height="1400" loading="lazy"
-         alt="Retro dell’etichetta: nato sui terrazzamenti ripidi di Maroggia, esposti a sud. Nebbiolo in purezza, note minerali, frutti rossi e ciliegia selvatica. Valtellina, Pedemonte. Fatto in casa da Mondora. Lieviti indigeni, fermentazione spontanea, nessun solfito aggiunto, contiene solfiti naturali, vegano. Riserva, 12,5% vol, 0,75 L.">
-  </figure>
+</header>
+
+<figure class="fascia">
+  <img src="foto/berlina-360-2014.jpg" width="1024" height="381" loading="lazy"
+       alt="Panorama a 360 gradi dalla vigna Berlina: filari, montagne e cielo">
+  <figcaption><a href="https://www.flickr.com/photos/10115955@N00/14485160320">360 gradi alla Berlina, luglio 2014</a></figcaption>
+</figure>
+
+<main class="col">
+
+  <section>
+    <h2>Un vino eroico</h2>
+    <div class="testo">
+      <p>Sulle terrazze di Maroggia, esposte a mezzogiorno, il sole scolpisce i pendii e la terra custodisce la vite. Berlina è il nome della vigna, sopra Pedemonte di Berbenno, con la Valtellina davanti e il Montespluga sullo sfondo.</p>
+      <p>In Valtellina la chiamano viticoltura eroica: muretti a secco, pendenze dove non sale nessuna macchina, tutto fatto a mano e a spalla, dalla potatura alla vendemmia. Qui cresce solo Nebbiolo.</p>
+    </div>
+    <div class="griglia tre-foto">
+      <figure class="largo">
+        <img src="foto/terrazzamenti-2009.jpg" width="1024" height="1011" loading="lazy" alt="Michele bagna i terrazzamenti, con la valle e il paese sotto">
+        <figcaption><a href="https://www.flickr.com/photos/10115955@N00/3654611861">Sui terrazzamenti, giugno 2009</a></figcaption>
+      </figure>
+      <figure>
+        <img src="foto/vigna-montespluga-2012.jpg" width="1024" height="768" loading="lazy" alt="Filari tra i fiori gialli, nuvole sul Montespluga innevato">
+        <figcaption><a href="https://www.flickr.com/photos/10115955@N00/7076263917">La vigna e il Montespluga, aprile 2012</a></figcaption>
+      </figure>
+      <figure>
+        <img src="foto/vigna-senape-2012.jpg" width="1024" height="768" loading="lazy" alt="Filari sul terrazzamento, senape in fiore e muretto a secco">
+        <figcaption><a href="https://www.flickr.com/photos/10115955@N00/6930186092">La vigna alla senape, aprile 2012</a></figcaption>
+      </figure>
+      <figure>
+        <img src="foto/filari-2014.jpg" width="1024" height="768" loading="lazy" alt="Filari di Nebbiolo in pendenza sotto il cielo azzurro">
+        <figcaption><a href="https://www.flickr.com/photos/10115955@N00/14038188543">I filari, aprile 2014</a></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Per mano</h2>
+    <div class="testo">
+      <p>Sull’etichetta c’è un uomo con i capelli mossi che tiene per mano un bambino. Camminano dentro le curve della terra e della vite, sotto le montagne e il sole.</p>
+      <p>È un papà che porta il figlio in vigna, come si è sempre fatto qui: si impara camminando tra i filari, guardando le mani di chi lavora, aspettando le stagioni.</p>
+      <p>Berlina è dedicato a questo: a quello che un papà insegna senza bisogno di dirlo, e che resta nella terra e nel vino.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Una vigna biodinamica</h2>
+    <div class="testo">
+      <p>Dal 2009 la vigna è coltivata in biodinamica. Niente concimi chimici né diserbanti: la terra si nutre di letame, compost e preparati, fatti in casa e distribuiti a mano seguendo le stagioni e la luna.</p>
+    </div>
+    <ul class="preparati">
+      <li><b>Cornoletame.</b> Letame di vacca chiuso nelle corna, interrato in autunno e dissotterrato in primavera. Si scioglie in acqua, si dinamizza per un’ora e si sparge sulla terra.</li>
+      <li><b>Cornosilice.</b> Quarzo macinato fine nelle corna, sotto terra per tutta l’estate. Si spruzza sulle foglie al mattino, per la luce.</li>
+      <li><b>Il cumulo.</b> Il compost della vigna, con i preparati di achillea, camomilla, ortica, quercia, tarassaco e valeriana.</li>
+    </ul>
+    <div class="griglia">
+      <figure>
+        <img src="foto/cornoletame-pronto-2009.jpg" width="1024" height="768" loading="lazy" alt="Corna di vacca riempite di letame, allineate e pronte per la buca">
+        <figcaption><a href="https://www.flickr.com/photos/10115955@N00/3959548808">Cornoletame pronto per la buca, settembre 2009</a></figcaption>
+      </figure>
+      <figure>
+        <img src="foto/cornoletame-buca-2011.jpg" width="768" height="1024" loading="lazy" alt="Decine di corna sistemate in fila dentro la buca">
+        <figcaption><a href="https://www.flickr.com/photos/10115955@N00/6246980033">A dimora il cornoletame, ottobre 2011</a></figcaption>
+      </figure>
+      <figure>
+        <img src="foto/corna-interrate-2012.jpg" width="768" height="1024" loading="lazy" alt="Corna nella terra scavata">
+        <figcaption><a href="https://www.flickr.com/photos/10115955@N00/8036943068">Il secondo piano di corna, settembre 2012</a></figcaption>
+      </figure>
+      <figure>
+        <img src="foto/dinamizzazione-2010.jpg" width="1024" height="768" loading="lazy" alt="Un braccio gira l’acqua in un grande catino per dinamizzare il preparato">
+        <figcaption><a href="https://www.flickr.com/photos/10115955@N00/4485377766">La dinamizzazione, 2010</a></figcaption>
+      </figure>
+      <figure>
+        <img src="foto/cumulo-2010.jpg" width="600" height="800" loading="lazy" alt="Il cumulo di compost nel prato, con le montagne dietro">
+        <figcaption><a href="https://www.flickr.com/photos/10115955@N00/4847354286">Il cumulo biodinamico, luglio 2010</a></figcaption>
+      </figure>
+      <figure>
+        <img src="foto/germoglio-2010.jpg" width="768" height="1024" loading="lazy" alt="Germoglio di vite giovane tra i pali">
+        <figcaption><a href="https://www.flickr.com/photos/10115955@N00/4653898918">Vigna biodinamica, maggio 2010</a></figcaption>
+      </figure>
+      <figure class="largo">
+        <img src="foto/cornosilice-2013.jpg" width="1022" height="266" loading="lazy" alt="Nube di cornosilice spruzzata sulla vigna, la valle sullo sfondo">
+        <figcaption><a href="https://www.flickr.com/photos/10115955@N00/10498098085">Cornosilice, maggio 2013</a></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>L’anno in vigna</h2>
+    <div class="anno-vigna">
+      <figure>
+        <img src="foto/nebbiolo-fiore-2013.jpg" width="1024" height="768" loading="lazy" alt="Nebbiolo in fiore">
+        <figcaption><span class="fase">Fioritura</span><a href="https://www.flickr.com/photos/10115955@N00/8984445369">giugno 2013</a></figcaption>
+      </figure>
+      <figure>
+        <img src="foto/nebbiolo-tramonto-2014.jpg" width="768" height="1024" loading="lazy" alt="Grappoli verdi controluce al tramonto">
+        <figcaption><span class="fase">Il grappolo</span><a href="https://www.flickr.com/photos/10115955@N00/14669537474">luglio 2014</a></figcaption>
+      </figure>
+      <figure>
+        <img src="foto/invaiatura-berlina-2014.jpg" width="768" height="1024" loading="lazy" alt="Grappolo che cambia colore">
+        <figcaption><span class="fase">Invaiatura</span><a href="https://www.flickr.com/photos/10115955@N00/14711704017">agosto 2014</a></figcaption>
+      </figure>
+      <figure>
+        <img src="foto/nebbiolo-maturo-2006.jpg" width="768" height="1024" loading="lazy" alt="Grappolo di Nebbiolo maturo, blu scuro">
+        <figcaption><span class="fase">Maturo</span><a href="https://www.flickr.com/photos/10115955@N00/269151620">ottobre 2006</a></figcaption>
+      </figure>
+      <figure>
+        <img src="foto/mosto-2018.jpg" width="768" height="1024" loading="lazy" alt="Vinacce di Nebbiolo nel mosto">
+        <figcaption><span class="fase">Il mosto</span><a href="https://www.flickr.com/photos/10115955@N00/43341647270">ottobre 2018</a></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Chi la coltiva</h2>
+    <div class="testo">
+      <p>La famiglia Mondora, con l’aiuto di tante mani amiche, a mano, una stagione dopo l’altra.</p>
+    </div>
+    <figure class="ritratto">
+      <img src="foto/michele-nebbiolo-2016.jpg" width="768" height="1024" loading="lazy" alt="Michele sorride sotto i grappoli maturi di Nebbiolo">
+      <figcaption><a href="https://www.flickr.com/photos/10115955@N00/29280553370">Sotto il Nebbiolo maturo, settembre 2016</a></figcaption>
+    </figure>
+    <div class="griglia tre-foto">
+      <figure>
+        <img src="foto/michele-atomizzatore-2014.jpg" width="768" height="1024" loading="lazy" alt="Michele con l’atomizzatore in spalla">
+        <figcaption><a href="https://www.flickr.com/photos/10115955@N00/14017781324">Con l’atomizzatore, aprile 2014</a></figcaption>
+      </figure>
+      <figure>
+        <img src="foto/michele-vigna-2016.jpg" width="768" height="1024" loading="lazy" alt="Michele tra le foglie">
+        <figcaption><a href="https://www.flickr.com/photos/10115955@N00/28334124784">Agosto 2016</a></figcaption>
+      </figure>
+      <figure>
+        <img src="foto/michele-2022.jpg" width="768" height="1024" loading="lazy" alt="Ritratto di Michele all’aperto, sorridente">
+        <figcaption><a href="https://www.flickr.com/photos/10115955@N00/52012352674">Più di 50 anni e nessuna voglia di farne, aprile 2022</a></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>In cantina</h2>
+    <ul class="cantina">
+      <li><span>Uva</span><span>Nebbiolo in purezza, da uva biodinamica</span></li>
+      <li><span>Fermentazione</span><span>spontanea, lieviti indigeni</span></li>
+      <li><span>Solfiti</span><span>nessuno aggiunto, contiene solfiti naturali</span></li>
+      <li><span>Profumo</span><span>note minerali, frutti rossi, ciliegia selvatica</span></li>
+      <li><span>Grado</span><span>Riserva · 12,5% vol · 0,75 L</span></li>
+      <li><span>Chiarificanti</span><span>nessuno di origine animale · vegano</span></li>
+    </ul>
+  </section>
+
   <section class="annate">
     <h2>Annate</h2>
     <ul>
@@ -67,7 +253,27 @@
       <li id="2020"><span class="anno">2020</span><span class="nota">solo acciaio</span></li>
     </ul>
   </section>
-  <footer>Fatto in casa da Mondora · Valtellina</footer>
+
+  <section>
+    <h2>L’etichetta, dietro</h2>
+    <figure class="retro ombra">
+      <img src="etichetta-retro.jpg" width="826" height="826" loading="lazy"
+           alt="Retro dell’etichetta, Vino rosso, Vino Berlina, da terrazze valtellinesi: sulle terrazze di Maroggia, esposte a mezzogiorno, il sole scolpisce i pendii e la terra custodisce la vite. Un vino sincero, fatto in casa a Pedemonte, Berbenno, da uva biodinamica. Fermentazione spontanea con lieviti indigeni, solfiti naturali, senza chiarificanti di origine animale. Note minerali e sentori di frutti rossi. Vino amatoriale, prodotto per uso personale e familiare, non destinato alla vendita. Riserva, 12,5% vol, 0,75 L. Vegano, prodotto in Italia, contiene solfiti naturali. QR code verso questa pagina.">
+    </figure>
+  </section>
+
 </main>
+
+<figure class="fascia">
+  <img src="foto/tramonto-berlina-2014.jpg" width="1024" height="758" loading="lazy" alt="Nuvole arancioni sopra le montagne, al tramonto dalla vigna Berlina">
+  <figcaption><a href="https://www.flickr.com/photos/10115955@N00/14785619791">Tramonto alla vigna Berlina, luglio 2014</a></figcaption>
+</figure>
+
+<footer>
+  <p>Fatto in casa da Mondora · Valtellina</p>
+  <p>Vino amatoriale, prodotto per uso personale e familiare, non destinato alla vendita.</p>
+  <p>Foto di Michele Mondora, da <a href="https://www.flickr.com/photos/10115955@N00">Flickr</a>.</p>
+</footer>
+
 </body>
 </html>
