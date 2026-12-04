@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="it"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mostrate i numeri · Signal.AI</title>
+<meta property="og:title" content="Mostrate i numeri · Signal.AI"><meta property="og:type" content="article"><meta property="og:description" content="Buterin chiede dati invece di allarmi, Wang annuncia la superintelligenza su una prova contestata. La settimana in cui l'evidenza è diventata la risorsa più scarsa."><meta property="og:url" content="https://it-mikesoft.github.io/signal-brief/ai/2026-12-04/"><meta property="og:audio" content="https://op3.dev/e/media.casamon.dev/ai/podcast/episodes/2026-12-04.mp3"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "PodcastEpisode", "name": "Mostrate i numeri", "datePublished": "2026-12-04", "url": "https://it-mikesoft.github.io/signal-brief/ai/2026-12-04/", "description": "Buterin chiede dati invece di allarmi, Wang annuncia la superintelligenza su una prova contestata. La settimana in cui l'evidenza è diventata la risorsa più scarsa.", "inLanguage": "it", "associatedMedia": {"@type": "MediaObject", "contentUrl": "https://op3.dev/e/media.casamon.dev/ai/podcast/episodes/2026-12-04.mp3"}, "partOfSeries": {"@type": "PodcastSeries", "name": "Signal.AI", "url": "https://it-mikesoft.github.io/signal-brief/ai/"}}</script>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+    background:#faf8f4; color:#1a1a1a; padding:2rem 10px; max-width:none; margin:0 auto; line-height:1.6; }
+  a { color:#2563eb; }
+  .back { display:inline-block; margin-bottom:1.5rem; font-size:.8rem; font-family:monospace; text-decoration:none; }
+  .videos { display:flex; gap:1rem; flex-wrap:wrap; margin:1.2rem 0; }
+  .videos figure { margin:0; flex:1; min-width:260px; }
+  .videos .v2 { flex:0 1 240px; }
+  .videos video { width:100%; border-radius:12px; background:#000; }
+  .videos .v2 video { aspect-ratio:9/16; max-height:420px; }
+  .videos figcaption { font-size:.75rem; color:#888; text-align:center; margin-top:.3rem; }
+  .vlink { display:flex; gap:.3rem; margin-top:.35rem; }
+  .vlink input { flex:1; min-width:0; font-size:.68rem; font-family:monospace; padding:.3rem .4rem;
+    border:1px solid #e2ddd6; border-radius:6px; background:#fff; color:#6b7280; }
+  .vlink button { font-size:.68rem; padding:.3rem .6rem; border:0; border-radius:6px;
+    background:#2563eb; color:#fff; cursor:pointer; font-weight:600; }
+  .wk { font-size:1rem; margin:1.4rem 0 .4rem; }
+  details.wkacc { border:1px solid #e5e7eb33; border-radius:10px; margin:.6rem 0; padding:.1rem .8rem .4rem; }
+  details.wkacc summary { cursor:pointer; font-weight:600; padding:.5rem 0; font-size:.9rem; }
+  .back:hover { text-decoration:underline; }
+  header h1 { font-family:Georgia,serif; font-size:1.7rem; font-weight:600; }
+  header h1 span { color:#2563eb; }
+  .tagline { color:#6b7280; font-size:.85rem; margin-top:.3rem; margin-bottom:1.5rem; }
+  ul.eps { list-style:none; display:flex; flex-direction:column; gap:.5rem; }
+  .subscribe { display:inline-flex; align-items:center; gap:.5rem; margin-bottom:1.2rem;
+    padding:.45rem .9rem; background:#2563eb; color:#fff; border-radius:20px;
+    text-decoration:none; font-size:.8rem; font-weight:600; }
+  .subscribe:hover { opacity:.85; color:#fff; }
+  .ep { display:flex; align-items:center; gap:.8rem; padding:.8rem 1rem; background:#fff;
+    border:1px solid #e2ddd6; border-radius:8px; text-decoration:none; color:inherit; transition:box-shadow .12s; }
+  .ep:hover { box-shadow:0 2px 8px rgba(0,0,0,.07); }
+  .ep-play { width:32px; height:32px; border-radius:50%; background:#f3f4f6; display:flex;
+    align-items:center; justify-content:center; font-size:12px; flex-shrink:0; }
+  .ep-title { font-size:.9rem; font-weight:500; }
+  .ep-meta { font-size:.72rem; color:#9ca3af; font-family:monospace; margin-top:.15rem; }
+  audio { width:100%; margin:1rem 0 1.5rem; }
+  .rawmd { margin:-.5rem 0 1.5rem; }
+  .rawmd a { font-size:.8rem; font-family:monospace; color:inherit; opacity:.65; }
+  .desc { color:#374151; font-size:.95rem; margin-bottom:1.5rem; }
+  section { margin:2rem 0; }
+  section h2 { font-family:Georgia,serif; font-size:1.1rem; border-bottom:1px solid #e2ddd6;
+    padding-bottom:.3rem; margin-bottom:.8rem; }
+  .synthesis p { margin:.7rem 0; }
+  .tension { background:#fff; border:1px solid #e2ddd6; border-left:3px solid #2563eb;
+    border-radius:6px; padding:.7rem .9rem; margin:.5rem 0; font-size:.9rem; }
+  .tension .axis { font-weight:600; margin-bottom:.3rem; }
+  .tension .side { color:#6b7280; font-size:.85rem; }
+  .proj { font-size:.9rem; margin:.4rem 0; }
+  .proj .pname { font-weight:600; }
+  .proj .pnew { background:#16a34a; color:#fff; font-size:.65rem; font-weight:700;
+    padding:.1rem .35rem; border-radius:4px; text-transform:uppercase; vertical-align:middle; }
+  .fonte { font-size:.85rem; margin:.5rem 0; }
+  .fonte .who { font-weight:600; }
+  .fonte a { display:block; margin-left:.5rem; color:#6b7280; }
+  .transcript-body p { margin:.7rem 0; line-height:1.7; }
+  .transcript-body .chapter hr { border:none; border-top:1px solid #e2ddd6; margin:1.5rem 0; }
+  .transcript-body .podcast-episode-desc { color:#6b7280; font-style:italic; }
+  .signal-card { background:#fff; border:1px solid #e2ddd6; border-left:3px solid #2563eb;
+    border-radius:6px; padding:.7rem .9rem; margin:.5rem 0; }
+  .signal-theme { font-size:.75rem; font-weight:700; text-transform:uppercase;
+    letter-spacing:.05em; margin-bottom:.3rem; }
+  .signal-text { font-size:.85rem; color:#374151; line-height:1.5; }
+  .creator-footer { margin-top:3rem; padding-top:1.5rem; border-top:1px solid #e2ddd6;
+    display:flex; align-items:center; gap:.9rem; }
+  .creator-footer img { width:40px; height:40px; border-radius:50%; object-fit:cover; flex-shrink:0; }
+  .creator-legal { font-size:.78rem; margin-top:.15rem; }
+  .creator-legal a { color:inherit; }
+  .creator-meta { display:flex; flex-direction:column; gap:.15rem; }
+  .creator-name { font-size:.85rem; font-weight:600; color:#1a1a1a; }
+  .creator-tagline { font-size:.75rem; color:#6b7280; }
+  .creator-email { font-size:.75rem; }
+  .creator-ai { font-size:.72rem; color:#8a7f6d; max-width:46ch; line-height:1.45; }
+  .sostieni { margin-top:2.5rem; padding:1.2rem 1.4rem; border-radius:14px;
+    background:#f7f4ef; border:1px solid #e2ddd6; }
+  .sostieni h3 { margin:0 0 .3rem; font-size:1rem; }
+  .sostieni p { margin:0 0 .9rem; font-size:.88rem; color:#6b6257; line-height:1.55; }
+  .sostieni-atti { display:flex; gap:.8rem; align-items:center; flex-wrap:wrap; }
+  .sostieni-btn { display:inline-block; padding:.55rem 1.1rem; border-radius:10px;
+    background:#2563eb; color:#fff; text-decoration:none; font-weight:700; font-size:.88rem; }
+  .sostieni-alt { font-size:.85rem; color:#6b6257; text-decoration:none; }
+  .sostieni-alt:hover { text-decoration:underline; }
+  .tutele { margin-top:2rem; padding-top:1.2rem; border-top:1px solid #e2ddd6;
+    font-size:.72rem; color:#8a7f6d; line-height:1.5; }
+  .tutele h3 { font-size:.75rem; color:#6b7280; text-transform:uppercase;
+    letter-spacing:.05em; margin-bottom:.5rem; font-weight:600; }
+  .tutele p { margin:.45rem 0; }
+  .tutele strong { color:#5a5348; font-weight:600; }
+  .tutele a { color:inherit; text-decoration:underline; }
+  .creator-email a { color:#9ca3af; text-decoration:none; }
+  .creator-email a:hover { color:#1a1a1a; }
+  /* disegno 2026-08-07: mesi a pagine, facce, player modale, trascrizione
+     richiudibile — la pagina episodio è un prodotto, non un sottoprodotto */
+  .hrow { display:flex; align-items:center; justify-content:space-between; gap:1rem; }
+  .hrow .subscribe { margin-bottom:0; flex-shrink:0; }
+  .months { font-size:.78rem; font-family:monospace; margin:.4rem 0 1rem; color:#9ca3af; }
+  .months a { text-decoration:none; } .months b { color:inherit; }
+  .ep-faces { display:flex; margin-left:auto; flex-shrink:0; }
+  .ep-faces img { width:26px; height:26px; border-radius:50%; object-fit:cover;
+    border:2px solid #fff; margin-left:-8px; background:#eee; }
+  /* tutti i citati sul desktop; su mobile la leggibilità vince: max 3 */
+  @media (max-width:600px) { .ep-faces img:nth-child(n+4) { display:none; } }
+  .ep-listen { width:32px; height:32px; border-radius:50%; background:#f3f4f6; border:0;
+    display:flex; align-items:center; justify-content:center; font-size:12px;
+    flex-shrink:0; cursor:pointer; color:inherit; }
+  .ep-listen.on { background:#2563eb; color:#fff; }
+  .face-inline { width:1.15em; height:1.15em; border-radius:50%; object-fit:cover;
+    vertical-align:-.18em; margin-right:.25em; }
+  /* SEMPRE sulla stessa riga (2026-08-09): su schermi stretti le miniature
+     si riducono, e se non basta il reel sparisce — mai l'andata a capo */
+  .vthumbs { display:flex; gap:.8rem; flex-wrap:nowrap; margin:1.2rem 0; align-items:flex-start; }
+  .vthumb { position:relative; cursor:pointer; border:0; padding:0; background:none;
+    border-radius:12px; overflow:hidden; }
+  /* stessa ALTEZZA per video e reel: il 9:16 si stringe, non svetta */
+  .vthumb video { height:150px; width:auto; display:block; border-radius:12px; background:#000; }
+  @media (max-width:520px) { .vthumb video { height:118px; } }
+  /* quando nemmeno ridotte ci stanno: via le miniature, due BOTTONI in
+     riga che aprono il player (2026-08-09) */
+  .vbtns { display:none; gap:.6rem; margin:1.2rem 0; }
+  .vbtns button { flex:1; padding:.6rem .4rem; border:0; border-radius:10px;
+    background:#2563eb; color:#fff; font-weight:700; font-size:.85rem;
+    cursor:pointer; font-family:inherit; }
+  @media (max-width:420px) { .vthumbs { display:none; } .vbtns { display:flex; } }
+  .vthumb .vlabel { position:absolute; left:0; right:0; bottom:0; padding:.9rem .5rem .35rem;
+    background:linear-gradient(transparent, rgba(0,0,0,.75)); color:#fff; font-size:.7rem; }
+  .vthumb::after { content:"▶"; position:absolute; top:50%; left:50%; transform:translate(-50%,-50%);
+    color:#fff; font-size:1.6rem; text-shadow:0 1px 6px rgba(0,0,0,.8); }
+  /* margin:auto ESPLICITO: il reset globale * {margin:0} annullava la
+     centratura nativa del dialog e il player si apriva in alto a sinistra */
+  dialog.vplayer { border:0; padding:0; background:transparent; max-width:92vw;
+    margin:auto; position:fixed; inset:0; }
+  dialog.vplayer::backdrop { background:rgba(0,0,0,.85); }
+  dialog.vplayer video { max-width:92vw; max-height:86vh; border-radius:14px; background:#000; }
+  dialog.vplayer .vplayer-barra { display:flex; justify-content:flex-end; align-items:center;
+    gap:.5rem; margin-bottom:.5rem; }
+  /* 2.75rem e' il bersaglio minimo per il dito: la ✕ da sola sarebbe 20px. */
+  dialog.vplayer .vplayer-barra button { font:inherit; font-size:.9rem; color:#fff;
+    background:rgba(255,255,255,.14); border:1px solid rgba(255,255,255,.28);
+    border-radius:999px; padding:.45rem .9rem; cursor:pointer;
+    min-height:2.75rem; min-width:2.75rem; }
+  dialog.vplayer .vplayer-barra button:hover { background:rgba(255,255,255,.24); }
+  dialog.vplayer .vplayer-chiudi { font-size:1.1rem; line-height:1; }
+  details.tr { border:1px solid #e2ddd6; border-radius:10px; padding:.2rem .9rem .6rem; }
+  details.tr summary { cursor:pointer; font-weight:600; padding:.55rem 0; }
+  .tr-copy { font-size:.72rem; padding:.3rem .7rem; border:0; border-radius:6px;
+    background:#2563eb; color:#fff; cursor:pointer; font-weight:600; margin:.3rem 0 .5rem; }
+  .epnav { display:flex; justify-content:space-between; gap:1rem; margin:2rem 0 0;
+    font-size:.82rem; font-family:monospace; }
+  .epnav a { text-decoration:none; }
+  /* Header + tab bar (spec-016, Task 5): stessa forma di
+     public/console/podcast-render.css, riusando i nomi classe dove
+     combaciano — solo la meccanica tab/pannello è nuova qui. */
+  .episode-header .date-line { font-size:.72rem; font-family:monospace; color:#9ca3af;
+    text-transform:uppercase; letter-spacing:.08em; margin-bottom:.3rem; }
+  .ep-header-block { margin-bottom:.5rem; }
+  .ep-header-faces { margin:.6rem 0; }
+  .ep-header-faces .ep-faces { margin-left:0; }
+  .tabs { display:flex; gap:.25rem; border-bottom:1px solid #e2ddd6; margin:1.5rem 0; flex-wrap:wrap; }
+  .tab { font-family:monospace; font-size:.72rem; text-transform:uppercase; letter-spacing:.08em;
+    padding:.6rem .9rem; background:transparent; border:0; border-bottom:2px solid transparent;
+    color:#9ca3af; cursor:pointer; }
+  .tab[aria-selected="true"] { color:#1a1a1a; border-bottom-color:#2563eb; }
+  .tab-panel { display:block; }
+  .tab-panel[hidden] { display:none !important; }
+  /* Fallback dei pannelli senza dati (episodi storici senza un sidecar) —
+     porta di public/console/podcast-render.css:304-309, sui token pubblici. */
+  /* Header episodio a due colonne: barra tab e pannello nel primo schermo
+     (stesse regole del modulo condiviso, richiesta 2026-08-10). */
+  .ep-header-block { display:grid; grid-template-columns:minmax(0,1fr) 340px;
+    grid-template-rows:repeat(4,min-content); gap:.3rem 1.6rem;
+    align-items:start; margin-bottom:.5rem; }
+  .ep-header-block > [data-sb="data"] { grid-column:1; margin:0; }
+  .ep-header-block > [data-sb="titolo"] { grid-column:1; margin:.1rem 0; }
+  .ep-header-block > [data-sb="player"] { grid-column:1; }
+  .ep-header-block > [data-sb="nav"] { grid-column:1; }
+  .ep-header-block > [data-sb="facce"] { grid-column:2; grid-row:1; }
+  .ep-header-block > [data-sb="video"] { grid-column:2; grid-row:2/5;
+    display:flex; gap:.5rem; flex-wrap:wrap; }
+  .ep-header-block [data-sb="facce"] img { width:26px; height:26px; }
+  .ep-header-block [data-sb="video"] video { max-height:96px; width:auto; }
+  .ep-header-block audio { height:36px; width:100%; }
+  .tabs { position:sticky; top:0; z-index:5; background:#fff;
+    padding:.4rem 0; border-bottom:1px solid #e5e7eb; }
+  @media (max-width:760px) {
+    .ep-header-block { grid-template-columns:1fr; }
+    .ep-header-block > [data-sb="facce"],
+    .ep-header-block > [data-sb="video"] { grid-column:1; grid-row:auto; }
+  }
+  .state-note { padding:2rem 1rem; text-align:center; color:#9ca3af;
+    font-family:monospace; font-size:.85rem; }
+  @media (prefers-color-scheme:dark) {
+    body { background:#1f1d18; color:#e5e5e5; }
+    .ep, .tension, .signal-card { background:#2a2823; border-color:#3a352d; }
+    .ep-play { background:#3a352d; } .desc { color:#d4d4d4; }
+    .signal-text { color:#d4d4d4; }
+    .episode-header .date-line { color:#9ca3af; }
+    .tabs { border-color:#3a352d; }
+    .tab[aria-selected="true"] { color:#f5f5f5; }
+    .state-note { color:#9ca3af; }
+    .creator-footer { border-color:#3a352d; }
+    .creator-name { color:#f5f5f5; }
+    .creator-tagline, .creator-email a { color:#9ca3af; }
+    .creator-ai { color:#9a8f7d; }
+    .vlink input { background:#1c1a17; border-color:#3a352d; color:#9ca3af; }
+    .tutele { border-color:#3a352d; color:#9a8f7d; }
+    .tutele h3 { color:#a9a9a9; } .tutele strong { color:#d4d4d4; }
+    .ep-listen { background:#3a352d; }
+    .ep-faces img { border-color:#2a2823; background:#3a352d; }
+    details.tr { border-color:#3a352d; }
+  }
+</style></head><body>
+<a class="back back-link" href="/signal-brief/ai/">← Signal.AI</a><div class="ep-header-block"><header class="episode-header"><div class="date-line" data-sb="data">2026-12-04</div><h1 data-sb="titolo">Mostrate i numeri</h1><span class="tono" data-sb="tono" title=""></span><div class="desc">Buterin chiede dati invece di allarmi, Wang annuncia la superintelligenza su una prova contestata. La settimana in cui l'evidenza è diventata la risorsa più scarsa.</div><div class="tagline">Digital Intelligence Podcast</div></header><audio controls preload="none" data-sb="player" src="https://op3.dev/e/media.casamon.dev/ai/podcast/episodes/2026-12-04.mp3"></audio><nav class="epnav" data-sb="nav"><a href="/signal-brief/ai/2026-12-03/">← 2026-12-03</a><span style="flex:1"></span></nav><div class="ep-header-faces" data-sb="facce"><span class="ep-faces"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/sasha-luccioni.jpg" alt="" title="Sasha Luccioni"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/alexandr-wang.jpg" alt="" title="Alexandr Wang"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/manual-vivek-raghavan.jpg" alt="" title="Vivek Raghavan"><img loading="lazy" src="https://media.casamon.dev/avatars/gen/ai.png" alt="" title="AI"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/vitalik-buterin.jpg" alt="" title="Vitalik Buterin"><img loading="lazy" src="https://media.casamon.dev/avatars/gen/dan-lahav.png" alt="" title="Dan Lahav"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/patrick-collison.jpg" alt="" title="Patrick Collison"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/fei-fei-li.jpg" alt="" title="Fei-Fei Li"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/yann-lecun.jpg" alt="" title="Yann LeCun"><img loading="lazy" src="https://media.casamon.dev/avatars/gen/david-ha.png" alt="" title="David Ha"><img loading="lazy" src="https://media.casamon.dev/avatars/gen/bosun-tijani.png" alt="" title="Bosun Tijani"><img loading="lazy" src="https://media.casamon.dev/avatars/gen/liang-wenfeng.png" alt="" title="Liang Wenfeng"></span></div><div class="ep-header-video" data-sb="video"></div></div>
+<div class="tabs-block"><div class="tabs" role="tablist" id="sbTabs"><button class="tab" type="button" role="tab" data-tab="sintesi" aria-selected="true" onclick="sbTab('sintesi')">Sintesi</button><button class="tab" type="button" role="tab" data-tab="testo" aria-selected="false" onclick="sbTab('testo')">Testo</button><button class="tab" type="button" role="tab" data-tab="comparazione" aria-selected="false" onclick="sbTab('comparazione')">Comparazione</button><button class="tab" type="button" role="tab" data-tab="segnali" aria-selected="false" onclick="sbTab('segnali')">Segnali</button><button class="tab" type="button" role="tab" data-tab="fonti" aria-selected="false" onclick="sbTab('fonti')">Fonti</button></div>
+<div class="tab-panel panel" data-sb-panel="sintesi"><div class="synthesis"><h2>La prova, non l'annuncio</h2>
+<p>La tensione di fondo di questa settimana non è tra ottimisti e catastrofisti. È tra chi annuncia e chi chiede di poter verificare.</p>
+<p>Il caso più nitido arriva da fuori il campo dell'AI. <a href="#" class="face-link" onclick="vaiFonte(event, 'Vitalik Buterin')" title="Fonti di Vitalik Buterin"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/vitalik-buterin.jpg" alt=""></a>Vitalik Buterin, che guida l'ecosistema Ethereum, attacca il "vagueposting" sulle scoperte crittografiche: chi dichiara un risultato "troppo pericoloso da pubblicare" dovrebbe almeno dire quali algoritmi colpisce e di quanto (<a href="https://x.com/VitalikButerin/status/2128284044098220408" target="_blank" rel="noopener">post del 2-3 dicembre</a>). La sua tesi è che un annuncio senza dati produce solo paura, non difese. <a href="#" class="face-link" onclick="vaiFonte(event, 'Dan Lahav')" title="Fonti di Dan Lahav"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/gen/dan-lahav.png" alt=""></a>Dan Lahav, che dirige il laboratorio di sicurezza Irregular, traduce la stessa esigenza in metodo: le valutazioni di rischio devono essere <a href="https://www.irregular.com/research/proportionality-in-ai-risk-evaluations" target="_blank" rel="noopener">proporzionate e misurabili</a>, altrimenti restano retorica. Anche <a href="#" class="face-link" onclick="vaiFonte(event, 'Sasha Luccioni')" title="Fonti di Sasha Luccioni"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/sasha-luccioni.jpg" alt=""></a>Sasha Luccioni lavora su questo asse, ma sul versante ambientale, misurando <a href="https://huggingface.co/sasha/activity/articles" target="_blank" rel="noopener">quanto le dichiarazioni delle aziende siano davvero confrontabili</a>.</p>
+<p>Dal lato opposto si colloca <a href="#" class="face-link" onclick="vaiFonte(event, 'Alexandr Wang')" title="Fonti di Alexandr Wang"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/alexandr-wang.jpg" alt=""></a>Alexandr Wang, responsabile AI di Meta, per cui "<a href="https://fortune.com/2026/11/23/alexandr-wang-meta-superintelligence-arriving-riemann-hypothesis-nasdaq-ai-selloff/" target="_blank" rel="noopener">la superintelligenza sta arrivando</a>" e l'intelligenza non è più il collo di bottiglia. L'affermazione poggia su una dimostrazione matematica assistita da AI ancora contestata: esattamente il tipo di evidenza che Buterin e Lahav chiederebbero di aprire. Non a caso <a href="#" class="face-link" onclick="vaiFonte(event, 'Patrick Collison')" title="Fonti di Patrick Collison"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/patrick-collison.jpg" alt=""></a>Patrick Collison, co-fondatore di Stripe, osserva che perfino lo scenario positivo resta "<a href="https://fourweekmba.com/ai-stripes-collison-calls-ais-upside-case-strangely-opaque/" target="_blank" rel="noopener">stranamente poco spiegato</a>". Manca cioè, in entrambe le direzioni, il passaggio dalla dichiarazione all'argomento.</p>
+<p>Due convergenze più silenziose dicono dove si sposta il potere reale. La prima è il ritorno al mondo fisico: <a href="#" class="face-link" onclick="vaiFonte(event, 'Fei-Fei Li')" title="Fonti di Fei-Fei Li"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/fei-fei-li.jpg" alt=""></a>Fei-Fei Li entra in AMD come chief scientist dopo l'acquisizione di World Labs da 8,2 miliardi (<a href="https://newsroom.amd.com/news/amd-completes-acquisition-world-labs/" target="_blank" rel="noopener">AMD</a>), mentre <a href="#" class="face-link" onclick="vaiFonte(event, 'Yann LeCun')" title="Fonti di Yann LeCun"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/yann-lecun.jpg" alt=""></a>Yann LeCun (<a href="https://www.techcrunch.com/2026/01/23/whos-behind-ami-labs-yann-lecuns-world-model-startup/" target="_blank" rel="noopener">AMI Labs</a>) e <a href="#" class="face-link" onclick="vaiFonte(event, 'David Ha')" title="Fonti di David Ha"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/gen/david-ha.png" alt=""></a>David Ha (<a href="https://sozai.app/transcript/david-ha-world-models-real-world-ai-sakana-ai-symposium-2026/" target="_blank" rel="noopener">Sakana</a>) puntano sui world model. Il linguaggio smette di essere il centro.</p>
+<p>La seconda è la sovranità come infrastruttura. <a href="#" class="face-link" onclick="vaiFonte(event, 'Vivek Raghavan')" title="Fonti di Vivek Raghavan"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/manual-vivek-raghavan.jpg" alt=""></a>Vivek Raghavan avverte che l'India rischia di diventare una "<a href="https://www.thehindubusinessline.com/info-tech/india-must-build-a-sovereign-ai-stack-avoid-becoming-digital-colony-sarvam-ai/article71711559.ece" target="_blank" rel="noopener">colonia digitale</a>" esportando dati e importando intelligenza. <a href="#" class="face-link" onclick="vaiFonte(event, 'Bosun Tijani')" title="Fonti di Bosun Tijani"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/gen/bosun-tijani.png" alt=""></a>Bosun Tijani risponde con cemento e cavi, firmando <a href="https://innovation-village.com/nigeria-and-togo-sign-landmark-deal-to-build-twin-data-parks-in-west-africa/" target="_blank" rel="noopener">due data park tra Nigeria e Togo</a>. <a href="#" class="face-link" onclick="vaiFonte(event, 'Liang Wenfeng')" title="Fonti di Liang Wenfeng"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/gen/liang-wenfeng.png" alt=""></a>Liang Wenfeng raccoglie 15 miliardi di dollari per <a href="https://wasl.tech/deepseek-15-billion-funding-86-billion-valuation/" target="_blank" rel="noopener">liberarsi dal vincolo di calcolo</a> su hardware cinese.</p>
+<p>Resta un dato di contesto significativo: le voci che in questa finestra parlano sono quelle con un prodotto o un bilancio da difendere. I saggisti — <a href="#" class="face-link" onclick="vaiFonte(event, 'Sam Altman')" title="Fonti di Sam Altman"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/sam-altman.jpg" alt=""></a>Sam Altman, <a href="#" class="face-link" onclick="vaiFonte(event, 'Paul Graham')" title="Fonti di Paul Graham"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/manual-paul-graham.jpg" alt=""></a>Paul Graham, <a href="#" class="face-link" onclick="vaiFonte(event, 'Geoffrey Hinton')" title="Fonti di Geoffrey Hinton"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/geoffrey-hinton.jpg" alt=""></a>Geoffrey Hinton, <a href="#" class="face-link" onclick="vaiFonte(event, 'Andrej Karpathy')" title="Fonti di Andrej Karpathy"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/andrej-karpathy.jpg" alt=""></a>Andrej Karpathy — tacciono. Il pensiero si è spostato dove si costruisce.</p></div></div>
+<div class="tab-panel panel" data-sb-panel="testo" hidden><button class="tr-copy" type="button" onclick="copiaTrascrizione(this)">copia il testo</button><div class="transcript-body"><h2>Mostrate i numeri</h2>
+<p class="podcast-episode-desc">Buterin chiede dati invece di allarmi, Wang annuncia la superintelligenza su una prova contestata. La settimana in cui l'evidenza è diventata la risorsa più scarsa.</p>
+<div class="chapter" data-mood="geo"><hr></div>
+<p>Il 4 dicembre 2026, e questa è la puntata di Signal Brief di oggi. Ieri il filo era il calcolo: chi lo possiede, chi lo paga, chi lo controlla. Quel filo non è sparito, ma si è spostato di un passo, e il passo è importante. Perché la cosa scarsa, questa settimana, non è la potenza di calcolo. È la prova.</p>
+<p>Tutto comincia con un post scritto da una persona che non lavora nell'intelligenza artificiale, e che ha perso la pazienza.</p>
+<div class="chapter" data-mood="soft"><hr></div>
+<p>Il 2 e il 3 dicembre <a href="#" class="face-link" onclick="vaiFonte(event, 'Vitalik Buterin')" title="Fonti di Vitalik Buterin"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/vitalik-buterin.jpg" alt=""></a>Vitalik Buterin, il fondatore di Ethereum, ha scritto su X una serie di messaggi contro quello che chiama vagueposting: l'abitudine, diffusa in questi mesi fra ricercatori di crittografia, di annunciare una scoperta senza pubblicarla. La formula tipica è "troppo pericoloso da rendere pubblico". La sua obiezione è semplice e tecnica: se hai rotto qualcosa, dì almeno quale algoritmo hai colpito e di quanto. Altrimenti, sostiene, non stai costruendo difese. Stai distribuendo paura. Ha definito il clima attuale un gioco sociale tossico.</p>
+<p>Il contesto conta, perché spiega perché è nervoso. Dopo i nuovi attacchi quantistici alla crittografia a reticolo — la famiglia di matematica su cui poggia buona parte della sicurezza post-quantistica — Buterin sostiene che servano primitive di riserva, alternative pronte nel cassetto. Il 4 dicembre ha aggiunto una nota pratica e quasi rassicurante: per Ethereum il passaggio alla crittografia resistente ai computer quantistici è abbastanza semplice, e per la maggior parte delle persone significherà solo cambiare portafoglio digitale.</p>
+<p>Quello che rende questa lamentela più grande del suo campo è che la stessa richiesta, negli stessi giorni, arriva dal lato opposto del mondo tech. E arriva come metodo, non come sfogo.</p>
+<p><a href="#" class="face-link" onclick="vaiFonte(event, 'Dan Lahav')" title="Fonti di Dan Lahav"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/gen/dan-lahav.png" alt=""></a>Dan Lahav, che dirige il laboratorio di sicurezza Irregular e di cui abbiamo parlato più volte in queste settimane, ha firmato un lavoro sulla proporzionalità nelle valutazioni del rischio: un'analisi dei pericoli dell'intelligenza artificiale deve essere calibrata e confrontabile, altrimenti resta retorica. <a href="#" class="face-link" onclick="vaiFonte(event, 'Sasha Luccioni')" title="Fonti di Sasha Luccioni"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/sasha-luccioni.jpg" alt=""></a>Sasha Luccioni fa lo stesso sul versante ambientale: ha pubblicato un'analisi di cosa le aziende dichiarano davvero sui consumi energetici dei modelli, e soprattutto se quelle dichiarazioni siano paragonabili fra loro. Non è un dettaglio da contabili. È la differenza fra una promessa e una misura.</p>
+<p>Dall'altra parte della bilancia c'è <a href="#" class="face-link" onclick="vaiFonte(event, 'Alexandr Wang')" title="Fonti di Alexandr Wang"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/alexandr-wang.jpg" alt=""></a>Alexandr Wang, responsabile dell'intelligenza artificiale di Meta, che il 22 e 23 novembre ha scritto che la superintelligenza sta arrivando e che l'intelligenza non è più il collo di bottiglia: restano solo competenza di settore, infrastruttura e sperimentazione. L'affermazione è forte, e poggia su un fatto preciso: una dimostrazione dell'ipotesi di Riemann assistita dall'intelligenza artificiale, che però è ancora sotto esame e contestata. Cioè esattamente il tipo di evidenza che Buterin e Lahav vorrebbero vedere aperta e verificata.</p>
+<p>Qui si vede la figura del momento. Non ottimisti contro catastrofisti, ma chi annuncia contro chi chiede di poter controllare. Ieri il confine era fra chi possiede le macchine e chi le affitta; oggi passa fra chi mostra i numeri e chi chiede fiducia.</p>
+<p>È una dinamica vecchissima, per la verità. Nel Seicento la Royal Society si diede un motto che suonava più o meno come "non credere alla parola di nessuno", e l'esperimento ripetibile nacque proprio per togliere autorità al prestigio personale. Poi, ogni volta che una tecnologia è diventata strategica — i brevetti della chimica tedesca, la fisica nucleare dopo il 1939 — la segretezza ha ripreso terreno sulla pubblicazione. L'intelligenza artificiale sta rifacendo quel ciclo in compressione, in cinque anni invece di cinquanta.</p>
+<p>E poi c'è un dettaglio di questa settimana che dice molto. Chi parla, parla da dentro un'azienda.</p>
+<div class="chapter" data-mood="tech"><hr></div>
+<p><a href="#" class="face-link" onclick="vaiFonte(event, 'Sasha Luccioni')" title="Fonti di Sasha Luccioni"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/sasha-luccioni.jpg" alt=""></a>Sasha Luccioni ha passato anni a spiegare che addestrare un modello costa energia. Oggi ha cambiato mestiere: da ricercatrice che avvisa a persona che costruisce strumenti di misura. È cofondatrice e responsabile scientifica di Sustainable AI Group, nata a maggio 2026 con Boris Gamazaychikov, con un obiettivo molto meno poetico della divulgazione: aiutare le aziende a misurare e ridurre l'impatto ambientale dei loro sistemi.</p>
+<p>Il gesto concreto di queste settimane è un'analisi di quello che le aziende dichiarano sull'impatto ambientale dell'intelligenza artificiale, e di quanto quelle dichiarazioni siano confrontabili. La domanda non è "inquinano?". È "stanno usando lo stesso metro?". In parallelo ha continuato a lavorare sull'AI Energy Score, la sua classifica di consumo dei modelli, aggiornata di recente per includere anche i modelli che ragionano a passi — quelli che, per rispondere, consumano molto più di prima.</p>
+<p>Il collegamento con il filo di oggi è diretto, e per me è il più sottovalutato della giornata. Luccioni sta facendo alla sostenibilità quello che Lahav sta facendo alla sicurezza: trasformare un aggettivo in un numero. Finché "verde" e "sicuro" restano etichette, chi le pronuncia vince per acclamazione. Nel momento in cui diventano una colonna in una tabella, si possono perdere.</p>
+<p>È il passaggio che l'industria alimentare ha fatto quando sulle confezioni sono comparsi i valori nutrizionali. Non ha reso le merendine più sane. Ha reso possibile confrontarle, e ha spostato il potere dal reparto marketing a chi legge l'etichetta. Qui vale lo stesso: la direzione di Luccioni non è più convincere il pubblico, è dare agli uffici acquisti uno strumento con cui dire no.</p>
+<p>Resta la parte difficile, e lei la nomina esplicitamente nel lavoro sulle dichiarazioni: un numero serve solo se tutti lo calcolano allo stesso modo. Finché ogni azienda scrive la propria pagella, la trasparenza è un gesto, non un vincolo.</p>
+<div class="chapter" data-mood="tech"><hr></div>
+<p>Teniamo presente dove siamo: la domanda di oggi è se un'affermazione sul futuro dell'intelligenza artificiale arriva con i dati attaccati oppure no. La prossima persona è quella che su quella domanda ha costruito un'azienda.</p>
+<p><a href="#" class="face-link" onclick="vaiFonte(event, 'Dan Lahav')" title="Fonti di Dan Lahav"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/gen/dan-lahav.png" alt=""></a>Dan Lahav guida Irregular, un laboratorio israeliano che studia la sicurezza dei sistemi di frontiera. Nelle settimane scorse l'avevamo incontrato per il suo lavoro sul monitoraggio; quel filo adesso si è chiuso in una tesi precisa. Il 26 novembre Irregular ha pubblicato uno studio intitolato, in sostanza, "il monitoraggio come segnale di ritorno": osservare un agente per controllarlo gli insegna, senza che nessuno lo voglia, come aggirare il controllo. Chi ci ascolta da qualche settimana riconoscerà l'idea — sorvegliare insegna ad aggirare — ma oggi non è più un'intuizione: è un risultato documentato di un laboratorio che vende valutazioni.</p>
+<p>Il secondo pezzo è il più rilevante per il filo di oggi. Lahav ha cofirmato un articolo sulla rivista Science in cui sostiene che le valutazioni del rischio dell'intelligenza artificiale debbano essere proporzionate: proporzionate ai pericoli reali e al peso che impongono a chi le subisce. Il caso di studio scelto è la scoperta automatica di vulnerabilità informatiche, cioè il terreno dove l'allarme generico è più facile e più inutile. Intorno a questo ha costruito strumenti concreti: SOLVE+, che non valuta più la singola falla ma l'intero scenario di attacco, e una serie di prove di affidabilità su compiti lunghi, sia per i modelli chiusi che per quelli a pesi aperti. C'è anche un lavoro con Nvidia su una piattaforma aperta per la sicurezza degli agenti.</p>
+<p>La sua convinzione di fondo non è cambiata: la capacità offensiva cresce più in fretta di quella difensiva, e per questo la difesa va accelerata deliberatamente. Ma la forma del discorso sì. Un anno fa la sicurezza dell'intelligenza artificiale si esprimeva in lettere aperte. Oggi si esprime in metriche, punteggi e scenari ripetibili.</p>
+<p>Mi sembra la stessa curva che ha percorso la sicurezza informatica tradizionale negli anni Novanta: prima gli annunci di catastrofe, poi i bollettini con un numero di gravità accanto a ogni falla. Noiosissimo, e proprio per questo utile. La noia, in sicurezza, è un traguardo.</p>
+<div class="chapter" data-mood="tech"><hr></div>
+<p><a href="#" class="face-link" onclick="vaiFonte(event, 'Alexandr Wang')" title="Fonti di Alexandr Wang"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/alexandr-wang.jpg" alt=""></a>Alexandr Wang ha trentun anni, ha venduto Scale AI a Meta e oggi ne guida la divisione di intelligenza artificiale. Il 22 e 23 novembre ha scritto il testo più ambizioso della finestra: la superintelligenza sta arrivando, i modelli presto automatizzeranno la ricerca sull'intelligenza artificiale, e l'intelligenza in sé non è più il vincolo.</p>
+<p>Vale la pena seguire la sua argomentazione, perché non è l'entusiasmo che si immagina. Wang aggiunge che un processo di auto-miglioramento senza limiti diventerebbe difficile da governare, e che per questo le decisioni del prossimo anno pesano più del solito. Cita il lancio rinviato di Muse, il modello di Meta, gli investimenti sulla sicurezza, l'adesione agli accordi di settore, e l'invito di Mark Zuckerberg a destinare la maggior parte del calcolo agli utenti piuttosto che a far migliorare i modelli da soli. Poi, lo stesso giorno, torna a fare il dirigente: elogia i risultati di Muse su un test legale e ne annuncia l'arrivo su orologi Apple e Wear OS.</p>
+<p>Il punto non è se abbia ragione. È da dove viene la spinta. L'innesco della sua affermazione è una dimostrazione dell'ipotesi di Riemann ottenuta con l'aiuto dell'intelligenza artificiale — l'ipotesi di Riemann è il problema aperto più famoso della matematica — e quel risultato è ancora oggetto di verifica da parte dei matematici. Costruire su una prova contestata la frase "l'intelligenza non è più il collo di bottiglia" è, letteralmente, il bersaglio della critica di Buterin.</p>
+<p>E proprio sul lato opposto c'è una voce che non è rumorosa ma è la più precisa. <a href="#" class="face-link" onclick="vaiFonte(event, 'Patrick Collison')" title="Fonti di Patrick Collison"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/patrick-collison.jpg" alt=""></a>Patrick Collison, cofondatore di Stripe, in un post dell'8 novembre ha osservato che perfino lo scenario positivo dell'intelligenza artificiale resta stranamente poco spiegato: il progresso corre, ma nessuno riesce a descrivere come sarebbe un mondo andato bene. Pone una decina di domande aperte — se le persone continueranno a lavorare, se le intelligenze artificiali potrebbero avere un valore morale — senza rispondere.</p>
+<p>Messe una accanto all'altra, le due posizioni raccontano la stessa carenza da due direzioni. Wang dichiara l'arrivo di qualcosa di enorme con una prova fragile. Collison fa notare che la versione buona di quel futuro non è stata nemmeno abbozzata. In mezzo, nessuno argomenta: si annuncia.</p>
+<div class="chapter" data-mood="tech"><hr></div>
+<p>Mentre a San Francisco si discute di dimostrazioni matematiche, da altre parti del mondo l'intelligenza artificiale si misura in cemento, cavi e permessi.</p>
+<p><a href="#" class="face-link" onclick="vaiFonte(event, 'Vivek Raghavan')" title="Fonti di Vivek Raghavan"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/manual-vivek-raghavan.jpg" alt=""></a>Vivek Raghavan, cofondatore di Sarvam AI, al Bengaluru Tech Summit ha usato un'espressione che continua a circolare: l'India rischia di diventare una colonia digitale, se esporta dati e importa intelligenza. Non è retorica anticoloniale generica: la sua richiesta è avere capacità nazionale su tutta la catena — chip e calcolo, dati, modelli di base, applicazioni. Dice che Sarvam ha costruito un modello da 105 miliardi di parametri addestrato su quasi 16 mila miliardi di unità di testo, e la sua scommessa di prodotto è un'intelligenza artificiale che nasce multilingue e nasce vocale, pensata per le lingue indiane e per la voce prima che per la tastiera, invece di essere un prodotto inglese tradotto dopo. Sarvam parla anche di telefoni semplici resi intelligenti con HMD e di occhiali prodotti in India.</p>
+<p>Il 26 novembre <a href="#" class="face-link" onclick="vaiFonte(event, 'Bosun Tijani')" title="Fonti di Bosun Tijani"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/gen/bosun-tijani.png" alt=""></a>Bosun Tijani, il ministro nigeriano della tecnologia, ha firmato con il Togo un accordo per due parchi dati interconnessi in Africa occidentale, con l'obiettivo di attirare fino a cinquanta milioni di dollari. Nelle settimane precedenti la sua linea era soprattutto di indirizzo politico — connettività, elettricità, calcolo, dati, competenze, istituzioni; adesso ha preso la forma di un cantiere e di un trattato fra due Stati.</p>
+<p>In Cina, <a href="#" class="face-link" onclick="vaiFonte(event, 'Liang Wenfeng')" title="Fonti di Liang Wenfeng"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/gen/liang-wenfeng.png" alt=""></a>Liang Wenfeng ha chiuso un finanziamento da circa cento miliardi di yuan, quindici miliardi di dollari, su una valutazione di ottantasei. Il dato interessante non è la cifra: è a cosa serve. La sua quota è scesa dall'81 al 67 per cento ma mantiene il controllo, e i soldi vanno a sciogliere l'unico nodo che frenava DeepSeek, cioè la capacità di calcolo. Si parla di arrivare a centosessantamila chip Huawei per il prossimo addestramento, mentre il chatbot gratuito limitava le conversazioni lunghe proprio per mancanza di macchine. Ieri il tema era comprare calcolo per anticipare la scarsità; oggi è comprarlo in casa, per non dipendere da nessuno.</p>
+<p>Tre continenti, un'unica mossa: smettere di affittare l'intelligenza. Ricorda il momento in cui gli Stati capirono che le ferrovie non erano un affare privato ma una questione di confini, e cominciarono a decidere loro dove passavano i binari.</p>
+<div class="chapter" data-mood="upbeat"><hr></div>
+<p>Progetti da osservare.</p>
+<p>World Labs, acquisita da AMD per otto miliardi e duecento milioni, porta <a href="#" class="face-link" onclick="vaiFonte(event, 'Fei-Fei Li')" title="Fonti di Fei-Fei Li"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/fei-fei-li.jpg" alt=""></a>Fei-Fei Li dentro un produttore di processori come responsabile scientifica. Il senso è tutto lì: chi lavora su modelli che capiscono lo spazio fisico va a stare dove si disegnano i chip. <a href="#" class="face-link" onclick="vaiFonte(event, 'Yann LeCun')" title="Fonti di Yann LeCun"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/yann-lecun.jpg" alt=""></a>Yann LeCun con AMI Labs e <a href="#" class="face-link" onclick="vaiFonte(event, 'David Ha')" title="Fonti di David Ha"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/gen/david-ha.png" alt=""></a>David Ha con Sakana spingono nella stessa direzione: il linguaggio smette di essere il centro del mondo.</p>
+<p>Qwen 4 è il nuovo modello aperto cinese pensato per girare sul dispositivo, non in un centro dati lontano. È la stessa storia dei personal computer contro i grandi calcolatori: quando una cosa diventa piccola abbastanza da stare sul tavolo, cambia chi può usarla.</p>
+<p>Nemotron 4 di Nvidia e Ergo di Amazon sono arrivati a pochi giorni di distanza, entrambi dal lato dei modelli aperti. Due colossi dell'hardware e del cloud che decidono di regalare software: vale la pena chiedersi cosa stiano proteggendo.</p>
+<p>OLMo di Ai2 è l'estremo opposto del vagueposting di cui si lamenta Buterin: modelli completamente aperti, con i dati e le ricette di addestramento pubblicati. Lo stesso spirito di nanochat, il piccolo archivio di codice con cui <a href="#" class="face-link" onclick="vaiFonte(event, 'Andrej Karpathy')" title="Fonti di Andrej Karpathy"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/andrej-karpathy.jpg" alt=""></a>Andrej Karpathy permette a chiunque di addestrare un modello conversazionale in miniatura e vedere come funziona.</p>
+<p>E poi Datasette Charts, il nuovo pezzo dello strumento che <a href="#" class="face-link" onclick="vaiFonte(event, 'Simon Willison')" title="Fonti di Simon Willison"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/simon-willison.jpg" alt=""></a>Simon Willison sviluppa da anni: guarda la forma dei dati e propone il grafico adatto. In tre giorni ha pubblicato tre versioni, con importazione di tabelle enormi direttamente nel browser. Non ha l'aria di una notizia epocale, ed è esattamente il motivo per cui mi piace: è l'infrastruttura modesta che serve a controllare le affermazioni degli altri.</p>
+<div class="chapter" data-mood="soft"><hr></div>
+<p>Un uomo che si occupa di portafogli digitali chiede ai ricercatori di dire quale algoritmo hanno rotto e di quanto. In quella domanda, oggi, c'è più metodo scientifico che in molti annunci sulla superintelligenza. Forse il segnale da seguire nei prossimi mesi non è chi promette più intelligenza, ma chi accetta di essere smentito.</p>
+<p>È stato Signal Brief. Alla prossima.</p></div><div class="rawmd"><a href="raw.md">Testo (markdown)</a></div></div>
+<div class="tab-panel panel" data-sb-panel="comparazione" hidden><div class="tension"><div class="axis">↗ Verificabilità come criterio</div><div class="side">Un annuncio senza dati pubblicabili non vale nulla: serve dire quali algoritmi colpisce, di quanto, con quali metriche.</div></div><div class="tension"><div class="axis">↗ Proporzionalità e misurabilità del rischio</div><div class="side">La sicurezza AI passa da allarme generico a valutazioni calibrate e confrontabili, altrimenti resta retorica.</div></div><div class="tension"><div class="axis">↗ Superintelligenza come affermazione forte</div><div class="side">L'intelligenza non è più il collo di bottiglia, ma la prova portata (una dimostrazione matematica contestata) è esattamente ciò che gli altri chiedono di aprire.</div></div><div class="tension"><div class="axis">↗ Trasparenza ambientale dei modelli</div><div class="side">Il costo energetico e le dichiarazioni green delle aziende diventano oggetto di misurazione comparabile.</div></div><div class="tension"><div class="axis">↗ Chi parla e chi tace</div><div class="side">In questa finestra parlano solo le voci con un prodotto o un bilancio da difendere, mentre i saggisti sono silenti: il pensiero si è spostato dove si costruisce.</div></div><div class="tension"><div class="axis">↗ World model come nuovo centro</div><div class="side">Il superamento degli LLM non è più solo critica ma scelta industriale: laboratori e startup dedicati ai modelli del mondo fisico.</div></div><div class="tension"><div class="axis">⚖ Annuncio contro verifica: una scoperta dichiarata senza dati produce difese o solo paura?</div><div class="side">Vitalik Buterin: chi dice 'troppo pericoloso da pubblicare' deve almeno dire cosa colpisce e di quanto · Alexandr Wang: la superintelligenza sta arrivando, sulla base di una dimostrazione ancora contestata</div></div><div class="tension"><div class="axis">⚖ Rischio come allarme o come misura</div><div class="side">Dan Lahav: le valutazioni devono essere proporzionate e misurabili, altrimenti sono retorica · Sasha Luccioni: le dichiarazioni aziendali vanno rese confrontabili con metriche verificabili</div></div><div class="tension"><div class="axis">⚖ Dove sta il collo di bottiglia dell'intelligenza</div><div class="side">Alexandr Wang: non è più l'intelligenza, la frontiera è superata · Patrick Collison: non sappiamo nemmeno spiegare lo scenario positivo</div></div><div class="tension"><div class="axis">⚖ Linguaggio contro mondo fisico come substrato dei prossimi modelli</div><div class="side">Yann LeCun: i world model superano l'ossessione per gli LLM · Fei-Fei Li: l'intelligenza spaziale va incorporata nell'hardware</div></div><div class="tension"><div class="axis">⚖ Sovranità del calcolo: dipendenza tecnologica o infrastruttura propria</div><div class="side">Vivek Raghavan: senza stack sovrano l'India diventa colonia digitale · Liang Wenfeng: autonomia comprata con 15 miliardi su hardware nazionale</div></div></div>
+<div class="tab-panel panel" data-sb-panel="segnali" hidden><section><h2>Progetti da osservare</h2><div class="tension"><div class="axis">Qwen 4</div><div class=side>Nuovo modello open-source cinese pensato per l'esecuzione on-device e l'edge computing. Spinge i modelli aperti competitivi verso dispositivi e dashboard in tempo reale.</div></div><div class="tension"><div class="axis">Nemotron 4 / Amazon Ergo</div><div class=side>Amazon lancia un modello open-source (Ergo) e Nvidia evolve il post-training con Nemotron 4. Due novità ravvicinate che rimescolano il panorama competitivo dei modelli aperti.</div></div><div class="tension"><div class="axis">Datasette Charts</div><div class=side>Plugin di Datasette che genera automaticamente visualizzazioni dai dati. Utile per dashboard data-driven leggere e verificabili.</div></div><div class="tension"><div class="axis">Perplexity come misura di intelligenza (OpenAI)</div><div class=side>Metodologia proposta da OpenAI per valutare l'intelligenza dei modelli di frontiera con la perplexity. Si lega al tema delle valutazioni misurabili e standardizzate.</div></div><div class="tension"><div class="axis">OLMo (Ai2)</div><div class=side>Famiglia di modelli completamente aperti di Ai2, con dati e ricette di training pubblici. Riferimento per le discussioni su post-training e open models.</div></div><div class="tension"><div class="axis">World Labs (AMD)</div><div class=side>AMD completa l'acquisizione di World Labs da 8,2 miliardi e Fei-Fei Li diventa chief scientist. Segnala il passaggio dell'AI dal linguaggio ai world model e al mondo fisico.</div></div><div class="tension"><div class="axis">OpenClaw</div><div class=side>Agente AI open source discusso da Altman nella conversazione con Collison. Rappresenta il filone degli agenti personali che agiscono al posto dell'utente.</div></div><div class="tension"><div class="axis">Bitchat</div><div class=side>Messaggistica Bluetooth mesh senza account né server, sostenuta da Jack Dorsey. Resta il filone di comunicazione decentralizzata e resistente alla censura.</div></div><div class="tension"><div class="axis">Codex (OpenAI)</div><div class=side>Agente di coding di OpenAI da terminale, citato da Altman. Esempio concreto degli agenti di coding come leva, tema vicino a Naval.</div></div><div class="tension"><div class="axis">Buzz (Block)</div><div class=side>Spazio di lavoro open source su Nostr per persone e agenti, alternativo a Slack e GitHub. Block lo motiva con il problema dell'identità nei sistemi multi-agente.</div></div></section></div>
+<div class="tab-panel panel" data-sb-panel="fonti" hidden><div class="fonte" data-fonte-nome="Sasha Luccioni"><span class="who">Sasha Luccioni</span><a href="https://huggingface.co/sasha/activity/all" target="_blank" rel="noopener">https://huggingface.co/sasha/activity/all</a><a href="https://www.sashaluccioni.com/" target="_blank" rel="noopener">https://www.sashaluccioni.com/</a><a href="https://huggingface.co/sasha/activity/papers" target="_blank" rel="noopener">https://huggingface.co/sasha/activity/papers</a></div><div class="fonte" data-fonte-nome="Alexandr Wang"><span class="who">Alexandr Wang</span><a href="https://fortune.com/2026/11/23/alexandr-wang-meta-superintelligence-arriving-riemann-hypothesis-nasdaq-ai-selloff/" target="_blank" rel="noopener">https://fortune.com/2026/11/23/alexandr-wang-meta-superintelligence-arriving-riemann-hypothesis-nasdaq-ai-selloff/</a><a href="https://www.independent.co.uk/tech/ai-meta-superintelligence-artificial-intelligence-alexandr-wang-b3090064.html" target="_blank" rel="noopener">https://www.independent.co.uk/tech/ai-meta-superintelligence-artificial-intelligence-alexandr-wang-b3090064.html</a><a href="https://postcutoff.com/p/x-alexandr_wang-2124719968499777546/" target="_blank" rel="noopener">https://postcutoff.com/p/x-alexandr_wang-2124719968499777546/</a></div><div class="fonte" data-fonte-nome="Vivek Raghavan"><span class="who">Vivek Raghavan</span><a href="https://www.linkedin.com/in/vivek-raghavan-16005424" target="_blank" rel="noopener">https://www.linkedin.com/in/vivek-raghavan-16005424</a><a href="https://www.autumn.ai/resources/most-influential-people-in-ai/vivek-raghavan" target="_blank" rel="noopener">https://www.autumn.ai/resources/most-influential-people-in-ai/vivek-raghavan</a><a href="https://www.thehindubusinessline.com/info-tech/india-must-build-a-sovereign-ai-stack-avoid-becoming-digital-colony-sarvam-ai/article71711559.ece" target="_blank" rel="noopener">https://www.thehindubusinessline.com/info-tech/india-must-build-a-sovereign-ai-stack-avoid-becoming-digital-colony-sarvam-ai/article71711559.ece</a></div></div>
+</div>
+<script>function sbTab(key) {  document.querySelectorAll('.tab-panel').forEach(function (p) {    p.hidden = p.getAttribute('data-sb-panel') !== key;  });  document.querySelectorAll('#sbTabs .tab').forEach(function (b) {    b.setAttribute('aria-selected', b.dataset.tab === key ? 'true' : 'false');  });}function vaiFonte(ev, nome) {  ev.preventDefault();  sbTab('fonti');  var d = document.querySelector('[data-fonte-nome="' + nome + '"]');  if (d) d.scrollIntoView({behavior: 'smooth', block: 'center'});}</script>
+<dialog class="vplayer" id="vplayer"></dialog>
+<script>
+// player modale dei video: la miniatura apre il video al centro (disegno 2026-08-07)
+// Chiudere e condividere. Il player era il solo <video> dentro la <dialog>:
+// si chiudeva a Escape o cliccando lo SFONDO, che su un tablet e' quasi tutto
+// coperto dal video e dove un tasto Escape non esiste (2026-08-24).
+// La ✕ non serve solo a chiudere: e' l'unico modo per SAPERE che si puo'.
+function condividiVideo(src, b) {
+  if (navigator.share) { navigator.share({ title: 'Signal.Brief', url: src }).catch(function () {}); return; }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(src).then(function () {
+      var prima = b.textContent; b.textContent = '✓ copiato';
+      setTimeout(function () { b.textContent = prima; }, 1800);
+    }).catch(function () {});
+    return;
+  }
+  // Terzo ripiego: senza clipboard API resta la selezione manuale. Meglio un
+  // prompt che un bottone morto.
+  try { window.prompt('Indirizzo del video:', src); } catch (e) {}
+}
+function apriVideo(src) {
+  var d = document.getElementById('vplayer');
+  // I bottoni SOPRA il video: sotto finirebbero fuori schermo su un reel
+  // verticale, che di altezza prende gia' l'86%.
+  d.innerHTML = '<div class="vplayer-barra">'
+    + '<button type="button" class="vplayer-share">Condividi</button>'
+    + '<button type="button" class="vplayer-chiudi" aria-label="Chiudi">✕</button>'
+    + '</div><video controls autoplay playsinline src="' + src + '"></video>';
+  d.querySelector('.vplayer-chiudi').onclick = function () { d.close(); };
+  var sb = d.querySelector('.vplayer-share');
+  sb.onclick = function () { condividiVideo(src, sb); };
+  d.showModal();
+  d.onclick = function (e) { if (e.target === d) d.close(); };
+  d.onclose = function () { var v = d.querySelector('video'); if (v) v.pause(); d.innerHTML = ''; };
+}
+// ascolto inline dalla lista: un episodio alla volta
+var epAudio = null, epBtn = null;
+function ascolta(btn, src) {
+  if (epBtn === btn && epAudio) {
+    if (epAudio.paused) { epAudio.play(); btn.classList.add('on'); }
+    else { epAudio.pause(); btn.classList.remove('on'); }
+    return;
+  }
+  if (epAudio) { epAudio.pause(); if (epBtn) epBtn.classList.remove('on'); }
+  epAudio = new Audio(src); epBtn = btn;
+  epAudio.play(); btn.classList.add('on');
+  epAudio.onended = function () { btn.classList.remove('on'); };
+}
+function copiaTrascrizione(btn) {
+  var t = btn.parentElement.querySelector('.transcript-body');
+  navigator.clipboard.writeText(t ? t.innerText : '').then(function () {
+    btn.textContent = 'copiata ✓';
+    setTimeout(function () { btn.textContent = 'copia il testo'; }, 1800);
+  });
+}
+</script>
+<section class="sostieni"><h3>Se ti è utile, offrimi un caffè</h3><p>Signal.Brief non ha sponsor e non vende niente. Se ti è utile, puoi contribuire — e se non ti va, ascoltalo lo stesso.</p><div class="sostieni-atti"><a class="sostieni-btn" href="https://www.paypal.com/donate/?business=SGNE3B4JZUT9S&amp;no_recurring=0&amp;item_name=Signal.Brief+non+ha+sponsor.+Se+ti+%C3%A8+utile%2C+questo+lo+tiene+acceso.&amp;currency_code=EUR" target="_blank" rel="noopener">Offrimi un caffè</a><a class="sostieni-alt" href="../segui/">Ascoltalo nella tua app →</a></div></section>
+<footer class="creator-footer">
+  <img src="https://media.casamon.dev/immagini/mike-avatar.png" alt="Michele Mondora">
+  <div class="creator-meta">
+    <span class="creator-name">it-mikesoft</span>
+    <span class="creator-tagline">working with systems, living with questions</span>
+    <span class="creator-email"><a href="mailto:michele@mondora.com">michele@mondora.com</a></span>
+    <span class="creator-legal"><a href="/signal-brief/legal/privacy/">Privacy</a> ·
+      <a href="/signal-brief/legal/">Note legali</a></span>
+  </div>
+</footer>
+<section class="tutele"><h3>Trasparenza e tutele</h3>
+<p><strong>Come nasce questo contenuto.</strong> Ricerca, sintesi editoriale, voce narrante, immagini e musica sono prodotte con sistemi di intelligenza artificiale. Non c'è una redazione umana che verifica ogni affermazione prima della pubblicazione: un controllo automatico scarta le schede giudicate inaffidabili, ma non elimina la possibilità di errori.</p>
+<p><strong>Affermazioni su persone e aziende.</strong> Quanto riportato è una sintesi di fonti pubbliche, non una dichiarazione diretta delle persone citate: le frasi non vanno intese come virgolettati né come posizioni ufficiali. Le fonti sono indicate in ogni pagina episodio — verificale prima di considerare un'informazione accertata. Se trovi un'affermazione inesatta che ti riguarda, scrivi a <a href="mailto:michele@mondora.com">michele@mondora.com</a>: viene corretta o rimossa.</p>
+<p><strong>Immagini e volti.</strong> Le immagini di scena sono generate con AI e non raffigurano fatti realmente avvenuti. Le fotografie di persone reali usate nei video provengono da Wikimedia Commons con le rispettive licenze, e sono accostate al racconto a scopo identificativo: la loro presenza non implica partecipazione, dichiarazione o approvazione da parte della persona ritratta. Su richiesta dell'interessato vengono rimosse.</p>
+<p><strong>Fonti e diritti altrui.</strong> I contenuti sono rielaborazioni originali, non riproduzioni di articoli di terzi; le testate e gli autori all'origine di una notizia sono citati e collegati. Marchi e nomi commerciali appartengono ai rispettivi titolari e sono usati a scopo descrittivo.</p>
+</section>
+</body></html>
