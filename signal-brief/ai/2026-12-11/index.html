@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="it"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L'attrito come scelta · Signal.AI</title>
+<meta property="og:title" content="L'attrito come scelta · Signal.AI"><meta property="og:type" content="article"><meta property="og:description" content="Musk e Altman dichiarano la singolarità già in corso e nello stesso respiro chiedono un freno. Evans misura quanta AI si usa davvero. LeCun riparte dal mondo fisico."><meta property="og:url" content="https://it-mikesoft.github.io/signal-brief/ai/2026-12-11/"><meta property="og:audio" content="https://op3.dev/e/media.casamon.dev/ai/podcast/episodes/2026-12-11.mp3"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "PodcastEpisode", "name": "L'attrito come scelta", "datePublished": "2026-12-11", "url": "https://it-mikesoft.github.io/signal-brief/ai/2026-12-11/", "description": "Musk e Altman dichiarano la singolarità già in corso e nello stesso respiro chiedono un freno. Evans misura quanta AI si usa davvero. LeCun riparte dal mondo fisico.", "inLanguage": "it", "associatedMedia": {"@type": "MediaObject", "contentUrl": "https://op3.dev/e/media.casamon.dev/ai/podcast/episodes/2026-12-11.mp3"}, "partOfSeries": {"@type": "PodcastSeries", "name": "Signal.AI", "url": "https://it-mikesoft.github.io/signal-brief/ai/"}}</script>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+    background:#faf8f4; color:#1a1a1a; padding:2rem 10px; max-width:none; margin:0 auto; line-height:1.6; }
+  a { color:#2563eb; }
+  .back { display:inline-block; margin-bottom:1.5rem; font-size:.8rem; font-family:monospace; text-decoration:none; }
+  .videos { display:flex; gap:1rem; flex-wrap:wrap; margin:1.2rem 0; }
+  .videos figure { margin:0; flex:1; min-width:260px; }
+  .videos .v2 { flex:0 1 240px; }
+  .videos video { width:100%; border-radius:12px; background:#000; }
+  .videos .v2 video { aspect-ratio:9/16; max-height:420px; }
+  .videos figcaption { font-size:.75rem; color:#888; text-align:center; margin-top:.3rem; }
+  .vlink { display:flex; gap:.3rem; margin-top:.35rem; }
+  .vlink input { flex:1; min-width:0; font-size:.68rem; font-family:monospace; padding:.3rem .4rem;
+    border:1px solid #e2ddd6; border-radius:6px; background:#fff; color:#6b7280; }
+  .vlink button { font-size:.68rem; padding:.3rem .6rem; border:0; border-radius:6px;
+    background:#2563eb; color:#fff; cursor:pointer; font-weight:600; }
+  .wk { font-size:1rem; margin:1.4rem 0 .4rem; }
+  details.wkacc { border:1px solid #e5e7eb33; border-radius:10px; margin:.6rem 0; padding:.1rem .8rem .4rem; }
+  details.wkacc summary { cursor:pointer; font-weight:600; padding:.5rem 0; font-size:.9rem; }
+  .back:hover { text-decoration:underline; }
+  header h1 { font-family:Georgia,serif; font-size:1.7rem; font-weight:600; }
+  header h1 span { color:#2563eb; }
+  .tagline { color:#6b7280; font-size:.85rem; margin-top:.3rem; margin-bottom:1.5rem; }
+  ul.eps { list-style:none; display:flex; flex-direction:column; gap:.5rem; }
+  .subscribe { display:inline-flex; align-items:center; gap:.5rem; margin-bottom:1.2rem;
+    padding:.45rem .9rem; background:#2563eb; color:#fff; border-radius:20px;
+    text-decoration:none; font-size:.8rem; font-weight:600; }
+  .subscribe:hover { opacity:.85; color:#fff; }
+  .ep { display:flex; align-items:center; gap:.8rem; padding:.8rem 1rem; background:#fff;
+    border:1px solid #e2ddd6; border-radius:8px; text-decoration:none; color:inherit; transition:box-shadow .12s; }
+  .ep:hover { box-shadow:0 2px 8px rgba(0,0,0,.07); }
+  .ep-play { width:32px; height:32px; border-radius:50%; background:#f3f4f6; display:flex;
+    align-items:center; justify-content:center; font-size:12px; flex-shrink:0; }
+  .ep-title { font-size:.9rem; font-weight:500; }
+  .ep-meta { font-size:.72rem; color:#9ca3af; font-family:monospace; margin-top:.15rem; }
+  audio { width:100%; margin:1rem 0 1.5rem; }
+  .rawmd { margin:-.5rem 0 1.5rem; }
+  .rawmd a { font-size:.8rem; font-family:monospace; color:inherit; opacity:.65; }
+  .desc { color:#374151; font-size:.95rem; margin-bottom:1.5rem; }
+  section { margin:2rem 0; }
+  section h2 { font-family:Georgia,serif; font-size:1.1rem; border-bottom:1px solid #e2ddd6;
+    padding-bottom:.3rem; margin-bottom:.8rem; }
+  .synthesis p { margin:.7rem 0; }
+  .tension { background:#fff; border:1px solid #e2ddd6; border-left:3px solid #2563eb;
+    border-radius:6px; padding:.7rem .9rem; margin:.5rem 0; font-size:.9rem; }
+  .tension .axis { font-weight:600; margin-bottom:.3rem; }
+  .tension .side { color:#6b7280; font-size:.85rem; }
+  .proj { font-size:.9rem; margin:.4rem 0; }
+  .proj .pname { font-weight:600; }
+  .proj .pnew { background:#16a34a; color:#fff; font-size:.65rem; font-weight:700;
+    padding:.1rem .35rem; border-radius:4px; text-transform:uppercase; vertical-align:middle; }
+  .fonte { font-size:.85rem; margin:.5rem 0; }
+  .fonte .who { font-weight:600; }
+  .fonte a { display:block; margin-left:.5rem; color:#6b7280; }
+  .transcript-body p { margin:.7rem 0; line-height:1.7; }
+  .transcript-body .chapter hr { border:none; border-top:1px solid #e2ddd6; margin:1.5rem 0; }
+  .transcript-body .podcast-episode-desc { color:#6b7280; font-style:italic; }
+  .signal-card { background:#fff; border:1px solid #e2ddd6; border-left:3px solid #2563eb;
+    border-radius:6px; padding:.7rem .9rem; margin:.5rem 0; }
+  .signal-theme { font-size:.75rem; font-weight:700; text-transform:uppercase;
+    letter-spacing:.05em; margin-bottom:.3rem; }
+  .signal-text { font-size:.85rem; color:#374151; line-height:1.5; }
+  .creator-footer { margin-top:3rem; padding-top:1.5rem; border-top:1px solid #e2ddd6;
+    display:flex; align-items:center; gap:.9rem; }
+  .creator-footer img { width:40px; height:40px; border-radius:50%; object-fit:cover; flex-shrink:0; }
+  .creator-legal { font-size:.78rem; margin-top:.15rem; }
+  .creator-legal a { color:inherit; }
+  .creator-meta { display:flex; flex-direction:column; gap:.15rem; }
+  .creator-name { font-size:.85rem; font-weight:600; color:#1a1a1a; }
+  .creator-tagline { font-size:.75rem; color:#6b7280; }
+  .creator-email { font-size:.75rem; }
+  .creator-ai { font-size:.72rem; color:#8a7f6d; max-width:46ch; line-height:1.45; }
+  .sostieni { margin-top:2.5rem; padding:1.2rem 1.4rem; border-radius:14px;
+    background:#f7f4ef; border:1px solid #e2ddd6; }
+  .sostieni h3 { margin:0 0 .3rem; font-size:1rem; }
+  .sostieni p { margin:0 0 .9rem; font-size:.88rem; color:#6b6257; line-height:1.55; }
+  .sostieni-atti { display:flex; gap:.8rem; align-items:center; flex-wrap:wrap; }
+  .sostieni-btn { display:inline-block; padding:.55rem 1.1rem; border-radius:10px;
+    background:#2563eb; color:#fff; text-decoration:none; font-weight:700; font-size:.88rem; }
+  .sostieni-alt { font-size:.85rem; color:#6b6257; text-decoration:none; }
+  .sostieni-alt:hover { text-decoration:underline; }
+  .tutele { margin-top:2rem; padding-top:1.2rem; border-top:1px solid #e2ddd6;
+    font-size:.72rem; color:#8a7f6d; line-height:1.5; }
+  .tutele h3 { font-size:.75rem; color:#6b7280; text-transform:uppercase;
+    letter-spacing:.05em; margin-bottom:.5rem; font-weight:600; }
+  .tutele p { margin:.45rem 0; }
+  .tutele strong { color:#5a5348; font-weight:600; }
+  .tutele a { color:inherit; text-decoration:underline; }
+  .creator-email a { color:#9ca3af; text-decoration:none; }
+  .creator-email a:hover { color:#1a1a1a; }
+  /* disegno 2026-08-07: mesi a pagine, facce, player modale, trascrizione
+     richiudibile — la pagina episodio è un prodotto, non un sottoprodotto */
+  .hrow { display:flex; align-items:center; justify-content:space-between; gap:1rem; }
+  .hrow .subscribe { margin-bottom:0; flex-shrink:0; }
+  .months { font-size:.78rem; font-family:monospace; margin:.4rem 0 1rem; color:#9ca3af; }
+  .months a { text-decoration:none; } .months b { color:inherit; }
+  .ep-faces { display:flex; margin-left:auto; flex-shrink:0; }
+  .ep-faces img { width:26px; height:26px; border-radius:50%; object-fit:cover;
+    border:2px solid #fff; margin-left:-8px; background:#eee; }
+  /* tutti i citati sul desktop; su mobile la leggibilità vince: max 3 */
+  @media (max-width:600px) { .ep-faces img:nth-child(n+4) { display:none; } }
+  .ep-listen { width:32px; height:32px; border-radius:50%; background:#f3f4f6; border:0;
+    display:flex; align-items:center; justify-content:center; font-size:12px;
+    flex-shrink:0; cursor:pointer; color:inherit; }
+  .ep-listen.on { background:#2563eb; color:#fff; }
+  .face-inline { width:1.15em; height:1.15em; border-radius:50%; object-fit:cover;
+    vertical-align:-.18em; margin-right:.25em; }
+  /* SEMPRE sulla stessa riga (2026-08-09): su schermi stretti le miniature
+     si riducono, e se non basta il reel sparisce — mai l'andata a capo */
+  .vthumbs { display:flex; gap:.8rem; flex-wrap:nowrap; margin:1.2rem 0; align-items:flex-start; }
+  .vthumb { position:relative; cursor:pointer; border:0; padding:0; background:none;
+    border-radius:12px; overflow:hidden; }
+  /* stessa ALTEZZA per video e reel: il 9:16 si stringe, non svetta */
+  .vthumb video { height:150px; width:auto; display:block; border-radius:12px; background:#000; }
+  @media (max-width:520px) { .vthumb video { height:118px; } }
+  /* quando nemmeno ridotte ci stanno: via le miniature, due BOTTONI in
+     riga che aprono il player (2026-08-09) */
+  .vbtns { display:none; gap:.6rem; margin:1.2rem 0; }
+  .vbtns button { flex:1; padding:.6rem .4rem; border:0; border-radius:10px;
+    background:#2563eb; color:#fff; font-weight:700; font-size:.85rem;
+    cursor:pointer; font-family:inherit; }
+  @media (max-width:420px) { .vthumbs { display:none; } .vbtns { display:flex; } }
+  .vthumb .vlabel { position:absolute; left:0; right:0; bottom:0; padding:.9rem .5rem .35rem;
+    background:linear-gradient(transparent, rgba(0,0,0,.75)); color:#fff; font-size:.7rem; }
+  .vthumb::after { content:"▶"; position:absolute; top:50%; left:50%; transform:translate(-50%,-50%);
+    color:#fff; font-size:1.6rem; text-shadow:0 1px 6px rgba(0,0,0,.8); }
+  /* margin:auto ESPLICITO: il reset globale * {margin:0} annullava la
+     centratura nativa del dialog e il player si apriva in alto a sinistra */
+  dialog.vplayer { border:0; padding:0; background:transparent; max-width:92vw;
+    margin:auto; position:fixed; inset:0; }
+  dialog.vplayer::backdrop { background:rgba(0,0,0,.85); }
+  dialog.vplayer video { max-width:92vw; max-height:86vh; border-radius:14px; background:#000; }
+  dialog.vplayer .vplayer-barra { display:flex; justify-content:flex-end; align-items:center;
+    gap:.5rem; margin-bottom:.5rem; }
+  /* 2.75rem e' il bersaglio minimo per il dito: la ✕ da sola sarebbe 20px. */
+  dialog.vplayer .vplayer-barra button { font:inherit; font-size:.9rem; color:#fff;
+    background:rgba(255,255,255,.14); border:1px solid rgba(255,255,255,.28);
+    border-radius:999px; padding:.45rem .9rem; cursor:pointer;
+    min-height:2.75rem; min-width:2.75rem; }
+  dialog.vplayer .vplayer-barra button:hover { background:rgba(255,255,255,.24); }
+  dialog.vplayer .vplayer-chiudi { font-size:1.1rem; line-height:1; }
+  details.tr { border:1px solid #e2ddd6; border-radius:10px; padding:.2rem .9rem .6rem; }
+  details.tr summary { cursor:pointer; font-weight:600; padding:.55rem 0; }
+  .tr-copy { font-size:.72rem; padding:.3rem .7rem; border:0; border-radius:6px;
+    background:#2563eb; color:#fff; cursor:pointer; font-weight:600; margin:.3rem 0 .5rem; }
+  .epnav { display:flex; justify-content:space-between; gap:1rem; margin:2rem 0 0;
+    font-size:.82rem; font-family:monospace; }
+  .epnav a { text-decoration:none; }
+  /* Header + tab bar (spec-016, Task 5): stessa forma di
+     public/console/podcast-render.css, riusando i nomi classe dove
+     combaciano — solo la meccanica tab/pannello è nuova qui. */
+  .episode-header .date-line { font-size:.72rem; font-family:monospace; color:#9ca3af;
+    text-transform:uppercase; letter-spacing:.08em; margin-bottom:.3rem; }
+  .ep-header-block { margin-bottom:.5rem; }
+  .ep-header-faces { margin:.6rem 0; }
+  .ep-header-faces .ep-faces { margin-left:0; }
+  .tabs { display:flex; gap:.25rem; border-bottom:1px solid #e2ddd6; margin:1.5rem 0; flex-wrap:wrap; }
+  .tab { font-family:monospace; font-size:.72rem; text-transform:uppercase; letter-spacing:.08em;
+    padding:.6rem .9rem; background:transparent; border:0; border-bottom:2px solid transparent;
+    color:#9ca3af; cursor:pointer; }
+  .tab[aria-selected="true"] { color:#1a1a1a; border-bottom-color:#2563eb; }
+  .tab-panel { display:block; }
+  .tab-panel[hidden] { display:none !important; }
+  /* Fallback dei pannelli senza dati (episodi storici senza un sidecar) —
+     porta di public/console/podcast-render.css:304-309, sui token pubblici. */
+  /* Header episodio a due colonne: barra tab e pannello nel primo schermo
+     (stesse regole del modulo condiviso, richiesta 2026-08-10). */
+  .ep-header-block { display:grid; grid-template-columns:minmax(0,1fr) 340px;
+    grid-template-rows:repeat(4,min-content); gap:.3rem 1.6rem;
+    align-items:start; margin-bottom:.5rem; }
+  .ep-header-block > [data-sb="data"] { grid-column:1; margin:0; }
+  .ep-header-block > [data-sb="titolo"] { grid-column:1; margin:.1rem 0; }
+  .ep-header-block > [data-sb="player"] { grid-column:1; }
+  .ep-header-block > [data-sb="nav"] { grid-column:1; }
+  .ep-header-block > [data-sb="facce"] { grid-column:2; grid-row:1; }
+  .ep-header-block > [data-sb="video"] { grid-column:2; grid-row:2/5;
+    display:flex; gap:.5rem; flex-wrap:wrap; }
+  .ep-header-block [data-sb="facce"] img { width:26px; height:26px; }
+  .ep-header-block [data-sb="video"] video { max-height:96px; width:auto; }
+  .ep-header-block audio { height:36px; width:100%; }
+  .tabs { position:sticky; top:0; z-index:5; background:#fff;
+    padding:.4rem 0; border-bottom:1px solid #e5e7eb; }
+  @media (max-width:760px) {
+    .ep-header-block { grid-template-columns:1fr; }
+    .ep-header-block > [data-sb="facce"],
+    .ep-header-block > [data-sb="video"] { grid-column:1; grid-row:auto; }
+  }
+  .state-note { padding:2rem 1rem; text-align:center; color:#9ca3af;
+    font-family:monospace; font-size:.85rem; }
+  @media (prefers-color-scheme:dark) {
+    body { background:#1f1d18; color:#e5e5e5; }
+    .ep, .tension, .signal-card { background:#2a2823; border-color:#3a352d; }
+    .ep-play { background:#3a352d; } .desc { color:#d4d4d4; }
+    .signal-text { color:#d4d4d4; }
+    .episode-header .date-line { color:#9ca3af; }
+    .tabs { border-color:#3a352d; }
+    .tab[aria-selected="true"] { color:#f5f5f5; }
+    .state-note { color:#9ca3af; }
+    .creator-footer { border-color:#3a352d; }
+    .creator-name { color:#f5f5f5; }
+    .creator-tagline, .creator-email a { color:#9ca3af; }
+    .creator-ai { color:#9a8f7d; }
+    .vlink input { background:#1c1a17; border-color:#3a352d; color:#9ca3af; }
+    .tutele { border-color:#3a352d; color:#9a8f7d; }
+    .tutele h3 { color:#a9a9a9; } .tutele strong { color:#d4d4d4; }
+    .ep-listen { background:#3a352d; }
+    .ep-faces img { border-color:#2a2823; background:#3a352d; }
+    details.tr { border-color:#3a352d; }
+  }
+</style></head><body>
+<a class="back back-link" href="/signal-brief/ai/">← Signal.AI</a><div class="ep-header-block"><header class="episode-header"><div class="date-line" data-sb="data">2026-12-11</div><h1 data-sb="titolo">L'attrito come scelta</h1><span class="tono" data-sb="tono" title=""></span><div class="desc">Musk e Altman dichiarano la singolarità già in corso e nello stesso respiro chiedono un freno. Evans misura quanta AI si usa davvero. LeCun riparte dal mondo fisico.</div><div class="tagline">Digital Intelligence Podcast</div></header><audio controls preload="none" data-sb="player" src="https://op3.dev/e/media.casamon.dev/ai/podcast/episodes/2026-12-11.mp3"></audio><nav class="epnav" data-sb="nav"><a href="/signal-brief/ai/2026-12-10/">← 2026-12-10</a><span style="flex:1"></span></nav><div class="ep-header-faces" data-sb="facce"><span class="ep-faces"><img loading="lazy" src="https://media.casamon.dev/avatars/gen/benedict-evans.png" alt="" title="Benedict Evans"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/yann-lecun.jpg" alt="" title="Yann LeCun"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/marc-andreessen.jpg" alt="" title="Marc Andreessen"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/demis-hassabis.jpg" alt="" title="Demis Hassabis"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/elon-musk.jpg" alt="" title="Elon Musk"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/sam-altman.jpg" alt="" title="Sam Altman"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/dario-amodei.jpg" alt="" title="Dario Amodei"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/yoshua-bengio.jpg" alt="" title="Yoshua Bengio"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/vitalik-buterin.jpg" alt="" title="Vitalik Buterin"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/jack-dorsey.jpg" alt="" title="Jack Dorsey"><img loading="lazy" src="https://media.casamon.dev/avatars/gen/ai.png" alt="" title="AI"><img loading="lazy" src="https://media.casamon.dev/avatars/gen/liang-wenfeng.png" alt="" title="Liang Wenfeng"></span></div><div class="ep-header-video" data-sb="video"></div></div>
+<div class="tabs-block"><div class="tabs" role="tablist" id="sbTabs"><button class="tab" type="button" role="tab" data-tab="sintesi" aria-selected="true" onclick="sbTab('sintesi')">Sintesi</button><button class="tab" type="button" role="tab" data-tab="testo" aria-selected="false" onclick="sbTab('testo')">Testo</button><button class="tab" type="button" role="tab" data-tab="comparazione" aria-selected="false" onclick="sbTab('comparazione')">Comparazione</button><button class="tab" type="button" role="tab" data-tab="segnali" aria-selected="false" onclick="sbTab('segnali')">Segnali</button><button class="tab" type="button" role="tab" data-tab="fonti" aria-selected="false" onclick="sbTab('fonti')">Fonti</button></div>
+<div class="tab-panel panel" data-sb-panel="sintesi"><div class="synthesis"><p>La convergenza più forte di questa settimana è paradossale: le voci più accelerazioniste dichiarano arrivata la singolarità e, nello stesso respiro, chiedono un freno. <a href="https://dailycaller.com/2026/12/07/elon-musk-singularity-artificial-intelligence-tim-pool/" target="_blank" rel="noopener"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/elon-musk.jpg" alt="">Elon Musk sostiene che «ci siamo dentro»</a>, con l'auto-miglioramento ricorsivo già in corso. <a href="https://thenextweb.com/news/sam-altman-eve-of-singularity-shared-ai-limits" target="_blank" rel="noopener"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/sam-altman.jpg" alt="">Sam Altman parla di «vigilia della singolarità»</a> ma si dice poco sicuro che un'auto-miglioramento completo finisca bene, e propone limiti condivisi tra laboratori. Chi ha fatto della cautela una posizione pubblica arriva allo stesso punto da un'altra strada: <a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2" target="_blank" rel="noopener"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/dario-amodei.jpg" alt="">Dario Amodei chiede un'attesa di 60-90 giorni prima di usare un modello molto più capace per addestrare il successivo</a>, e <a href="#" class="face-link" onclick="vaiFonte(event, 'Yoshua Bengio')" title="Fonti di Yoshua Bengio"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/yoshua-bengio.jpg" alt=""></a>Yoshua Bengio <a href="https://www.cbsnews.com/news/ai-yoshua-bengio-warns-dangers-artificial-intelligence/" target="_blank" rel="noopener">invita i laboratori a smettere di accelerare</a>. Il punto rilevante è che il vocabolario del rischio non divide più entusiasti e critici: li unisce.</p>
+<p>Questa ansia trova una forma concreta nella crittografia. <a href="https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816" target="_blank" rel="noopener"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/vitalik-buterin.jpg" alt="">Vitalik Buterin giudica la curva alla base delle firme dei validatori Ethereum non più «comfortably safe»</a>; <a href="https://www.chaincatcher.com/en/article/2312139" target="_blank" rel="noopener"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/jack-dorsey.jpg" alt="">Jack Dorsey annuncia l'aggiornamento post-quantum dei sistemi Block</a>. È la prima volta che una minaccia astratta diventa una scadenza operativa per infrastrutture vive.</p>
+<p>La divergenza, però, è netta e viene da chi guarda l'economia reale. Chi misura l'adozione invece delle capacità vede un'altra scena: <a href="https://www.i-scoop.eu/benedict-evans-ai-questions/" target="_blank" rel="noopener"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/gen/benedict-evans.png" alt="">Benedict Evans rileva che circa il 45% dei lavoratori americani usa l'AI generativa, ma meno del 15% ogni giorno</a>, con il capex che cresce più della cassa. <a href="https://fortune.com/2026/11/17/andreessen-fed-task-force-ai-productivity-baumol-cost-disease-warsh/" target="_blank" rel="noopener"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/marc-andreessen.jpg" alt="">Marc Andreessen aggiunge che l'impatto economico deluderà sia gli entusiasti sia i catastrofisti</a>, perché sanità, istruzione e diritto sono bloccati da regole e licenze. Sul piano tecnico la stessa frenata la impone <a href="https://arxiv.org/abs/2612.13857" target="_blank" rel="noopener"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/yann-lecun.jpg" alt="">Yann LeCun, i cui world model JEPA ripartono dal mondo fisico</a>, non dal testo.</p>
+<p>Intanto la geografia si riorganizza: <a href="#" class="face-link" onclick="vaiFonte(event, 'Liang Wenfeng')" title="Fonti di Liang Wenfeng"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/gen/liang-wenfeng.png" alt=""></a>Liang Wenfeng, <a href="#" class="face-link" onclick="vaiFonte(event, 'Vivek Raghavan')" title="Fonti di Vivek Raghavan"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/manual-vivek-raghavan.jpg" alt=""></a>Vivek Raghavan e <a href="#" class="face-link" onclick="vaiFonte(event, 'Bosun Tijani')" title="Fonti di Bosun Tijani"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/gen/bosun-tijani.png" alt=""></a>Bosun Tijani spingono compute, modelli e dati sotto controllo nazionale, e <a href="https://newsroom.amd.com/news/amd-completes-acquisition-world-labs/" target="_blank" rel="noopener"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/fei-fei-li.jpg" alt="">Fei-Fei Li entra in AMD</a>.</p>
+<p>La tensione di fondo è quindi questa: mentre tutti accettano che i sistemi si auto-migliorino, si moltiplicano le richieste di un attrito deliberato — legale, crittografico, cognitivo. <a href="https://explainx.ai/blog/john-carmack-anti-ai-motivations-new-tools-photography-hacker-news-replies-december-2026" target="_blank" rel="noopener"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/john-carmack.jpg" alt="">John Carmack difende gli strumenti contro chi li giudica «impuri»</a>; <a href="https://x.com/paulg/status/2130647325496230242" target="_blank" rel="noopener"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/manual-paul-graham.jpg" alt="">Paul Graham, paragonandosi a Rockefeller con l'alcol, suggerisce di non bere il primo bicchiere</a>. Due modi opposti di chiedere la stessa cosa: dove mettere il freno.</p></div></div>
+<div class="tab-panel panel" data-sb-panel="testo" hidden><button class="tr-copy" type="button" onclick="copiaTrascrizione(this)">copia il testo</button><div class="transcript-body"><h2>L'attrito come scelta</h2>
+<p class="podcast-episode-desc">Musk e Altman dichiarano la singolarità già in corso e nello stesso respiro chiedono un freno. Evans misura quanta AI si usa davvero. LeCun riparte dal mondo fisico.</p>
+<div class="chapter" data-mood="geo"><hr></div>
+<p>Undici dicembre. Nelle ultime settimane abbiamo raccontato una scena strana: chi costruisce i modelli chiedeva una legge contro se stesso. Quella richiesta, oggi, ha cambiato forma. <a href="#" class="face-link" onclick="vaiFonte(event, 'Dario Amodei')" title="Fonti di Dario Amodei"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/dario-amodei.jpg" alt=""></a>Dario Amodei non parla più di un vincolo imposto dal legislatore ma di un protocollo che i laboratori potrebbero adottare da soli — un'attesa di sessanta, novanta giorni prima di usare un modello molto più capace per addestrare il successivo. È una differenza piccola nella sostanza e grande nel significato.</p>
+<p>Perché nel frattempo è arrivata una seconda notizia, molto più difficile da maneggiare: due delle voci più accelerazioniste dell'industria hanno annunciato che la singolarità non è più uno scenario. È adesso.</p>
+<p>Signal Brief comincia da lì.</p>
+<div class="chapter" data-mood="soft"><hr></div>
+<p>Il 7 dicembre, in un'intervista con Tim Pool, <a href="#" class="face-link" onclick="vaiFonte(event, 'Elon Musk')" title="Fonti di Elon Musk"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/elon-musk.jpg" alt=""></a>Elon Musk ha detto una frase breve: ci siamo dentro. Non "ci arriveremo", non "nei prossimi dieci anni". L'auto-miglioramento ricorsivo dell'intelligenza artificiale — i modelli che aiutano a costruire i modelli successivi, in cicli sempre più corti — secondo lui è in corso da tempo. Prevede esiti probabilmente buoni e, nel mezzo, molti sconvolgimenti. Poi aggiunge il resto del suo quadro: in dieci o quindici anni, miliardi di robot e un'intelligenza artificiale di ordini di grandezza superiore a tutta l'umanità messa insieme. Va detto con chiarezza: queste sono sue previsioni, non fatti accertati. Nessuna fonte le conferma, e l'unico documento letto per intero è l'articolo del Daily Caller che le riporta.</p>
+<p>Il giorno prima, in un podcast di a16z, <a href="#" class="face-link" onclick="vaiFonte(event, 'Sam Altman')" title="Fonti di Sam Altman"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/sam-altman.jpg" alt=""></a>Sam Altman ha usato un'espressione più cauta e in un certo senso più inquietante: siamo alla vigilia della singolarità. La prossima generazione di modelli, con abbastanza calcolo, potrà inventare cose prima impossibili — nuovi chip, per esempio. Ma nello stesso ragionamento Altman dice di non essere molto sicuro che un auto-miglioramento completo finisca bene, e che servono limiti comuni su velocità ed estensione, discussi con altri laboratori. OpenAI sta preparando una proposta. Non c'è ancora un accordo.</p>
+<p>Qui il quadro di ieri si sposta. Ieri Altman era l'accelerazionista "con rammarico" che chiedeva limiti condivisi; oggi è uno che dichiara l'evento già cominciato e dubita del suo esito. La differenza non è retorica: cambia il soggetto della decisione. Se la singolarità è un futuro da regolare, decide la politica. Se è una condizione presente, decidono le mani che stanno sulle leve adesso.</p>
+<p>Ed è il motivo per cui il tema del freno, questa settimana, smette di essere una questione legale e diventa qualcosa di più ampio. Amodei lo mette nel protocollo tecnico. <a href="#" class="face-link" onclick="vaiFonte(event, 'Vitalik Buterin')" title="Fonti di Vitalik Buterin"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/vitalik-buterin.jpg" alt=""></a>Vitalik Buterin e <a href="#" class="face-link" onclick="vaiFonte(event, 'Jack Dorsey')" title="Fonti di Jack Dorsey"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/jack-dorsey.jpg" alt=""></a>Jack Dorsey lo mettono nella crittografia, riscrivendo le firme dei sistemi che reggono miliardi di dollari. <a href="#" class="face-link" onclick="vaiFonte(event, 'Paul Graham')" title="Fonti di Paul Graham"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/manual-paul-graham.jpg" alt=""></a>Paul Graham lo mette nella testa delle persone: la sua immagine è quella di Rockefeller con l'alcol, che non diventò mai un ubriacone perché non bevve il primo bicchiere. <a href="#" class="face-link" onclick="vaiFonte(event, 'John Carmack')" title="Fonti di John Carmack"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/john-carmack.jpg" alt=""></a>John Carmack risponde che non serve nessun freno, e che giudicare uno strumento "impuro" è un limite di chi giudica. Tre posti diversi dove mettere la stessa mano, e un quarto che dice di non metterla.</p>
+<p>C'è un precedente che aiuta a collocare tutto questo. Negli anni Trenta, quando le fabbriche americane passarono dalle macchine a vapore ai motori elettrici, la produttività non crebbe subito. Ci vollero vent'anni, perché non bastava sostituire il motore: bisognava ridisegnare il capannone, i turni, il modo di stare al lavoro. L'energia era pronta molto prima delle persone.</p>
+<p>Ecco perché la voce più utile della settimana non è quella di chi annuncia la singolarità. È quella di chi ha contato quante persone usano davvero questa roba.</p>
+<div class="chapter" data-mood="tech"><hr></div>
+<p><a href="#" class="face-link" onclick="vaiFonte(event, 'Benedict Evans')" title="Fonti di Benedict Evans"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/gen/benedict-evans.png" alt=""></a>Benedict Evans fa un mestiere semplice e raro: guarda i numeri dell'industria tecnologica e prova a capire a che punto della curva siamo. Non costruisce modelli, non vende calcolo. Fa presentazioni, una o due all'anno, che poi girano per mesi nelle riunioni di mezzo mondo.</p>
+<p>Quella di novembre si chiama "AI Questions", ed è datata 18 novembre. La tesi di fondo è che siamo ancora molto all'inizio. Ma i due numeri che conta sono quelli che tengono insieme l'episodio di oggi. Primo: circa il quarantacinque per cento dei lavoratori americani ha usato l'intelligenza artificiale generativa, ma meno del quindici per cento la usa ogni giorno. Il divario tra quelle due cifre è il punto. Non è una misura di quanto i modelli siano capaci — è una misura di quante abitudini di lavoro sono effettivamente cambiate. Tanti hanno provato. Pochissimi hanno riorganizzato la giornata.</p>
+<p>Secondo numero: Meta, Amazon, Alphabet e Microsoft prevedono oltre settecento miliardi di dollari quest'anno in data center e chip. La cifra da sola dice poco; quello che la rende interessante è il rapporto. Il capex cresce più della cassa, quindi la differenza si copre con debito e leasing. Finché la spesa era interna agli utili, era una scommessa fatta in casa. Adesso è una scommessa fatta con soldi presi in prestito, e chi presta vuole vedere l'adozione quotidiana — non le prove.</p>
+<p>Evans aggiunge un'osservazione che parla direttamente alle aziende: distribuire strumenti a pioggia non è trasformare niente. Serve ricostruire sistemi e processi. È esattamente la lezione delle fabbriche elettriche, ripetuta un secolo dopo con parole da consulente. E nota una cosa in più, nuova rispetto alla sua presentazione di maggio: un capitolo su attrito e inerzia, e sul fatto che gli agenti automatici possono erodere i ricavi che dipendono dalla pigrizia dei clienti — tutti quei rinnovi che nessuno si ricorda di disdire.</p>
+<p>Secondo i-scoop, che è l'unica fonte letta per questi dati, non risultano nuove prese di posizione dirette di Evans dopo il 18 novembre. Quindi non è cronaca: è una misura che resta sul tavolo mentre sopra il tavolo si annuncia la singolarità.</p>
+<p>Mi sembra che il contrasto sia la cosa più onesta che abbiamo questa settimana. Da una parte un uomo che dice che l'intelligenza si sta auto-moltiplicando adesso. Dall'altra una slide che dice che l'ottantacinque per cento dei lavoratori americani, oggi, non la apre.</p>
+<div class="chapter" data-mood="tech"><hr></div>
+<p><a href="#" class="face-link" onclick="vaiFonte(event, 'Yann LeCun')" title="Fonti di Yann LeCun"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/yann-lecun.jpg" alt=""></a>Yann LeCun è uno dei tre ricercatori che hanno costruito le basi delle reti neurali moderne, e da anni ripete una cosa impopolare: che i modelli linguistici non capiscono il mondo fisico, e che addestrarli solo su testo non porterà a un'intelligenza paragonabile alla nostra.</p>
+<p>Finora questa era una posizione. Da dicembre è un programma di lavoro con le date sopra. L'8 dicembre è uscito su arXiv un paper di cui è coautore, EgoExoWM, e il nome conta meno del gesto. Il sistema tiene separate due cose che i modelli di solito impastano: il modello del proprio corpo e il modello di come il corpo interagisce con l'ambiente. Dichiara tredici punti in più su una serie di compiti robotici standard, con circa un terzo dei parametri nel pezzo che fa le previsioni. Tre giorni prima era uscito DOLA, che ricava le azioni dalle differenze tra un'immagine e la successiva, provato anche su un robot vero. A novembre, uno che risponde alle domande "e se invece" senza bisogno di riaddestrare niente.</p>
+<p>La traduzione in italiano corrente è questa: invece di insegnare alla macchina a prevedere la parola dopo, le si insegna a prevedere il mondo dopo. Cosa succede se sposto quell'oggetto. È un modo diverso di spendere il calcolo, e non si appoggia sul linguaggio.</p>
+<p>Per il filo di oggi, LeCun è la terza forma di freno — quella di cui si parla meno. Amodei propone di aspettare, Graham di non cominciare, e LeCun dice che la strada su cui tutti corrono non porta dove credono, quindi conviene ripartire da un'altra parte. Non è cautela morale. È una scommessa tecnica che prende tempo, e prendere tempo in questo momento è un atto politico.</p>
+<p>Una sfumatura nuova vale la pena registrarla, perché complica il ritratto. In un lavoro di fine novembre, Platonic Reasoning, il linguaggio torna — ma in un ruolo diverso: collegato a un sistema che percepisce, come interfaccia per ragionare sopra rappresentazioni già apprese. Non più soltanto il bersaglio della critica. Sull'8 e 9 dicembre gli si attribuiscono, su X, dichiarazioni sul non aver mai contribuito ai modelli linguistici, salvo l'aver spinto perché Llama-2 fosse open source. Non abbiamo letto quei post: resta una parafrasi.</p>
+<div class="chapter" data-mood="tech"><hr></div>
+<p>Ricapitoliamo un attimo dove siamo, per chi è salito in macchina adesso. Il filo di oggi è uno: dove si mette l'attrito. Nella legge, nel protocollo, nel codice, o nella propria testa. E ogni ritratto è una risposta diversa a quella domanda.</p>
+<p><a href="#" class="face-link" onclick="vaiFonte(event, 'Jack Dorsey')" title="Fonti di Jack Dorsey"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/jack-dorsey.jpg" alt=""></a>Jack Dorsey risponde col codice. Block, la sua azienda di pagamenti, l'11 dicembre ha annunciato un piano per accelerare l'aggiornamento post-quantistico di Cash App, Square, Bitkey, Proto e dei sistemi interni. Il tema l'avevamo aperto ieri con Buterin: la crittografia che protegge le firme digitali potrebbe, in futuro, essere alla portata di un computer quantistico. La novità è che ieri era un giudizio — la curva dei validatori Ethereum "non più comodamente sicura" — e oggi è un piano operativo su sistemi che muovono denaro in questo momento.</p>
+<p>L'ordine delle priorità, nel piano, dice molto: si parte dai sistemi esposti all'esterno. Il motivo è una minaccia con un nome quasi letterario, "raccogli ora, decifra dopo": chi intercetta oggi del traffico cifrato può conservarlo e aprirlo tra dieci anni, quando gli strumenti ci saranno. Non è un attacco, è un magazzino. Block dichiara di non giudicare la minaccia immediata né diffusa, ma di volerla preparare, e di valutare per Bitcoin gli effetti su wallet, rete Lightning, costi e recupero delle chiavi. La tesi attribuita a Dorsey è che nessun sistema sia assolutamente sicuro: bisogna restare vari passi avanti.</p>
+<p>Vale la precisazione: di questa storia è stata letta solo la sintesi di ChainCatcher, non post diretti. Quanto gli si attribuisce è parafrasi.</p>
+<p>C'è un secondo segnale, più piccolo e più rivelatore, del 4 dicembre: l'intelligenza artificiale non va imposta ai dipendenti riluttanti. Meglio provare uno strumento un minuto al giorno, per due settimane. Detta così sembra un consiglio da manuale di management. Ma arriva da chi, ad aprile, aveva tagliato il quaranta per cento del personale motivandolo con l'AI — così lo raccontava Fortune. È una lettura, non una ritrattazione: lui non ha ritirato nulla. Però la distanza tra i due gesti è la stessa misurata da Evans. Si può licenziare per l'AI e poi scoprire che l'adozione vera si fa un minuto al giorno.</p>
+<p>Cronaca, non posizione: l'8 dicembre una violazione del fornitore di spedizioni AfterShip ha esposto ottomilasettecentotto email di clienti Bitkey e oltre millecento indirizzi fisici. Il giorno in cui annunci la difesa dalle minacce del 2040, la perdita passa dal corriere.</p>
+<div class="chapter" data-mood="tech"><hr></div>
+<p><a href="#" class="face-link" onclick="vaiFonte(event, 'Marc Andreessen')" title="Fonti di Marc Andreessen"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/marc-andreessen.jpg" alt=""></a>Marc Andreessen è l'investitore che nel 2023 scrisse il manifesto tecno-ottimista, un testo che chiedeva di accelerare senza scuse. Vale la pena ascoltarlo oggi proprio per questo.</p>
+<p>Non ha interventi nuovi di dicembre. L'ultimo documentato è del 16 novembre, alla conferenza della Federal Reserve di San Francisco, dove co-guida una task force su produttività e lavoro. La sede, già da sola, dice qualcosa: dal manifesto ai tavoli della banca centrale.</p>
+<p>La sua tesi è che l'impatto economico dell'intelligenza artificiale deluderà sia gli entusiasti sia i catastrofisti. Il meccanismo che descrive è vecchio di sessant'anni e porta il nome di un economista, Baumol, ma si può dire in italiano semplice: alcuni settori diventano più efficienti e i prezzi scendono, altri no, e quelli che non scendono finiscono per pesare sempre più sul totale. Elettronica, media, beni di consumo adottano l'AI e costano meno. Sanità, istruzione, casa, diritto, pubblica amministrazione sono bloccati da regole e licenze. Il paradosso è che i settori lenti, con offerta limitata e domanda sostenuta da soldi pubblici, si mangiano una fetta crescente del prodotto nazionale. La sanità, dice, potrebbe arrivare all'ottanta per cento.</p>
+<p>Sul lavoro è tranquillo, per una ragione burocratica più che tecnica: l'intelligenza artificiale non può prendere una laurea in medicina, non può firmare una prescrizione, non può esercitare come avvocato. Il titolo è una barriera che non si supera col calcolo.</p>
+<p>E qui si apre la tensione più sottile dell'episodio. Altman dice che il rischio nasce dalla capacità dei modelli. Andreessen dice che il limite non è il modello: sono le regole e le licenze. Due diagnosi opposte dello stesso stallo. Se ha ragione il primo, bisogna rallentare la tecnologia. Se ha ragione il secondo, la tecnologia è già pronta e il freno è fatto di carta bollata.</p>
+<p>Quello che trovo notevole è che Andreessen oggi si dica "estremamente ottimista" sul potenziale e insieme avverta che senza scelte politiche la produttività potrebbe crescere poco. L'argomento non è nuovo — i settori lenti li raccontava nel 2017 — e non c'è alcuna ritrattazione. È l'enfasi che si è spostata: dall'invito a correre all'avvertimento che si può restare fermi correndo.</p>
+<div class="chapter" data-mood="tech"><hr></div>
+<p>Un ultimo ritratto, e porta il filo dentro il laboratorio.</p>
+<p><a href="#" class="face-link" onclick="vaiFonte(event, 'Demis Hassabis')" title="Fonti di Demis Hassabis"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/demis-hassabis.jpg" alt=""></a>Demis Hassabis guida Google DeepMind, dove da poco è passato da amministratore delegato a presidente, e resta chief scientist di Alphabet oltre che a capo di Isomorphic Labs, la società che usa l'AI per progettare farmaci.</p>
+<p>Il 3 dicembre, al MIT, ha conversato con la presidente Sally Kornbluth. Il resoconto, uscito il 7 su MIT News, è l'unica fonte letta: è giornalismo, non una trascrizione. Dentro c'è una frase che fa da cerniera a tutto l'episodio. L'intelligenza artificiale, dice, è diventata un prodotto commerciale prima del previsto. Con vantaggi, e con danni. E la corsa tra aziende, gruppi di ricerca e Paesi ostacola due cose: la collaborazione e il rigore scientifico.</p>
+<p>È la stessa diagnosi di Amodei arrivata da una porta diversa. Amodei chiede giorni di attesa fra una generazione e l'altra; Hassabis chiede "abbastanza tempo e spazio" per costruire responsabilmente, e vorrebbe università dentro il lavoro sulla sicurezza e sulla trasparenza, con nuovi modi di misurare i modelli e di guardare cosa succede al loro interno. La capacità dei sistemi di imparare da soli, osserva, è insieme la promessa e il pericolo.</p>
+<p>Poi una nota che non c'entra con la paura e vale da sola. Prevede una nuova età dell'oro delle scoperte, ma aggiunge una cosa che un ricercatore dice e un venditore no: formulare un'ipotesi davvero nuova è spesso molto più difficile che risolverla. Le macchine sono bravissime a risolvere. La domanda resta un mestiere umano. E immagina un ritorno di filosofia, economia e discipline umanistiche per decidere come si distribuiscono i benefici — e più bisogno di contatto umano, non meno.</p>
+<p>Nel resoconto non c'è nessuna svolta e nessuna data sull'AGI. Un solo intervento non basta a dire che ha cambiato linea.</p>
+<p>Nello stesso giorno in cui <a href="#" class="face-link" onclick="vaiFonte(event, 'Fei-Fei Li')" title="Fonti di Fei-Fei Li"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/fei-fei-li.jpg" alt=""></a>Fei-Fei Li è entrata in AMD — la sua World Labs comprata dal produttore di chip — un altro scienziato spiega che il collo di bottiglia sono le domande. Il talento accademico migra verso chi fabbrica il silicio, e la frontiera si decide su quanto compute riesci a integrare in casa.</p>
+<div class="chapter" data-mood="upbeat"><hr></div>
+<p>Progetti da osservare.</p>
+<p>Qwen4-35B-A3B è il primo modello della nuova famiglia Qwen con i pesi pubblici e licenza Apache. Legge testo e immagini, tiene in memoria un milione di parole per conversazione, e <a href="#" class="face-link" onclick="vaiFonte(event, 'Simon Willison')" title="Fonti di Simon Willison"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/simon-willison.jpg" alt=""></a>Simon Willison lo fa girare sul proprio computer dentro Datasette, il suo strumento per esplorare dati. È il contraltare esatto dei settecento miliardi di capex: la frontiera sta nei capannoni, ma una parte sorprendente del mestiere si fa ancora su un portatile.</p>
+<p>LeWorldModel è il codice di uno di quei sistemi che imparano a prevedere il mondo guardando direttamente i pixel, con LeCun tra gli autori. Serve da termine di confronto nel paper di dicembre di cui parlavamo: la scommessa sul mondo fisico non è una slide, è software che si può scaricare.</p>
+<p>Amazon Ergo è il primo modello a pesi aperti di Amazon, pensato per scrivere codice e far lavorare agenti. Enorme, e con licenza proprietaria — i dati e la ricetta di addestramento non ci sono, e i numeri di qualità li dichiara l'azienda. Aperto nel senso dei pesi, non nel senso della verificabilità.</p>
+<p>Il prossimo Olmo di Ai2 è l'opposto per spirito: un modello più piccolo, addestrato su chip Google, che secondo l'istituto regge il confronto col fratello maggiore usando circa il settanta per cento di calcolo in meno. Uscita prevista a inizio 2027. Se il dato tiene, è la notizia più economicamente interessante della settimana.</p>
+<p>Gemini Agent per Workspace, infine: l'agente di Google dentro la posta e i documenti, con piccoli assistenti per singole attività. Prodotto chiuso, ma è esattamente il posto dove si vedrà se quel quindici per cento di Evans sale. L'adozione quotidiana non si decide in un laboratorio. Si decide nella casella di posta di lunedì mattina.</p>
+<div class="chapter" data-mood="soft"><hr></div>
+<p>Due uomini che costruiscono queste macchine dicono che la singolarità è cominciata. Una slide di novembre dice che l'ottantacinque per cento dei lavoratori americani, ieri, non ha aperto un chatbot. Non sono due verità in conflitto: sono due orologi che vanno a velocità diverse, e quasi tutto quello che conta accadrà nello spazio tra i due. È stato Signal Brief. Alla prossima.</p></div><div class="rawmd"><a href="raw.md">Testo (markdown)</a></div></div>
+<div class="tab-panel panel" data-sb-panel="comparazione" hidden><div class="tension"><div class="axis">↗ La singolarità come fatto presente</div><div class="side">Non è più scenario da regolare ma condizione dichiarata già in corso, con l'auto-miglioramento ricorsivo descritto al presente.</div></div><div class="tension"><div class="axis">↗ Il divario fra uso e adozione</div><div class="side">Si misura la diffusione reale invece delle capacità: tanti provano l'AI, pochissimi la usano ogni giorno, e il capex cresce più della cassa.</div></div><div class="tension"><div class="axis">↗ Rifondazione tecnica fuori dal testo</div><div class="side">La frenata non è solo politica ma architetturale: i world model ripartono dal mondo fisico anziché dal linguaggio.</div></div><div class="tension"><div class="axis">↗ L'attrito deliberato come categoria unica</div><div class="side">Legale, crittografico e cognitivo diventano tre forme dello stesso gesto: introdurre resistenza in un sistema che si auto-accelera.</div></div><div class="tension"><div class="axis">↗ Ricerca assorbita dall'hardware</div><div class="side">Il talento accademico finisce dentro i produttori di silicio, segno che la frontiera si decide sull'integrazione verticale del compute.</div></div><div class="tension"><div class="axis">↗ Sovranità digitale africana</div><div class="side">L'asse geografico si allarga oltre Cina e India, con la rivendicazione di dati e modelli sotto controllo nazionale.</div></div><div class="tension"><div class="axis">⚖ La singolarità è già qui oppure l'adozione reale è ancora superficiale</div><div class="side">Elon Musk: ci siamo dentro, l'auto-miglioramento è in corso · Benedict Evans: il 45% prova l'AI ma meno del 15% la usa ogni giorno, e il capex supera la cassa</div></div><div class="tension"><div class="axis">⚖ Dove collocare l'attrito: nella legge, nel protocollo o nella scelta personale</div><div class="side">Dario Amodei: attesa obbligata di 60-90 giorni fra generazioni di modelli · Paul Graham: non bere il primo bicchiere, l'astinenza individuale · John Carmack: nessun freno, gli strumenti non sono impuri</div></div><div class="tension"><div class="axis">⚖ Il limite è tecnologico o istituzionale</div><div class="side">Sam Altman: il rischio nasce dalla capacità dei modelli · Marc Andreessen: il freno sono regole e licenze, non il modello</div></div><div class="tension"><div class="axis">⚖ Da dove ripartire per avanzare: linguaggio o mondo fisico</div><div class="side">Sam Altman: scalare i sistemi attuali verso l'auto-miglioramento · Yann LeCun: i world model JEPA ricominciano dal mondo fisico, non dal testo</div></div><div class="tension"><div class="axis">⚖ Minaccia crittografica da segnalare o migrazione da eseguire</div><div class="side">Vitalik Buterin: la curva dei validatori non è più comfortably safe · Jack Dorsey: aggiornamento post-quantum già avviato sui sistemi in produzione</div></div></div>
+<div class="tab-panel panel" data-sb-panel="segnali" hidden><section><h2>Progetti da osservare</h2><div class="tension"><div class="axis">Qwen4-35B-A3B</div><div class=side>Primo modello Qwen4 a pesi aperti (Apache 2.0): MoE multimodale con contesto da 1M token. Simon Willison lo usa in locale dentro Datasette con il nuovo plugin alpha datasette-llama-server.</div></div><div class="tension"><div class="axis">Hermes Agent</div><div class=side>Framework open source di Nous Research per agenti autonomi con ciclo di apprendimento, che creano e affinano le proprie skill con l'uso. Ha circa 270 mila stelle su GitHub.</div></div><div class="tension"><div class="axis">Claude Code</div><div class=side>Agente di coding di Anthropic, usato da Karpathy per generare una mappa strategica interattiva degli Stati Uniti. Import AI 484 lo cita in un esperimento europeo di ricerca AI semi-autonoma.</div></div><div class="tension"><div class="axis">Amazon Ergo</div><div class=side>Primo modello a pesi aperti di Amazon: MoE da 1,1T parametri per coding e flussi agentici, con licenza proprietaria Amazon. I benchmark dichiarati sono dell'azienda; dati e ricetta di training non sono inclusi.</div></div><div class="tension"><div class="axis">Olmo (prossimo modello MoE di Ai2)</div><div class=side>Anteprima di un MoE da 72,6B addestrato su TPU Google, che secondo Ai2 eguaglia o supera Olmo 3 32B con circa il 70% di calcolo in meno. Il rilascio pubblico è previsto a inizio 2027.</div></div><div class="tension"><div class="axis">Kimi K3.1 Pro</div><div class=side>MoE cinese da 2,8T parametri con pesi disponibili da inizio novembre sotto licenza MIT modificata. Zvi ne discute in AI #198 a proposito dei monitor di sicurezza di Goodfire.</div></div><div class="tension"><div class="axis"><span class="pnew">nuovo</span> HyProver / HYM140 (Tencent Hy4)</div><div class=side>Codice e risultati di Tencent su 140 problemi matematici aperti, con 65 soluzioni dichiarate dal modello Hy4 e dal workflow HyProver. Le prove non sono verificate formalmente né in modo indipendente.</div></div><div class="tension"><div class="axis"><span class="pnew">nuovo</span> LeWorldModel (le-wm)</div><div class=side>Codice ufficiale di un world model JEPA addestrato end-to-end da pixel, con LeCun tra gli autori. È usato come baseline in EgoExoWM, il paper di dicembre su arXiv (2612.13857).</div></div><div class="tension"><div class="axis"><span class="pnew">nuovo</span> Bitkey</div><div class=side>Codice del wallet Bitcoin in self-custody di Block (app, hardware, recovery). È tra i sistemi inclusi nel piano di aggiornamento post-quantum annunciato l'11 dicembre.</div></div><div class="tension"><div class="axis"><span class="pnew">nuovo</span> MiniMax Code</div><div class=side>Agente di coding open source da terminale. Dichiara una qualità pari a Claude Code con il 57% di token in meno, dato non verificato in modo indipendente.</div></div></section></div>
+<div class="tab-panel panel" data-sb-panel="fonti" hidden><div class="fonte" data-fonte-nome="Benedict Evans"><span class="who">Benedict Evans</span><a href="https://www.i-scoop.eu/benedict-evans-ai-questions/" target="_blank" rel="noopener">i-scoop, 19/11/2026</a><a href="https://static1.squarespace.com/static/50363cf324ac8e905e7df861/t/6afe293472e19d05894f58bb/1795041588199/2026+11+AI+Questions.pdf" target="_blank" rel="noopener">PDF "AI Questions"</a><a href="https://www.youtube.com/watch?v=_nW1bK8LOxU" target="_blank" rel="noopener">Video del talk</a></div><div class="fonte" data-fonte-nome="Yann LeCun"><span class="who">Yann LeCun</span><a href="https://arxiv.org/abs/2612.13857" target="_blank" rel="noopener">EgoExoWM</a><a href="https://arxiv.org/abs/2612.06391" target="_blank" rel="noopener">DOLA</a><a href="https://arxiv.org/abs/2611.41696" target="_blank" rel="noopener">Platonic Reasoning</a></div><div class="fonte" data-fonte-nome="Marc Andreessen"><span class="who">Marc Andreessen</span><a href="https://fortune.com/2026/11/17/andreessen-fed-task-force-ai-productivity-baumol-cost-disease-warsh/" target="_blank" rel="noopener">Fortune, 17/11/2026</a><a href="https://www.cato.org/blog/marc-andreessens-comments-make-case-rules-based-fed" target="_blank" rel="noopener">Cato, 23/11</a><a href="https://a16z.com/podcasts/a16z-show/" target="_blank" rel="noopener">Pagina a16z Show</a></div><div class="fonte" data-fonte-nome="Demis Hassabis"><span class="who">Demis Hassabis</span><a href="https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207" target="_blank" rel="noopener">MIT News, 7 dicembre 2026</a><a href="https://www.cnbc.com/amp/2026/08/06/demis-hassabis-google-reshuffle-deepmind-role.html" target="_blank" rel="noopener">CNBC, 6 agosto 2026</a><a href="https://www.theaiopportunities.com/p/demis-hassabis-10x-industrial-revolution" target="_blank" rel="noopener">The AI Opportunities</a></div></div>
+</div>
+<script>function sbTab(key) {  document.querySelectorAll('.tab-panel').forEach(function (p) {    p.hidden = p.getAttribute('data-sb-panel') !== key;  });  document.querySelectorAll('#sbTabs .tab').forEach(function (b) {    b.setAttribute('aria-selected', b.dataset.tab === key ? 'true' : 'false');  });}function vaiFonte(ev, nome) {  ev.preventDefault();  sbTab('fonti');  var d = document.querySelector('[data-fonte-nome="' + nome + '"]');  if (d) d.scrollIntoView({behavior: 'smooth', block: 'center'});}</script>
+<dialog class="vplayer" id="vplayer"></dialog>
+<script>
+// player modale dei video: la miniatura apre il video al centro (disegno 2026-08-07)
+// Chiudere e condividere. Il player era il solo <video> dentro la <dialog>:
+// si chiudeva a Escape o cliccando lo SFONDO, che su un tablet e' quasi tutto
+// coperto dal video e dove un tasto Escape non esiste (2026-08-24).
+// La ✕ non serve solo a chiudere: e' l'unico modo per SAPERE che si puo'.
+function condividiVideo(src, b) {
+  if (navigator.share) { navigator.share({ title: 'Signal.Brief', url: src }).catch(function () {}); return; }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(src).then(function () {
+      var prima = b.textContent; b.textContent = '✓ copiato';
+      setTimeout(function () { b.textContent = prima; }, 1800);
+    }).catch(function () {});
+    return;
+  }
+  // Terzo ripiego: senza clipboard API resta la selezione manuale. Meglio un
+  // prompt che un bottone morto.
+  try { window.prompt('Indirizzo del video:', src); } catch (e) {}
+}
+function apriVideo(src) {
+  var d = document.getElementById('vplayer');
+  // I bottoni SOPRA il video: sotto finirebbero fuori schermo su un reel
+  // verticale, che di altezza prende gia' l'86%.
+  d.innerHTML = '<div class="vplayer-barra">'
+    + '<button type="button" class="vplayer-share">Condividi</button>'
+    + '<button type="button" class="vplayer-chiudi" aria-label="Chiudi">✕</button>'
+    + '</div><video controls autoplay playsinline src="' + src + '"></video>';
+  d.querySelector('.vplayer-chiudi').onclick = function () { d.close(); };
+  var sb = d.querySelector('.vplayer-share');
+  sb.onclick = function () { condividiVideo(src, sb); };
+  d.showModal();
+  d.onclick = function (e) { if (e.target === d) d.close(); };
+  d.onclose = function () { var v = d.querySelector('video'); if (v) v.pause(); d.innerHTML = ''; };
+}
+// ascolto inline dalla lista: un episodio alla volta
+var epAudio = null, epBtn = null;
+function ascolta(btn, src) {
+  if (epBtn === btn && epAudio) {
+    if (epAudio.paused) { epAudio.play(); btn.classList.add('on'); }
+    else { epAudio.pause(); btn.classList.remove('on'); }
+    return;
+  }
+  if (epAudio) { epAudio.pause(); if (epBtn) epBtn.classList.remove('on'); }
+  epAudio = new Audio(src); epBtn = btn;
+  epAudio.play(); btn.classList.add('on');
+  epAudio.onended = function () { btn.classList.remove('on'); };
+}
+function copiaTrascrizione(btn) {
+  var t = btn.parentElement.querySelector('.transcript-body');
+  navigator.clipboard.writeText(t ? t.innerText : '').then(function () {
+    btn.textContent = 'copiata ✓';
+    setTimeout(function () { btn.textContent = 'copia il testo'; }, 1800);
+  });
+}
+</script>
+<section class="sostieni"><h3>Se ti è utile, offrimi un caffè</h3><p>Signal.Brief non ha sponsor e non vende niente. Se ti è utile, puoi contribuire — e se non ti va, ascoltalo lo stesso.</p><div class="sostieni-atti"><a class="sostieni-btn" href="https://www.paypal.com/donate/?business=SGNE3B4JZUT9S&amp;no_recurring=0&amp;item_name=Signal.Brief+non+ha+sponsor.+Se+ti+%C3%A8+utile%2C+questo+lo+tiene+acceso.&amp;currency_code=EUR" target="_blank" rel="noopener">Offrimi un caffè</a><a class="sostieni-alt" href="../segui/">Ascoltalo nella tua app →</a></div></section>
+<footer class="creator-footer">
+  <img src="https://media.casamon.dev/immagini/mike-avatar.png" alt="Michele Mondora">
+  <div class="creator-meta">
+    <span class="creator-name">it-mikesoft</span>
+    <span class="creator-tagline">working with systems, living with questions</span>
+    <span class="creator-email"><a href="mailto:michele@mondora.com">michele@mondora.com</a></span>
+    <span class="creator-legal"><a href="/signal-brief/legal/privacy/">Privacy</a> ·
+      <a href="/signal-brief/legal/">Note legali</a></span>
+  </div>
+</footer>
+<section class="tutele"><h3>Trasparenza e tutele</h3>
+<p><strong>Come nasce questo contenuto.</strong> Ricerca, sintesi editoriale, voce narrante, immagini e musica sono prodotte con sistemi di intelligenza artificiale. Non c'è una redazione umana che verifica ogni affermazione prima della pubblicazione: un controllo automatico scarta le schede giudicate inaffidabili, ma non elimina la possibilità di errori.</p>
+<p><strong>Affermazioni su persone e aziende.</strong> Quanto riportato è una sintesi di fonti pubbliche, non una dichiarazione diretta delle persone citate: le frasi non vanno intese come virgolettati né come posizioni ufficiali. Le fonti sono indicate in ogni pagina episodio — verificale prima di considerare un'informazione accertata. Se trovi un'affermazione inesatta che ti riguarda, scrivi a <a href="mailto:michele@mondora.com">michele@mondora.com</a>: viene corretta o rimossa.</p>
+<p><strong>Immagini e volti.</strong> Le immagini di scena sono generate con AI e non raffigurano fatti realmente avvenuti. Le fotografie di persone reali usate nei video provengono da Wikimedia Commons con le rispettive licenze, e sono accostate al racconto a scopo identificativo: la loro presenza non implica partecipazione, dichiarazione o approvazione da parte della persona ritratta. Su richiesta dell'interessato vengono rimosse.</p>
+<p><strong>Fonti e diritti altrui.</strong> I contenuti sono rielaborazioni originali, non riproduzioni di articoli di terzi; le testate e gli autori all'origine di una notizia sono citati e collegati. Marchi e nomi commerciali appartengono ai rispettivi titolari e sono usati a scopo descrittivo.</p>
+</section>
+</body></html>
