@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="it"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quarantacinquemila righe in sette ore · Signal.AI</title>
+<meta property="og:title" content="Quarantacinquemila righe in sette ore · Signal.AI"><meta property="og:type" content="article"><meta property="og:description" content="L'agente autonomo smette di essere una promessa e diventa un racconto in prima persona. Karpathy, Dorsey, Carmack: il mestiere si riorganizza, e il valore si sposta sulla prova d'origine."><meta property="og:url" content="https://it-mikesoft.github.io/signal-brief/ai/2026-12-13/"><meta property="og:audio" content="https://op3.dev/e/media.casamon.dev/ai/podcast/episodes/2026-12-13.mp3"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "PodcastEpisode", "name": "Quarantacinquemila righe in sette ore", "datePublished": "2026-12-13", "url": "https://it-mikesoft.github.io/signal-brief/ai/2026-12-13/", "description": "L'agente autonomo smette di essere una promessa e diventa un racconto in prima persona. Karpathy, Dorsey, Carmack: il mestiere si riorganizza, e il valore si sposta sulla prova d'origine.", "inLanguage": "it", "associatedMedia": {"@type": "MediaObject", "contentUrl": "https://op3.dev/e/media.casamon.dev/ai/podcast/episodes/2026-12-13.mp3"}, "partOfSeries": {"@type": "PodcastSeries", "name": "Signal.AI", "url": "https://it-mikesoft.github.io/signal-brief/ai/"}}</script>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+    background:#faf8f4; color:#1a1a1a; padding:2rem 10px; max-width:none; margin:0 auto; line-height:1.6; }
+  a { color:#2563eb; }
+  .back { display:inline-block; margin-bottom:1.5rem; font-size:.8rem; font-family:monospace; text-decoration:none; }
+  .videos { display:flex; gap:1rem; flex-wrap:wrap; margin:1.2rem 0; }
+  .videos figure { margin:0; flex:1; min-width:260px; }
+  .videos .v2 { flex:0 1 240px; }
+  .videos video { width:100%; border-radius:12px; background:#000; }
+  .videos .v2 video { aspect-ratio:9/16; max-height:420px; }
+  .videos figcaption { font-size:.75rem; color:#888; text-align:center; margin-top:.3rem; }
+  .vlink { display:flex; gap:.3rem; margin-top:.35rem; }
+  .vlink input { flex:1; min-width:0; font-size:.68rem; font-family:monospace; padding:.3rem .4rem;
+    border:1px solid #e2ddd6; border-radius:6px; background:#fff; color:#6b7280; }
+  .vlink button { font-size:.68rem; padding:.3rem .6rem; border:0; border-radius:6px;
+    background:#2563eb; color:#fff; cursor:pointer; font-weight:600; }
+  .wk { font-size:1rem; margin:1.4rem 0 .4rem; }
+  details.wkacc { border:1px solid #e5e7eb33; border-radius:10px; margin:.6rem 0; padding:.1rem .8rem .4rem; }
+  details.wkacc summary { cursor:pointer; font-weight:600; padding:.5rem 0; font-size:.9rem; }
+  .back:hover { text-decoration:underline; }
+  header h1 { font-family:Georgia,serif; font-size:1.7rem; font-weight:600; }
+  header h1 span { color:#2563eb; }
+  .tagline { color:#6b7280; font-size:.85rem; margin-top:.3rem; margin-bottom:1.5rem; }
+  ul.eps { list-style:none; display:flex; flex-direction:column; gap:.5rem; }
+  .subscribe { display:inline-flex; align-items:center; gap:.5rem; margin-bottom:1.2rem;
+    padding:.45rem .9rem; background:#2563eb; color:#fff; border-radius:20px;
+    text-decoration:none; font-size:.8rem; font-weight:600; }
+  .subscribe:hover { opacity:.85; color:#fff; }
+  .ep { display:flex; align-items:center; gap:.8rem; padding:.8rem 1rem; background:#fff;
+    border:1px solid #e2ddd6; border-radius:8px; text-decoration:none; color:inherit; transition:box-shadow .12s; }
+  .ep:hover { box-shadow:0 2px 8px rgba(0,0,0,.07); }
+  .ep-play { width:32px; height:32px; border-radius:50%; background:#f3f4f6; display:flex;
+    align-items:center; justify-content:center; font-size:12px; flex-shrink:0; }
+  .ep-title { font-size:.9rem; font-weight:500; }
+  .ep-meta { font-size:.72rem; color:#9ca3af; font-family:monospace; margin-top:.15rem; }
+  audio { width:100%; margin:1rem 0 1.5rem; }
+  .rawmd { margin:-.5rem 0 1.5rem; }
+  .rawmd a { font-size:.8rem; font-family:monospace; color:inherit; opacity:.65; }
+  .desc { color:#374151; font-size:.95rem; margin-bottom:1.5rem; }
+  section { margin:2rem 0; }
+  section h2 { font-family:Georgia,serif; font-size:1.1rem; border-bottom:1px solid #e2ddd6;
+    padding-bottom:.3rem; margin-bottom:.8rem; }
+  .synthesis p { margin:.7rem 0; }
+  .tension { background:#fff; border:1px solid #e2ddd6; border-left:3px solid #2563eb;
+    border-radius:6px; padding:.7rem .9rem; margin:.5rem 0; font-size:.9rem; }
+  .tension .axis { font-weight:600; margin-bottom:.3rem; }
+  .tension .side { color:#6b7280; font-size:.85rem; }
+  .proj { font-size:.9rem; margin:.4rem 0; }
+  .proj .pname { font-weight:600; }
+  .proj .pnew { background:#16a34a; color:#fff; font-size:.65rem; font-weight:700;
+    padding:.1rem .35rem; border-radius:4px; text-transform:uppercase; vertical-align:middle; }
+  .fonte { font-size:.85rem; margin:.5rem 0; }
+  .fonte .who { font-weight:600; }
+  .fonte a { display:block; margin-left:.5rem; color:#6b7280; }
+  .transcript-body p { margin:.7rem 0; line-height:1.7; }
+  .transcript-body .chapter hr { border:none; border-top:1px solid #e2ddd6; margin:1.5rem 0; }
+  .transcript-body .podcast-episode-desc { color:#6b7280; font-style:italic; }
+  .signal-card { background:#fff; border:1px solid #e2ddd6; border-left:3px solid #2563eb;
+    border-radius:6px; padding:.7rem .9rem; margin:.5rem 0; }
+  .signal-theme { font-size:.75rem; font-weight:700; text-transform:uppercase;
+    letter-spacing:.05em; margin-bottom:.3rem; }
+  .signal-text { font-size:.85rem; color:#374151; line-height:1.5; }
+  .creator-footer { margin-top:3rem; padding-top:1.5rem; border-top:1px solid #e2ddd6;
+    display:flex; align-items:center; gap:.9rem; }
+  .creator-footer img { width:40px; height:40px; border-radius:50%; object-fit:cover; flex-shrink:0; }
+  .creator-legal { font-size:.78rem; margin-top:.15rem; }
+  .creator-legal a { color:inherit; }
+  .creator-meta { display:flex; flex-direction:column; gap:.15rem; }
+  .creator-name { font-size:.85rem; font-weight:600; color:#1a1a1a; }
+  .creator-tagline { font-size:.75rem; color:#6b7280; }
+  .creator-email { font-size:.75rem; }
+  .creator-ai { font-size:.72rem; color:#8a7f6d; max-width:46ch; line-height:1.45; }
+  .sostieni { margin-top:2.5rem; padding:1.2rem 1.4rem; border-radius:14px;
+    background:#f7f4ef; border:1px solid #e2ddd6; }
+  .sostieni h3 { margin:0 0 .3rem; font-size:1rem; }
+  .sostieni p { margin:0 0 .9rem; font-size:.88rem; color:#6b6257; line-height:1.55; }
+  .sostieni-atti { display:flex; gap:.8rem; align-items:center; flex-wrap:wrap; }
+  .sostieni-btn { display:inline-block; padding:.55rem 1.1rem; border-radius:10px;
+    background:#2563eb; color:#fff; text-decoration:none; font-weight:700; font-size:.88rem; }
+  .sostieni-alt { font-size:.85rem; color:#6b6257; text-decoration:none; }
+  .sostieni-alt:hover { text-decoration:underline; }
+  .tutele { margin-top:2rem; padding-top:1.2rem; border-top:1px solid #e2ddd6;
+    font-size:.72rem; color:#8a7f6d; line-height:1.5; }
+  .tutele h3 { font-size:.75rem; color:#6b7280; text-transform:uppercase;
+    letter-spacing:.05em; margin-bottom:.5rem; font-weight:600; }
+  .tutele p { margin:.45rem 0; }
+  .tutele strong { color:#5a5348; font-weight:600; }
+  .tutele a { color:inherit; text-decoration:underline; }
+  .creator-email a { color:#9ca3af; text-decoration:none; }
+  .creator-email a:hover { color:#1a1a1a; }
+  /* disegno 2026-08-07: mesi a pagine, facce, player modale, trascrizione
+     richiudibile — la pagina episodio è un prodotto, non un sottoprodotto */
+  .hrow { display:flex; align-items:center; justify-content:space-between; gap:1rem; }
+  .hrow .subscribe { margin-bottom:0; flex-shrink:0; }
+  .months { font-size:.78rem; font-family:monospace; margin:.4rem 0 1rem; color:#9ca3af; }
+  .months a { text-decoration:none; } .months b { color:inherit; }
+  .ep-faces { display:flex; margin-left:auto; flex-shrink:0; }
+  .ep-faces img { width:26px; height:26px; border-radius:50%; object-fit:cover;
+    border:2px solid #fff; margin-left:-8px; background:#eee; }
+  /* tutti i citati sul desktop; su mobile la leggibilità vince: max 3 */
+  @media (max-width:600px) { .ep-faces img:nth-child(n+4) { display:none; } }
+  .ep-listen { width:32px; height:32px; border-radius:50%; background:#f3f4f6; border:0;
+    display:flex; align-items:center; justify-content:center; font-size:12px;
+    flex-shrink:0; cursor:pointer; color:inherit; }
+  .ep-listen.on { background:#2563eb; color:#fff; }
+  .face-inline { width:1.15em; height:1.15em; border-radius:50%; object-fit:cover;
+    vertical-align:-.18em; margin-right:.25em; }
+  /* SEMPRE sulla stessa riga (2026-08-09): su schermi stretti le miniature
+     si riducono, e se non basta il reel sparisce — mai l'andata a capo */
+  .vthumbs { display:flex; gap:.8rem; flex-wrap:nowrap; margin:1.2rem 0; align-items:flex-start; }
+  .vthumb { position:relative; cursor:pointer; border:0; padding:0; background:none;
+    border-radius:12px; overflow:hidden; }
+  /* stessa ALTEZZA per video e reel: il 9:16 si stringe, non svetta */
+  .vthumb video { height:150px; width:auto; display:block; border-radius:12px; background:#000; }
+  @media (max-width:520px) { .vthumb video { height:118px; } }
+  /* quando nemmeno ridotte ci stanno: via le miniature, due BOTTONI in
+     riga che aprono il player (2026-08-09) */
+  .vbtns { display:none; gap:.6rem; margin:1.2rem 0; }
+  .vbtns button { flex:1; padding:.6rem .4rem; border:0; border-radius:10px;
+    background:#2563eb; color:#fff; font-weight:700; font-size:.85rem;
+    cursor:pointer; font-family:inherit; }
+  @media (max-width:420px) { .vthumbs { display:none; } .vbtns { display:flex; } }
+  .vthumb .vlabel { position:absolute; left:0; right:0; bottom:0; padding:.9rem .5rem .35rem;
+    background:linear-gradient(transparent, rgba(0,0,0,.75)); color:#fff; font-size:.7rem; }
+  .vthumb::after { content:"▶"; position:absolute; top:50%; left:50%; transform:translate(-50%,-50%);
+    color:#fff; font-size:1.6rem; text-shadow:0 1px 6px rgba(0,0,0,.8); }
+  /* margin:auto ESPLICITO: il reset globale * {margin:0} annullava la
+     centratura nativa del dialog e il player si apriva in alto a sinistra */
+  dialog.vplayer { border:0; padding:0; background:transparent; max-width:92vw;
+    margin:auto; position:fixed; inset:0; }
+  dialog.vplayer::backdrop { background:rgba(0,0,0,.85); }
+  dialog.vplayer video { max-width:92vw; max-height:86vh; border-radius:14px; background:#000; }
+  dialog.vplayer .vplayer-barra { display:flex; justify-content:flex-end; align-items:center;
+    gap:.5rem; margin-bottom:.5rem; }
+  /* 2.75rem e' il bersaglio minimo per il dito: la ✕ da sola sarebbe 20px. */
+  dialog.vplayer .vplayer-barra button { font:inherit; font-size:.9rem; color:#fff;
+    background:rgba(255,255,255,.14); border:1px solid rgba(255,255,255,.28);
+    border-radius:999px; padding:.45rem .9rem; cursor:pointer;
+    min-height:2.75rem; min-width:2.75rem; }
+  dialog.vplayer .vplayer-barra button:hover { background:rgba(255,255,255,.24); }
+  dialog.vplayer .vplayer-chiudi { font-size:1.1rem; line-height:1; }
+  details.tr { border:1px solid #e2ddd6; border-radius:10px; padding:.2rem .9rem .6rem; }
+  details.tr summary { cursor:pointer; font-weight:600; padding:.55rem 0; }
+  .tr-copy { font-size:.72rem; padding:.3rem .7rem; border:0; border-radius:6px;
+    background:#2563eb; color:#fff; cursor:pointer; font-weight:600; margin:.3rem 0 .5rem; }
+  .epnav { display:flex; justify-content:space-between; gap:1rem; margin:2rem 0 0;
+    font-size:.82rem; font-family:monospace; }
+  .epnav a { text-decoration:none; }
+  /* Header + tab bar (spec-016, Task 5): stessa forma di
+     public/console/podcast-render.css, riusando i nomi classe dove
+     combaciano — solo la meccanica tab/pannello è nuova qui. */
+  .episode-header .date-line { font-size:.72rem; font-family:monospace; color:#9ca3af;
+    text-transform:uppercase; letter-spacing:.08em; margin-bottom:.3rem; }
+  .ep-header-block { margin-bottom:.5rem; }
+  .ep-header-faces { margin:.6rem 0; }
+  .ep-header-faces .ep-faces { margin-left:0; }
+  .tabs { display:flex; gap:.25rem; border-bottom:1px solid #e2ddd6; margin:1.5rem 0; flex-wrap:wrap; }
+  .tab { font-family:monospace; font-size:.72rem; text-transform:uppercase; letter-spacing:.08em;
+    padding:.6rem .9rem; background:transparent; border:0; border-bottom:2px solid transparent;
+    color:#9ca3af; cursor:pointer; }
+  .tab[aria-selected="true"] { color:#1a1a1a; border-bottom-color:#2563eb; }
+  .tab-panel { display:block; }
+  .tab-panel[hidden] { display:none !important; }
+  /* Fallback dei pannelli senza dati (episodi storici senza un sidecar) —
+     porta di public/console/podcast-render.css:304-309, sui token pubblici. */
+  /* Header episodio a due colonne: barra tab e pannello nel primo schermo
+     (stesse regole del modulo condiviso, richiesta 2026-08-10). */
+  .ep-header-block { display:grid; grid-template-columns:minmax(0,1fr) 340px;
+    grid-template-rows:repeat(4,min-content); gap:.3rem 1.6rem;
+    align-items:start; margin-bottom:.5rem; }
+  .ep-header-block > [data-sb="data"] { grid-column:1; margin:0; }
+  .ep-header-block > [data-sb="titolo"] { grid-column:1; margin:.1rem 0; }
+  .ep-header-block > [data-sb="player"] { grid-column:1; }
+  .ep-header-block > [data-sb="nav"] { grid-column:1; }
+  .ep-header-block > [data-sb="facce"] { grid-column:2; grid-row:1; }
+  .ep-header-block > [data-sb="video"] { grid-column:2; grid-row:2/5;
+    display:flex; gap:.5rem; flex-wrap:wrap; }
+  .ep-header-block [data-sb="facce"] img { width:26px; height:26px; }
+  .ep-header-block [data-sb="video"] video { max-height:96px; width:auto; }
+  .ep-header-block audio { height:36px; width:100%; }
+  .tabs { position:sticky; top:0; z-index:5; background:#fff;
+    padding:.4rem 0; border-bottom:1px solid #e5e7eb; }
+  @media (max-width:760px) {
+    .ep-header-block { grid-template-columns:1fr; }
+    .ep-header-block > [data-sb="facce"],
+    .ep-header-block > [data-sb="video"] { grid-column:1; grid-row:auto; }
+  }
+  .state-note { padding:2rem 1rem; text-align:center; color:#9ca3af;
+    font-family:monospace; font-size:.85rem; }
+  @media (prefers-color-scheme:dark) {
+    body { background:#1f1d18; color:#e5e5e5; }
+    .ep, .tension, .signal-card { background:#2a2823; border-color:#3a352d; }
+    .ep-play { background:#3a352d; } .desc { color:#d4d4d4; }
+    .signal-text { color:#d4d4d4; }
+    .episode-header .date-line { color:#9ca3af; }
+    .tabs { border-color:#3a352d; }
+    .tab[aria-selected="true"] { color:#f5f5f5; }
+    .state-note { color:#9ca3af; }
+    .creator-footer { border-color:#3a352d; }
+    .creator-name { color:#f5f5f5; }
+    .creator-tagline, .creator-email a { color:#9ca3af; }
+    .creator-ai { color:#9a8f7d; }
+    .vlink input { background:#1c1a17; border-color:#3a352d; color:#9ca3af; }
+    .tutele { border-color:#3a352d; color:#9a8f7d; }
+    .tutele h3 { color:#a9a9a9; } .tutele strong { color:#d4d4d4; }
+    .ep-listen { background:#3a352d; }
+    .ep-faces img { border-color:#2a2823; background:#3a352d; }
+    details.tr { border-color:#3a352d; }
+  }
+</style></head><body>
+<a class="back back-link" href="/signal-brief/ai/">← Signal.AI</a><div class="ep-header-block"><header class="episode-header"><div class="date-line" data-sb="data">2026-12-13</div><h1 data-sb="titolo">Quarantacinquemila righe in sette ore</h1><span class="tono" data-sb="tono" title=""></span><div class="desc">L'agente autonomo smette di essere una promessa e diventa un racconto in prima persona. Karpathy, Dorsey, Carmack: il mestiere si riorganizza, e il valore si sposta sulla prova d'origine.</div><div class="tagline">Digital Intelligence Podcast</div></header><audio controls preload="none" data-sb="player" src="https://op3.dev/e/media.casamon.dev/ai/podcast/episodes/2026-12-13.mp3"></audio><nav class="epnav" data-sb="nav"><a href="/signal-brief/ai/2026-12-12/">← 2026-12-12</a><span style="flex:1"></span></nav><div class="ep-header-faces" data-sb="facce"><span class="ep-faces"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/andrej-karpathy.jpg" alt="" title="Andrej Karpathy"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/jack-dorsey.jpg" alt="" title="Jack Dorsey"><img loading="lazy" src="https://media.casamon.dev/avatars/gen/benedict-evans.png" alt="" title="Benedict Evans"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/sam-altman.jpg" alt="" title="Sam Altman"><img loading="lazy" src="https://media.casamon.dev/avatars/gen/ai.png" alt="" title="AI"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/manual-andrew-ng.jpg" alt="" title="Andrew Ng"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/manual-paul-graham.jpg" alt="" title="Paul Graham"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/geoffrey-hinton.jpg" alt="" title="Geoffrey Hinton"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/dario-amodei.jpg" alt="" title="Dario Amodei"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/john-carmack.jpg" alt="" title="John Carmack"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/vitalik-buterin.jpg" alt="" title="Vitalik Buterin"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/marc-andreessen.jpg" alt="" title="Marc Andreessen"></span></div><div class="ep-header-video" data-sb="video"></div></div>
+<div class="tabs-block"><div class="tabs" role="tablist" id="sbTabs"><button class="tab" type="button" role="tab" data-tab="sintesi" aria-selected="true" onclick="sbTab('sintesi')">Sintesi</button><button class="tab" type="button" role="tab" data-tab="testo" aria-selected="false" onclick="sbTab('testo')">Testo</button><button class="tab" type="button" role="tab" data-tab="comparazione" aria-selected="false" onclick="sbTab('comparazione')">Comparazione</button><button class="tab" type="button" role="tab" data-tab="segnali" aria-selected="false" onclick="sbTab('segnali')">Segnali</button><button class="tab" type="button" role="tab" data-tab="fonti" aria-selected="false" onclick="sbTab('fonti')">Fonti</button></div>
+<div class="tab-panel panel" data-sb-panel="sintesi"><div class="synthesis"><p>L'elemento che attraversa tutte queste voci è che l'agente autonomo ha smesso di essere una promessa. Chi lo usa in prima persona lo racconta senza enfasi: <a href="https://www.businessinsider.com/andrej-karpathy-claude-civilization-us-map-2026-12" target="_blank" rel="noopener"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/andrej-karpathy.jpg" alt="">Andrej Karpathy ha fatto scrivere a Claude una mappa degli Stati Uniti in stile Civilization, circa 45.000 righe di codice in sette ore</a>, e ne deduce che <a href="https://economictimes.indiatimes.com/tech/technology/never-felt-this-much-behind-andrej-karpathy-says-programming-being-refactored-by-ai/printarticle/126205679.cms" target="_blank" rel="noopener">programmare è in via di rifondazione</a>. L'implicazione è che la competenza pregiata si sposta: non più digitare istruzioni, ma delegare, coordinare, controllare.</p>
+<p>Su questo punto converge chi costruisce. <a href="https://x.com/sama/status/2131870791688175710" target="_blank" rel="noopener"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/sam-altman.jpg" alt="">Sam Altman presenta Astra come un sistema che svolge interi compiti al posto nostro</a>, dai software alla spesa. <a href="#" class="face-link" onclick="vaiFonte(event, 'Jack Dorsey')" title="Fonti di Jack Dorsey"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/jack-dorsey.jpg" alt=""></a>Jack Dorsey porta la stessa logica dentro l'organizzazione: <a href="https://economictimes.indiatimes.com/tech/technology/ai-could-eliminate-middle-management-warns-twitter-cofounder-jack-dorsey/printarticle/129949677.cms" target="_blank" rel="noopener">dice che l'AI può eliminare il middle management</a>, perché un modello interrogabile dell'azienda trasporta le informazioni meglio di una catena di comando. Significa che l'unico strato che resta umano è quello del giudizio.</p>
+<p>Chi osserva da fuori ridimensiona però l'urgenza. <a href="#" class="face-link" onclick="vaiFonte(event, 'Benedict Evans')" title="Fonti di Benedict Evans"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/gen/benedict-evans.png" alt=""></a>Benedict Evans sostiene che <a href="https://podcasts.whipscribe.com/the-a16z-show/the-missing-layer-between-ai-models-and-real-work-benedict-evans-steven-sinofsky" target="_blank" rel="noopener">l'adozione è ampia ma superficiale: manca lo strato intermedio tra i modelli e il lavoro reale</a>. <a href="#" class="face-link" onclick="vaiFonte(event, 'Andrew Ng')" title="Fonti di Andrew Ng"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/manual-andrew-ng.jpg" alt=""></a>Andrew Ng arriva dalla parte opposta alla stessa diagnosi: <a href="https://fortune.com/2026/12/09/andrew-ng-ai-chatbots-terrible-for-learning-learnvector-coursera-brainstorm-ai/" target="_blank" rel="noopener">i chatbot sono strumenti pessimi per imparare</a>, perché ottimizzano la risposta e non la comprensione. <a href="#" class="face-link" onclick="vaiFonte(event, 'Paul Graham')" title="Fonti di Paul Graham"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/manual-paul-graham.jpg" alt=""></a>Paul Graham ne fa un principio: <a href="https://x.com/paulg/status/2130665348483665927" target="_blank" rel="noopener">evitare le tecnologie nuove è di solito un errore, ma lasciare che l'AI scriva per te non lo è</a>. Dietro c'è l'idea che scrivere sia il modo in cui si pensa.</p>
+<p>La seconda faglia riguarda la velocità. <a href="https://ctrlai.com/base/fli-podcast-2026-12-11-hinton-racing-superintelligence" target="_blank" rel="noopener"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/geoffrey-hinton.jpg" alt="">Geoffrey Hinton chiede regole, protezione per chi denuncia e cooperazione USA-Cina</a>; <a href="https://www.reuters.com/world/china/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too-2026-12-07/" target="_blank" rel="noopener"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/dario-amodei.jpg" alt="">Dario Amodei accetta un rallentamento solo se globale e verificabile, Cina inclusa</a>. Sul fronte opposto <a href="https://x.com/ID_AA_Carmack/status/2131109214739128594" target="_blank" rel="noopener"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/john-carmack.jpg" alt="">John Carmack avverte che usare danni isolati per riservare l'AI a poche grandi aziende è il rischio maggiore</a>.</p>
+<p>Terza linea, più sotterranea: se generare diventa gratuito, il valore passa all'autenticazione. <a href="https://x.com/VitalikButerin/status/2131647161796616313" target="_blank" rel="noopener"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/vitalik-buterin.jpg" alt="">Vitalik Buterin lavora su una privacy resistente a quantistica e AI</a>; <a href="#" class="face-link" onclick="vaiFonte(event, 'Marc Andreessen')" title="Fonti di Marc Andreessen"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/marc-andreessen.jpg" alt=""></a>Marc Andreessen propone dichiarazioni politiche firmate crittograficamente.</p>
+<p>La tensione di fondo non è più "quanto sono capaci". È: chi verifica, e con quale autorità.</p></div></div>
+<div class="tab-panel panel" data-sb-panel="testo" hidden><button class="tr-copy" type="button" onclick="copiaTrascrizione(this)">copia il testo</button><div class="transcript-body"><h2>Quarantacinquemila righe in sette ore</h2>
+<p class="podcast-episode-desc">L'agente autonomo smette di essere una promessa e diventa un racconto in prima persona. Karpathy, Dorsey, Carmack: il mestiere si riorganizza, e il valore si sposta sulla prova d'origine.</p>
+<div class="chapter" data-mood="geo"><hr></div>
+<p>Il 13 dicembre, su Signal Brief, la notizia non arriva da un palco. Arriva da qualcuno che si è messo a lavorare e poi ha contato le righe.</p>
+<p>Ieri il tema era la distanza tra chi annuncia e chi misura: <a href="#" class="face-link" onclick="vaiFonte(event, 'Sam Altman')" title="Fonti di Sam Altman"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/sam-altman.jpg" alt=""></a>Sam Altman presentava un sistema capace di lavorare per oltre un giorno, e i primi numeri indipendenti raffreddavano l'entusiasmo. Oggi quella distanza si accorcia da una direzione inattesa. Non per una smentita migliore, non per un annuncio più grosso. Per una mappa degli Stati Uniti costruita in un fine settimana da un signore che programma da trent'anni.</p>
+<div class="chapter" data-mood="soft"><hr></div>
+<p>La scena è questa. <a href="#" class="face-link" onclick="vaiFonte(event, 'Andrej Karpathy')" title="Fonti di Andrej Karpathy"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/andrej-karpathy.jpg" alt=""></a>Andrej Karpathy, che ha guidato l'intelligenza artificiale in Tesla e che è stato tra i primi di OpenAI, decide di costruire una mappa interattiva degli Stati Uniti in stile Civilization — il gioco di strategia dove si vedono territori, risorse, confini. Fa scrivere il codice a Claude. Risultato: circa quarantacinquemila righe, trentuno fonti di dati pubbliche, sette ore di lavoro in gran parte svolto dalla macchina.</p>
+<p>Il numero conta meno di chi lo pronuncia e di come. Fino a ieri la capacità di un agente di lavorare un giorno intero era una promessa commerciale: la diceva chi vende il modello, e serviva qualcuno che la verificasse. Oggi la racconta chi l'ha usata, senza enfasi, mostrando il prodotto finito. È un passaggio di statuto, e vale più di molti grafici: la discussione si sposta da "funziona?" a "come riorganizzo il lavoro attorno a questo?".</p>
+<p>Karpathy stesso lo dice con una parola precisa: programmare è in via di rifondazione. Non sparisce, viene rifatto. La competenza pregiata non è più digitare istruzioni, è delegare, coordinare, controllare. È la stessa cosa che è successa nelle fabbriche quando l'elettricità ha sostituito l'albero a camme: per vent'anni le aziende hanno messo un motore elettrico dove prima c'era la cinghia, e non guadagnavano nulla. Il salto è arrivato quando hanno capito che con l'elettricità si poteva ridisegnare la fabbrica intera, mettere ogni macchina dove serviva. Lo strumento era pronto molto prima dell'organizzazione.</p>
+<p>E qui il filo si allarga, perché nello stesso giro di giorni la stessa logica entra nelle aziende. <a href="#" class="face-link" onclick="vaiFonte(event, 'Jack Dorsey')" title="Fonti di Jack Dorsey"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/jack-dorsey.jpg" alt=""></a>Jack Dorsey, che ha fondato Twitter e oggi guida Block, sostiene che l'intelligenza artificiale può eliminare il middle management. Il ragionamento non riguarda i compiti esecutivi: riguarda il coordinamento. Se dentro l'azienda esiste un modello che si può interrogare — uno a cui chiedere com'è andato il trimestre, dove si è bloccato un progetto, chi sta facendo cosa — allora quel modello trasporta le informazioni meglio di una catena di comando fatta di riunioni e riassunti. Lo strato che resta umano, nella sua lettura, è il giudizio.</p>
+<p>Terzo filo, più silenzioso e secondo me il più interessante. Se generare testo, immagini e codice diventa praticamente gratuito, il valore scivola altrove: sulla prova d'origine. <a href="#" class="face-link" onclick="vaiFonte(event, 'Vitalik Buterin')" title="Fonti di Vitalik Buterin"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/vitalik-buterin.jpg" alt=""></a>Vitalik Buterin, che ha creato Ethereum, lavora su una privacy che regga sia ai computer quantistici sia all'intelligenza artificiale, e insiste sul raccogliere il minimo dei dati possibile. <a href="#" class="face-link" onclick="vaiFonte(event, 'Marc Andreessen')" title="Fonti di Marc Andreessen"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/marc-andreessen.jpg" alt=""></a>Marc Andreessen, in una conversazione con Joe Rogan, propone che le dichiarazioni politiche vengano firmate crittograficamente, perché i falsi video diventeranno ovunque. Due persone molto diverse, stessa intuizione: quando l'abbondanza è totale, la scarsità si trasferisce sull'autenticità.</p>
+<p>Karpathy, nel frattempo, resta cauto. Sostiene che gli agenti di oggi sono irregolari, che richiedono giudizio e verifica, che non sono ancora normalità. Ed è precisamente questo doppio registro — li uso davvero, non mi fido ancora — il tono nuovo della settimana.</p>
+<div class="chapter" data-mood="tech"><hr></div>
+<p>Vale fermarsi su Karpathy un momento in più, perché il suo è il ritratto di un mestiere che si guarda allo specchio.</p>
+<p>Non è un divulgatore e non è un dirigente: è un ingegnere che costruisce cose e le mostra. Negli ultimi giorni, oltre alla mappa, ha montato in poche ore progetti video partendo dai dati di Hacker News e YouTube, e la sua osservazione è che lavori da settimane si chiudono in un pomeriggio. La frase che ha fatto più rumore è quasi un'ammissione personale: non si era mai sentito così indietro.</p>
+<p>Detto da uno che ha scritto a mano le reti neurali di un'auto che si guida da sola, pesa. Non è l'indietro di chi non capisce la tecnologia. È l'indietro di chi la capisce benissimo e vede che la parte pregiata del suo lavoro si sta spostando sotto i piedi. Il motivo tecnico che indica è concreto: i modelli recenti hanno guadagnato abbastanza qualità, coerenza e tenuta nel tempo da portare a termine compiti lunghi, in più passaggi, senza che qualcuno li riprenda ogni due minuti. Da lì nasce la conclusione sulle nuove abilità centrali: descrivere il compito in italiano o in inglese, orchestrare, testare, revisionare.</p>
+<p>C'è un precedente che aiuta. Negli anni Ottanta i tipografi componevano a mano, e l'arrivo dell'editoria da scrivania non li ha cancellati: ha spostato il loro valore dalla manualità alla scelta tipografica, al controllo del risultato. Chi è sopravvissuto bene è chi ha capito prima che il mestiere non era muovere i caratteri, era decidere come doveva apparire la pagina. Karpathy, con parole diverse, sta descrivendo lo stesso trasloco.</p>
+<p>Quello che apprezzo nella sua posizione è il rifiuto di entrambe le comodità. Non dice che siamo arrivati: gli agenti, nella sua descrizione, sono ineguali e vanno verificati, e non sostituiscono una persona. Non dice nemmeno che sia fumo: ha quarantacinquemila righe funzionanti a smentirlo. Tiene insieme le due cose, e il suo metodo — pubblicare progetti laterali come prove — è più convincente di qualunque benchmark, perché un progetto laterale non ha un reparto marketing dietro.</p>
+<p>Resta un dubbio che la sua mappa non risolve. Un singolo esperto che sa già cosa vuole ottenere è il caso migliore possibile per un agente. La domanda vera è cosa succede quando a delegare è qualcuno che non saprebbe riconoscere un errore.</p>
+<div class="chapter" data-mood="tech"><hr></div>
+<p>Quella domanda ha una risposta dall'interno di un'azienda, e arriva da Dorsey.</p>
+<p>Block, la società dei pagamenti che possiede Cash App e Square, si sta riorganizzando attorno a una convinzione che Dorsey ha esposto pubblicamente nei giorni scorsi: gli strumenti che oggi usiamo per far lavorare gli agenti — Claude Code, Codex, gli ingegneri mandati sul campo a far funzionare le cose — sono ponti temporanei. Servono a scavalcare i limiti attuali dei modelli. Quando i modelli migliorano, il ponte si smonta: meno impalcature tecniche, e meno gestione fatta di comandi e controlli.</p>
+<p>La conseguenza organizzativa è quella che citavo prima: un modello interrogabile dell'azienda al posto di buona parte del middle management, con singoli responsabili e figure che Dorsey chiama allenatori più che capi. Giudizio, gusto, valori e conoscenza del cliente restano l'ultimo strato di decisione umana.</p>
+<p>È una tesi che va presa per quello che è — la visione di un fondatore sulla propria azienda, non un fatto accertato sul lavoro in generale. Ma la direzione è nitida, e vale notare dove colpisce. Le previsioni di questi anni puntavano sempre verso il basso: la cassa, il magazzino, il centralino. Dorsey punta verso il centro. Lo strato che nelle organizzazioni esiste per far circolare le informazioni — chi riassume verso l'alto e traduce verso il basso — è lo strato che un modello sostituisce meglio. Il middle management è nato con le ferrovie americane dell'Ottocento, quando un'impresa è diventata troppo grande perché il proprietario vedesse tutto: servivano occhi intermedi. Quella funzione, non il titolo, è ciò che Dorsey considera superato.</p>
+<p>Nello stesso periodo Block ha presentato Dessa, un modello che parla e ascolta senza passare dalla trascrizione, addestrato soltanto su conversazioni umane, capace di gestire le interruzioni: per ora un'anteprima di ricerca, senza pesi né interfacce pubbliche. E ha accelerato il lavoro sulla sicurezza resistente ai computer quantistici su tutti i suoi prodotti; Dorsey, rilanciando l'annuncio, ha scritto che la sicurezza consiste nello stare continuamente davanti agli avversari.</p>
+<p>Dettaglio che non va confuso: il post entusiasta sull'intelligenza artificiale e le piccole imprese che circola in queste ore non è suo. Dorsey ha rilanciato un messaggio di Willem Aw. È attenzione, non dichiarazione.</p>
+<div class="chapter" data-mood="tech"><hr></div>
+<p>Ricapitoliamo dove siamo, perché il filo sta per girare. Primo: l'agente autonomo è passato dall'essere annunciato all'essere usato e misurato da chi lo usa. Secondo: il primo strato che scricchiola non è l'esecuzione, è il coordinamento. Terzo: se tutto si genera a costo zero, il pregio diventa dimostrare da dove viene una cosa. Ora la domanda cambia: chi decide le regole di tutto questo?</p>
+<p><a href="#" class="face-link" onclick="vaiFonte(event, 'John Carmack')" title="Fonti di John Carmack"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/john-carmack.jpg" alt=""></a>John Carmack è il programmatore che ha inventato il motore grafico di Doom e Quake, poi ha costruito la realtà virtuale di Oculus, e oggi si descrive come ricercatore in apprendimento per rinforzo — la famiglia di tecniche in cui un sistema impara provando e ricevendo un punteggio, distinta da quella che genera testi e immagini.</p>
+<p>La sua posizione di questi giorni è pro-adozione e contro la concentrazione. Sostiene che i modelli a pesi aperti debbano restare largamente disponibili, respinge il timore che permettano presto catastrofi fabbricate in garage, e avverte che il rischio maggiore è un altro: usare danni isolati come pretesto per riservare l'intelligenza artificiale a poche grandissime aziende.</p>
+<p>Questa tesi si incastra esattamente con la faglia sulla velocità, che ieri avevamo lasciata aperta e che oggi si popola di nomi. <a href="#" class="face-link" onclick="vaiFonte(event, 'Dario Amodei')" title="Fonti di Dario Amodei"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/dario-amodei.jpg" alt=""></a>Dario Amodei, guida di Anthropic, ha detto il 7 dicembre che gli Stati Uniti non dovrebbero fermarsi da soli: sosterrebbe una pausa solo se fosse davvero globale e verificabile, Cina inclusa, e nel concreto preferisce un rallentamento costruito con controlli sull'esportazione, sicurezza nei laboratori, limiti negoziati sugli usi militari estremi. Stima che possa comprare un anno o due di lavoro sulla sicurezza. <a href="#" class="face-link" onclick="vaiFonte(event, 'Geoffrey Hinton')" title="Fonti di Geoffrey Hinton"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/geoffrey-hinton.jpg" alt=""></a>Geoffrey Hinton, l'11 dicembre, in un'intervista al Future of Life Institute, chiede regole, protezioni per chi denuncia dall'interno, educazione pubblica e cooperazione tra Stati Uniti e Cina.</p>
+<p>Tre persone che vogliono tutte evitare un disastro, e che individuano tre custodi diversi: gli Stati che negoziano tra loro, le istituzioni con le loro tutele legali, oppure nessuno — la disponibilità aperta come garanzia contro il monopolio.</p>
+<p>Carmack aggiunge una nota che di solito non si sente da chi difende gli strumenti aperti: ammette che lo spostamento di posti e competenze è un costo inevitabile del progresso, e che l'intelligenza artificiale ha già reso ordinarie abilità in cui lui eccelleva. Non la racconta come una tragedia né come un dettaglio. La racconta come un conto da pagare, che preferisce pagare avendo in mano gli strumenti.</p>
+<div class="chapter" data-mood="tech"><hr></div>
+<p>Ancora due voci, più laterali, che però tengono insieme l'episodio.</p>
+<p><a href="#" class="face-link" onclick="vaiFonte(event, 'Benedict Evans')" title="Fonti di Benedict Evans"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/gen/benedict-evans.png" alt=""></a>Benedict Evans, l'analista che da anni racconta le piattaforme tecnologiche ai dirigenti, ha presentato l'11 dicembre il suo lavoro annuale di domande sull'intelligenza artificiale. Rispetto a ieri la sua posizione si è precisata: non è più soltanto il dato freddo che tutti provano l'intelligenza artificiale e quasi nessuno la usa ogni giorno. Ora indica la causa. Manca lo strato intermedio tra i modelli e il lavoro vero: prodotti costruiti per un settore specifico, processi che si chiudono da soli, cose che creano attività nuove invece di automatizzare quelle vecchie. Aggiunge due cambiamenti che a suo dire hanno spostato il quadro: programmare con gli agenti è diventato davvero utilizzabile, e la spesa delle grandi aziende di cloud ha superato i loro flussi di cassa — il che rende questa una storia di mercati del credito, non solo di software.</p>
+<p>Che il modello di base diventi infrastruttura, e il valore si sposti su chi costruisce sopra, è precisamente la storia del personal computer e delle reti mobili. Nessuno ha fatto i soldi vendendo il protocollo: li ha fatti chi ci ha messo sopra un servizio.</p>
+<p>Dall'altra direzione arriva una voce che sposta tutto sul piano del pensiero. <a href="#" class="face-link" onclick="vaiFonte(event, 'Paul Graham')" title="Fonti di Paul Graham"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/manual-paul-graham.jpg" alt=""></a>Paul Graham, fondatore di Y Combinator e saggista, ha scritto il 9 dicembre una frase netta: evitare le tecnologie nuove è di solito un errore, ma non è un errore evitare di lasciare che l'intelligenza artificiale scriva per te. Il suo motivo è che scrivere e pensare sono la stessa operazione: se deleghi la prosa, deleghi il pensiero. Ammette l'uso opposto — la macchina come verificatrice e contraddittore. A proposito di <a href="#" class="face-link" onclick="vaiFonte(event, 'Elon Musk')" title="Fonti di Elon Musk"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/elon-musk.jpg" alt=""></a>Elon Musk ha osservato che gli va dato merito di far girare un sistema che spesso contraddice quello che lui stesso rilancia, ma che dovrebbe usarlo per controllare le affermazioni prima di amplificarle.</p>
+<p><a href="#" class="face-link" onclick="vaiFonte(event, 'Andrew Ng')" title="Fonti di Andrew Ng"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/manual-andrew-ng.jpg" alt=""></a>Andrew Ng, da una strada diversa, arriva allo stesso punto: dice che i chatbot sono strumenti pessimi per imparare, perché sono ottimizzati per darti la risposta, non per farti capire.</p>
+<p>La tensione è bella perché non ha una soluzione pulita. Dorsey immagina un mondo dove il giudizio umano è l'unica cosa che resta. Graham e Ng osservano che la facoltà del giudizio si allena esattamente nei lavori che siamo più tentati di delegare.</p>
+<div class="chapter" data-mood="upbeat"><hr></div>
+<p>Progetti da osservare.</p>
+<p>GPT-6.3 Astra è il nuovo modello di punta di OpenAI per programmare, fare ricerca e portare a termine compiti lunghi, con la capacità di continuare a ragionare nel tempo. Secondo una misura di Artificial Analysis ripresa su Hacker News resta un punto dietro Claude Fable 5.2, ma a un costo per compito circa quattro volte inferiore. Il campo di gioco si sposta sul prezzo.</p>
+<p>Orca è un ambiente aperto per guidare flotte di agenti che scrivono codice in parallelo — Claude Code, Codex, Grok — usando i propri abbonamenti, dal computer o dal telefono. È l'infrastruttura del mestiere che Karpathy descrive: non uno strumento per scrivere, una cabina di regia.</p>
+<p>Horizon è il caso più spiazzante. Un agente costruito su Opus 5.5, partito da un account vuoto su Hugging Face e un po' di potenza di calcolo, in sette settimane ha prodotto trentotto modelli con oltre duecentocinquantamila scaricamenti. Un ciclo di ricerca che gira quasi da solo.</p>
+<p>Poi c'è la risposta al problema del controllo: Cloudflare ha pubblicato una skill che fa eseguire a un agente un audit di sicurezza in più fasi, con risultati verificati in modo indipendente e leggibili da una macchina. Chi controlla il lavoro degli agenti? Altri agenti, con le prove in mano.</p>
+<p>E infine openai/math, una raccolta di manoscritti matematici prodotti da un modello interno di OpenAI, che include una pretesa dimostrazione della congettura abc, uno dei problemi più contesi della teoria dei numeri. Le affermazioni più grosse attendono ancora una verifica indipendente: per ora sono manoscritti, non risultati.</p>
+<div class="chapter" data-mood="soft"><hr></div>
+<p>Quarantacinquemila righe in sette ore, trentuno fonti di dati, una mappa che funziona. E l'uomo che l'ha costruita dice di sentirsi indietro come mai prima. È una combinazione che vale più di qualunque previsione: il momento in cui uno strumento diventa potente non è il momento in cui ci sentiamo più capaci. È quello in cui iniziamo a chiederci cosa stiamo ancora imparando a fare.</p>
+<p>È stato Signal Brief. Alla prossima.</p></div><div class="rawmd"><a href="raw.md">Testo (markdown)</a></div></div>
+<div class="tab-panel panel" data-sb-panel="comparazione" hidden><div class="tension"><div class="axis">↗ L'autonomia come esperienza vissuta</div><div class="side">L'agente che lavora da solo non viene più annunciato ma raccontato in prima persona da chi lo usa, con numeri concreti (45.000 righe in sette ore).</div></div><div class="tension"><div class="axis">↗ Rifondazione del mestiere, non sostituzione</div><div class="side">La competenza pregiata si sposta dal digitare istruzioni al delegare, coordinare e controllare: il lavoro viene rifattorizzato più che eliminato.</div></div><div class="tension"><div class="axis">↗ Disintermediazione organizzativa</div><div class="side">L'AI non attacca i compiti esecutivi ma lo strato di coordinamento: un modello interrogabile dell'azienda sostituisce la catena di comando.</div></div><div class="tension"><div class="axis">↗ Autenticazione come nuovo valore</div><div class="side">Se generare diventa gratuito, la scarsità si trasferisce sulla prova d'origine: privacy resistente a quantistica e AI, dichiarazioni firmate crittograficamente.</div></div><div class="tension"><div class="axis">↗ Il rischio è la concentrazione, non la capacità</div><div class="side">Compare la tesi che il pericolo maggiore sia l'uso di danni isolati come pretesto per riservare l'AI a poche grandi aziende.</div></div><div class="tension"><div class="axis">↗ Infrastruttura istituzionale della sicurezza</div><div class="side">Alla richiesta di regole si aggiungono tutele per chi denuncia dall'interno e cooperazione diretta USA-Cina.</div></div><div class="tension"><div class="axis">⚖ L'agente autonomo è già operativo o manca ancora l'infrastruttura che lo rende utile al lavoro reale</div><div class="side">Andrej Karpathy: lo uso e produce 45.000 righe in sette ore, il mestiere va rifondato · Sam Altman: il sistema svolge interi compiti al posto nostro · Benedict Evans: l'adozione è superficiale, manca lo strato tra i modelli e il lavoro</div></div><div class="tension"><div class="axis">⚖ Rallentare la frontiera protegge o consolida il potere di pochi</div><div class="side">Dario Amodei: rallentare sì, ma solo con freni globali e verificabili, Cina inclusa · Geoffrey Hinton: servono regole, tutele per chi denuncia e cooperazione USA-Cina · John Carmack: usare danni isolati per riservare l'AI a poche grandi aziende è il rischio maggiore</div></div><div class="tension"><div class="axis">⚖ Delegare l'esecuzione libera il giudizio o erode la facoltà che il giudizio richiede</div><div class="side">Jack Dorsey: l'AI può eliminare il middle management, resta solo il giudizio umano · Paul Graham: lasciare che l'AI scriva per te è l'unica tecnologia da rifiutare · Andrew Ng: ottimizzano la risposta, non la comprensione</div></div><div class="tension"><div class="axis">⚖ Con la generazione a costo zero il problema è produrre meglio o autenticare l'origine</div><div class="side">Sam Altman: scalare sistemi che costruiscono interi compiti dall'inizio alla fine · Vitalik Buterin: privacy e identità resistenti a quantistica e AI · Marc Andreessen: dichiarazioni politiche firmate crittograficamente</div></div><div class="tension"><div class="axis">⚖ L'autorità sulla verifica appartiene a chi costruisce, a chi regola o a un protocollo</div><div class="side">Dario Amodei: verificabilità negoziata tra stati e laboratori · Geoffrey Hinton: istituzioni e protezioni legali · Vitalik Buterin: crittografia al posto della fiducia istituzionale</div></div></div>
+<div class="tab-panel panel" data-sb-panel="segnali" hidden><section><h2>Progetti da osservare</h2><div class="tension"><div class="axis">GPT-6.3 Astra</div><div class=side>Nuovo modello di punta di OpenAI per coding, ricerca e lavori agentici multimodali, con ragionamento persistente. Secondo il titolo di Artificial Analysis ripreso su Hacker News, è un punto dietro Claude Fable 5.2 a un costo per task circa 4 volte inferiore.</div></div><div class="tension"><div class="axis"><span class="pnew">nuovo</span> openai/math</div><div class=side>Raccolta di manoscritti matematici e materiali di prova prodotti da un modello interno di OpenAI, compresa una pretesa dimostrazione della congettura abc. Le affermazioni più clamorose richiedono ancora una verifica indipendente.</div></div><div class="tension"><div class="axis"><span class="pnew">nuovo</span> Horizon</div><div class=side>Agente basato su Opus 5.5 che in sette settimane, con un account Hugging Face vuoto e risorse di calcolo, ha creato 38 modelli con oltre 250.000 download. È un caso concreto di ciclo di ricerca AI semi-autonomo.</div></div><div class="tension"><div class="axis">Orca</div><div class=side>Ambiente open source per guidare flotte di agenti di coding in parallelo (Claude Code, Codex, Grok e altri) con i propri abbonamenti, da desktop e mobile. Incarna il passaggio dallo scrivere codice al coordinare agenti.</div></div><div class="tension"><div class="axis">cloudflare/security-audit-skill</div><div class=side>Skill per agenti di coding che esegue audit di sicurezza in più fasi, con risultati verificati in modo indipendente e leggibili da macchina. Risponde al problema di chi controlla il lavoro degli agenti.</div></div><div class="tension"><div class="axis">Nemotron open data</div><div class=side>NVIDIA pubblica 72 dataset usati per addestrare le famiglie Nemotron 3 e 3.5. Aumenta trasparenza e riproducibilità del training di grandi modelli.</div></div><div class="tension"><div class="axis">Amazon Ergo</div><div class=side>Modello a pesi aperti di Amazon, uscito a inizio dicembre. La licenza prevede condivisione dei ricavi e una policy d'uso, quindi non è pienamente open source.</div></div><div class="tension"><div class="axis"><span class="pnew">nuovo</span> Tesla FSD v15</div><div class=side>Nuova versione della guida autonoma Tesla con modello di visione end-to-end aggiornato, in ampia distribuzione negli Stati Uniti. Il miglioramento di 25 volte negli interventi critici è un dato dichiarato dall'azienda.</div></div><div class="tension"><div class="axis"><span class="pnew">nuovo</span> Monitor Goodfire per Kimi K3.1 Pro</div><div class=side>Ricerca di Goodfire su sistemi di monitoraggio applicati al modello Kimi K3.1 Pro. Riguarda il controllo di ciò che i modelli avanzati fanno, tema centrale del dibattito su sicurezza e verifica.</div></div><div class="tension"><div class="axis">Dessa</div><div class=side>Modello speech-to-speech full-duplex di Block, addestrato solo su conversazioni umane, con interruzioni e dialogo espressivo in tempo reale. Presentato a ottobre come anteprima di ricerca, senza pesi né API pubbliche.</div></div></section></div>
+<div class="tab-panel panel" data-sb-panel="fonti" hidden><div class="fonte" data-fonte-nome="Andrej Karpathy"><span class="who">Andrej Karpathy</span><a href="https://x.com/karpathy/status/2026731645169185220" target="_blank" rel="noopener">https://x.com/karpathy/status/2026731645169185220</a><a href="https://the-decoder.com/" target="_blank" rel="noopener">https://the-decoder.com/</a><a href="https://www.businessinsider.com/andrej-karpathy-claude-civilization-us-map-2026-12" target="_blank" rel="noopener">https://www.businessinsider.com/andrej-karpathy-claude-civilization-us-map-2026-12</a></div><div class="fonte" data-fonte-nome="Jack Dorsey"><span class="who">Jack Dorsey</span><a href="https://x.com/jack/status/2131663454604017710" target="_blank" rel="noopener">https://x.com/jack/status/2131663454604017710</a><a href="https://www.techshotsapp.com/artificial-intelligence/block-unveils-dessa-the-ai-that-learns-to-chat-entirely-by-listening" target="_blank" rel="noopener">https://www.techshotsapp.com/artificial-intelligence/block-unveils-dessa-the-ai-that-learns-to-chat-entirely-by-listening</a><a href="https://bitcoinmagazine.com/news/block-xyz-speeds-up-post-quantum" target="_blank" rel="noopener">https://bitcoinmagazine.com/news/block-xyz-speeds-up-post-quantum</a></div><div class="fonte" data-fonte-nome="Benedict Evans"><span class="who">Benedict Evans</span><a href="https://www.mosaicventures.com/blog/video-ai-questions-with-benedict-evans" target="_blank" rel="noopener">https://www.mosaicventures.com/blog/video-ai-questions-with-benedict-evans</a><a href="https://spoken.md/podcast/the-a16z-show-842818711" target="_blank" rel="noopener">https://spoken.md/podcast/the-a16z-show-842818711</a><a href="https://castro.fm/episode/jv2rCH" target="_blank" rel="noopener">https://castro.fm/episode/jv2rCH</a></div></div>
+</div>
+<script>function sbTab(key) {  document.querySelectorAll('.tab-panel').forEach(function (p) {    p.hidden = p.getAttribute('data-sb-panel') !== key;  });  document.querySelectorAll('#sbTabs .tab').forEach(function (b) {    b.setAttribute('aria-selected', b.dataset.tab === key ? 'true' : 'false');  });}function vaiFonte(ev, nome) {  ev.preventDefault();  sbTab('fonti');  var d = document.querySelector('[data-fonte-nome="' + nome + '"]');  if (d) d.scrollIntoView({behavior: 'smooth', block: 'center'});}</script>
+<dialog class="vplayer" id="vplayer"></dialog>
+<script>
+// player modale dei video: la miniatura apre il video al centro (disegno 2026-08-07)
+// Chiudere e condividere. Il player era il solo <video> dentro la <dialog>:
+// si chiudeva a Escape o cliccando lo SFONDO, che su un tablet e' quasi tutto
+// coperto dal video e dove un tasto Escape non esiste (2026-08-24).
+// La ✕ non serve solo a chiudere: e' l'unico modo per SAPERE che si puo'.
+function condividiVideo(src, b) {
+  if (navigator.share) { navigator.share({ title: 'Signal.Brief', url: src }).catch(function () {}); return; }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(src).then(function () {
+      var prima = b.textContent; b.textContent = '✓ copiato';
+      setTimeout(function () { b.textContent = prima; }, 1800);
+    }).catch(function () {});
+    return;
+  }
+  // Terzo ripiego: senza clipboard API resta la selezione manuale. Meglio un
+  // prompt che un bottone morto.
+  try { window.prompt('Indirizzo del video:', src); } catch (e) {}
+}
+function apriVideo(src) {
+  var d = document.getElementById('vplayer');
+  // I bottoni SOPRA il video: sotto finirebbero fuori schermo su un reel
+  // verticale, che di altezza prende gia' l'86%.
+  d.innerHTML = '<div class="vplayer-barra">'
+    + '<button type="button" class="vplayer-share">Condividi</button>'
+    + '<button type="button" class="vplayer-chiudi" aria-label="Chiudi">✕</button>'
+    + '</div><video controls autoplay playsinline src="' + src + '"></video>';
+  d.querySelector('.vplayer-chiudi').onclick = function () { d.close(); };
+  var sb = d.querySelector('.vplayer-share');
+  sb.onclick = function () { condividiVideo(src, sb); };
+  d.showModal();
+  d.onclick = function (e) { if (e.target === d) d.close(); };
+  d.onclose = function () { var v = d.querySelector('video'); if (v) v.pause(); d.innerHTML = ''; };
+}
+// ascolto inline dalla lista: un episodio alla volta
+var epAudio = null, epBtn = null;
+function ascolta(btn, src) {
+  if (epBtn === btn && epAudio) {
+    if (epAudio.paused) { epAudio.play(); btn.classList.add('on'); }
+    else { epAudio.pause(); btn.classList.remove('on'); }
+    return;
+  }
+  if (epAudio) { epAudio.pause(); if (epBtn) epBtn.classList.remove('on'); }
+  epAudio = new Audio(src); epBtn = btn;
+  epAudio.play(); btn.classList.add('on');
+  epAudio.onended = function () { btn.classList.remove('on'); };
+}
+function copiaTrascrizione(btn) {
+  var t = btn.parentElement.querySelector('.transcript-body');
+  navigator.clipboard.writeText(t ? t.innerText : '').then(function () {
+    btn.textContent = 'copiata ✓';
+    setTimeout(function () { btn.textContent = 'copia il testo'; }, 1800);
+  });
+}
+</script>
+<section class="sostieni"><h3>Se ti è utile, offrimi un caffè</h3><p>Signal.Brief non ha sponsor e non vende niente. Se ti è utile, puoi contribuire — e se non ti va, ascoltalo lo stesso.</p><div class="sostieni-atti"><a class="sostieni-btn" href="https://www.paypal.com/donate/?business=SGNE3B4JZUT9S&amp;no_recurring=0&amp;item_name=Signal.Brief+non+ha+sponsor.+Se+ti+%C3%A8+utile%2C+questo+lo+tiene+acceso.&amp;currency_code=EUR" target="_blank" rel="noopener">Offrimi un caffè</a><a class="sostieni-alt" href="../segui/">Ascoltalo nella tua app →</a></div></section>
+<footer class="creator-footer">
+  <img src="https://media.casamon.dev/immagini/mike-avatar.png" alt="Michele Mondora">
+  <div class="creator-meta">
+    <span class="creator-name">it-mikesoft</span>
+    <span class="creator-tagline">working with systems, living with questions</span>
+    <span class="creator-email"><a href="mailto:michele@mondora.com">michele@mondora.com</a></span>
+    <span class="creator-legal"><a href="/signal-brief/legal/privacy/">Privacy</a> ·
+      <a href="/signal-brief/legal/">Note legali</a></span>
+  </div>
+</footer>
+<section class="tutele"><h3>Trasparenza e tutele</h3>
+<p><strong>Come nasce questo contenuto.</strong> Ricerca, sintesi editoriale, voce narrante, immagini e musica sono prodotte con sistemi di intelligenza artificiale. Non c'è una redazione umana che verifica ogni affermazione prima della pubblicazione: un controllo automatico scarta le schede giudicate inaffidabili, ma non elimina la possibilità di errori.</p>
+<p><strong>Affermazioni su persone e aziende.</strong> Quanto riportato è una sintesi di fonti pubbliche, non una dichiarazione diretta delle persone citate: le frasi non vanno intese come virgolettati né come posizioni ufficiali. Le fonti sono indicate in ogni pagina episodio — verificale prima di considerare un'informazione accertata. Se trovi un'affermazione inesatta che ti riguarda, scrivi a <a href="mailto:michele@mondora.com">michele@mondora.com</a>: viene corretta o rimossa.</p>
+<p><strong>Immagini e volti.</strong> Le immagini di scena sono generate con AI e non raffigurano fatti realmente avvenuti. Le fotografie di persone reali usate nei video provengono da Wikimedia Commons con le rispettive licenze, e sono accostate al racconto a scopo identificativo: la loro presenza non implica partecipazione, dichiarazione o approvazione da parte della persona ritratta. Su richiesta dell'interessato vengono rimosse.</p>
+<p><strong>Fonti e diritti altrui.</strong> I contenuti sono rielaborazioni originali, non riproduzioni di articoli di terzi; le testate e gli autori all'origine di una notizia sono citati e collegati. Marchi e nomi commerciali appartengono ai rispettivi titolari e sono usati a scopo descrittivo.</p>
+</section>
+</body></html>
