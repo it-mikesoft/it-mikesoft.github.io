@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="it"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L'agente che compra da solo · Signal.AI</title>
+<meta property="og:title" content="L'agente che compra da solo · Signal.AI"><meta property="og:type" content="article"><meta property="og:description" content="Il discorso si sposta dal modello all'agente che agisce e spende. Dorsey riprogetta l'azienda, Collison costruisce i binari, Srinivas porta il numero."><meta property="og:url" content="https://it-mikesoft.github.io/signal-brief/ai/2026-12-25/"><meta property="og:audio" content="https://op3.dev/e/media.casamon.dev/ai/podcast/episodes/2026-12-25.mp3"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "PodcastEpisode", "name": "L'agente che compra da solo", "datePublished": "2026-12-25", "url": "https://it-mikesoft.github.io/signal-brief/ai/2026-12-25/", "description": "Il discorso si sposta dal modello all'agente che agisce e spende. Dorsey riprogetta l'azienda, Collison costruisce i binari, Srinivas porta il numero.", "inLanguage": "it", "associatedMedia": {"@type": "MediaObject", "contentUrl": "https://op3.dev/e/media.casamon.dev/ai/podcast/episodes/2026-12-25.mp3"}, "partOfSeries": {"@type": "PodcastSeries", "name": "Signal.AI", "url": "https://it-mikesoft.github.io/signal-brief/ai/"}}</script>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+    background:#faf8f4; color:#1a1a1a; padding:2rem 10px; max-width:none; margin:0 auto; line-height:1.6; }
+  a { color:#2563eb; }
+  .back { display:inline-block; margin-bottom:1.5rem; font-size:.8rem; font-family:monospace; text-decoration:none; }
+  .videos { display:flex; gap:1rem; flex-wrap:wrap; margin:1.2rem 0; }
+  .videos figure { margin:0; flex:1; min-width:260px; }
+  .videos .v2 { flex:0 1 240px; }
+  .videos video { width:100%; border-radius:12px; background:#000; }
+  .videos .v2 video { aspect-ratio:9/16; max-height:420px; }
+  .videos figcaption { font-size:.75rem; color:#888; text-align:center; margin-top:.3rem; }
+  .vlink { display:flex; gap:.3rem; margin-top:.35rem; }
+  .vlink input { flex:1; min-width:0; font-size:.68rem; font-family:monospace; padding:.3rem .4rem;
+    border:1px solid #e2ddd6; border-radius:6px; background:#fff; color:#6b7280; }
+  .vlink button { font-size:.68rem; padding:.3rem .6rem; border:0; border-radius:6px;
+    background:#2563eb; color:#fff; cursor:pointer; font-weight:600; }
+  .wk { font-size:1rem; margin:1.4rem 0 .4rem; }
+  details.wkacc { border:1px solid #e5e7eb33; border-radius:10px; margin:.6rem 0; padding:.1rem .8rem .4rem; }
+  details.wkacc summary { cursor:pointer; font-weight:600; padding:.5rem 0; font-size:.9rem; }
+  .back:hover { text-decoration:underline; }
+  header h1 { font-family:Georgia,serif; font-size:1.7rem; font-weight:600; }
+  header h1 span { color:#2563eb; }
+  .tagline { color:#6b7280; font-size:.85rem; margin-top:.3rem; margin-bottom:1.5rem; }
+  ul.eps { list-style:none; display:flex; flex-direction:column; gap:.5rem; }
+  .subscribe { display:inline-flex; align-items:center; gap:.5rem; margin-bottom:1.2rem;
+    padding:.45rem .9rem; background:#2563eb; color:#fff; border-radius:20px;
+    text-decoration:none; font-size:.8rem; font-weight:600; }
+  .subscribe:hover { opacity:.85; color:#fff; }
+  .ep { display:flex; align-items:center; gap:.8rem; padding:.8rem 1rem; background:#fff;
+    border:1px solid #e2ddd6; border-radius:8px; text-decoration:none; color:inherit; transition:box-shadow .12s; }
+  .ep:hover { box-shadow:0 2px 8px rgba(0,0,0,.07); }
+  .ep-play { width:32px; height:32px; border-radius:50%; background:#f3f4f6; display:flex;
+    align-items:center; justify-content:center; font-size:12px; flex-shrink:0; }
+  .ep-title { font-size:.9rem; font-weight:500; }
+  .ep-meta { font-size:.72rem; color:#9ca3af; font-family:monospace; margin-top:.15rem; }
+  audio { width:100%; margin:1rem 0 1.5rem; }
+  .rawmd { margin:-.5rem 0 1.5rem; }
+  .rawmd a { font-size:.8rem; font-family:monospace; color:inherit; opacity:.65; }
+  .desc { color:#374151; font-size:.95rem; margin-bottom:1.5rem; }
+  section { margin:2rem 0; }
+  section h2 { font-family:Georgia,serif; font-size:1.1rem; border-bottom:1px solid #e2ddd6;
+    padding-bottom:.3rem; margin-bottom:.8rem; }
+  .synthesis p { margin:.7rem 0; }
+  .tension { background:#fff; border:1px solid #e2ddd6; border-left:3px solid #2563eb;
+    border-radius:6px; padding:.7rem .9rem; margin:.5rem 0; font-size:.9rem; }
+  .tension .axis { font-weight:600; margin-bottom:.3rem; }
+  .tension .side { color:#6b7280; font-size:.85rem; }
+  .proj { font-size:.9rem; margin:.4rem 0; }
+  .proj .pname { font-weight:600; }
+  .proj .pnew { background:#16a34a; color:#fff; font-size:.65rem; font-weight:700;
+    padding:.1rem .35rem; border-radius:4px; text-transform:uppercase; vertical-align:middle; }
+  .fonte { font-size:.85rem; margin:.5rem 0; }
+  .fonte .who { font-weight:600; }
+  .fonte a { display:block; margin-left:.5rem; color:#6b7280; }
+  .transcript-body p { margin:.7rem 0; line-height:1.7; }
+  .transcript-body .chapter hr { border:none; border-top:1px solid #e2ddd6; margin:1.5rem 0; }
+  .transcript-body .podcast-episode-desc { color:#6b7280; font-style:italic; }
+  .signal-card { background:#fff; border:1px solid #e2ddd6; border-left:3px solid #2563eb;
+    border-radius:6px; padding:.7rem .9rem; margin:.5rem 0; }
+  .signal-theme { font-size:.75rem; font-weight:700; text-transform:uppercase;
+    letter-spacing:.05em; margin-bottom:.3rem; }
+  .signal-text { font-size:.85rem; color:#374151; line-height:1.5; }
+  .creator-footer { margin-top:3rem; padding-top:1.5rem; border-top:1px solid #e2ddd6;
+    display:flex; align-items:center; gap:.9rem; }
+  .creator-footer img { width:40px; height:40px; border-radius:50%; object-fit:cover; flex-shrink:0; }
+  .creator-legal { font-size:.78rem; margin-top:.15rem; }
+  .creator-legal a { color:inherit; }
+  .creator-meta { display:flex; flex-direction:column; gap:.15rem; }
+  .creator-name { font-size:.85rem; font-weight:600; color:#1a1a1a; }
+  .creator-tagline { font-size:.75rem; color:#6b7280; }
+  .creator-email { font-size:.75rem; }
+  .creator-ai { font-size:.72rem; color:#8a7f6d; max-width:46ch; line-height:1.45; }
+  .sostieni { margin-top:2.5rem; padding:1.2rem 1.4rem; border-radius:14px;
+    background:#f7f4ef; border:1px solid #e2ddd6; }
+  .sostieni h3 { margin:0 0 .3rem; font-size:1rem; }
+  .sostieni p { margin:0 0 .9rem; font-size:.88rem; color:#6b6257; line-height:1.55; }
+  .sostieni-atti { display:flex; gap:.8rem; align-items:center; flex-wrap:wrap; }
+  .sostieni-btn { display:inline-block; padding:.55rem 1.1rem; border-radius:10px;
+    background:#2563eb; color:#fff; text-decoration:none; font-weight:700; font-size:.88rem; }
+  .sostieni-alt { font-size:.85rem; color:#6b6257; text-decoration:none; }
+  .sostieni-alt:hover { text-decoration:underline; }
+  .tutele { margin-top:2rem; padding-top:1.2rem; border-top:1px solid #e2ddd6;
+    font-size:.72rem; color:#8a7f6d; line-height:1.5; }
+  .tutele h3 { font-size:.75rem; color:#6b7280; text-transform:uppercase;
+    letter-spacing:.05em; margin-bottom:.5rem; font-weight:600; }
+  .tutele p { margin:.45rem 0; }
+  .tutele strong { color:#5a5348; font-weight:600; }
+  .tutele a { color:inherit; text-decoration:underline; }
+  .creator-email a { color:#9ca3af; text-decoration:none; }
+  .creator-email a:hover { color:#1a1a1a; }
+  /* disegno 2026-08-07: mesi a pagine, facce, player modale, trascrizione
+     richiudibile — la pagina episodio è un prodotto, non un sottoprodotto */
+  .hrow { display:flex; align-items:center; justify-content:space-between; gap:1rem; }
+  .hrow .subscribe { margin-bottom:0; flex-shrink:0; }
+  .months { font-size:.78rem; font-family:monospace; margin:.4rem 0 1rem; color:#9ca3af; }
+  .months a { text-decoration:none; } .months b { color:inherit; }
+  .ep-faces { display:flex; margin-left:auto; flex-shrink:0; }
+  .ep-faces img { width:26px; height:26px; border-radius:50%; object-fit:cover;
+    border:2px solid #fff; margin-left:-8px; background:#eee; }
+  /* tutti i citati sul desktop; su mobile la leggibilità vince: max 3 */
+  @media (max-width:600px) { .ep-faces img:nth-child(n+4) { display:none; } }
+  .ep-listen { width:32px; height:32px; border-radius:50%; background:#f3f4f6; border:0;
+    display:flex; align-items:center; justify-content:center; font-size:12px;
+    flex-shrink:0; cursor:pointer; color:inherit; }
+  .ep-listen.on { background:#2563eb; color:#fff; }
+  .face-inline { width:1.15em; height:1.15em; border-radius:50%; object-fit:cover;
+    vertical-align:-.18em; margin-right:.25em; }
+  /* SEMPRE sulla stessa riga (2026-08-09): su schermi stretti le miniature
+     si riducono, e se non basta il reel sparisce — mai l'andata a capo */
+  .vthumbs { display:flex; gap:.8rem; flex-wrap:nowrap; margin:1.2rem 0; align-items:flex-start; }
+  .vthumb { position:relative; cursor:pointer; border:0; padding:0; background:none;
+    border-radius:12px; overflow:hidden; }
+  /* stessa ALTEZZA per video e reel: il 9:16 si stringe, non svetta */
+  .vthumb video { height:150px; width:auto; display:block; border-radius:12px; background:#000; }
+  @media (max-width:520px) { .vthumb video { height:118px; } }
+  /* quando nemmeno ridotte ci stanno: via le miniature, due BOTTONI in
+     riga che aprono il player (2026-08-09) */
+  .vbtns { display:none; gap:.6rem; margin:1.2rem 0; }
+  .vbtns button { flex:1; padding:.6rem .4rem; border:0; border-radius:10px;
+    background:#2563eb; color:#fff; font-weight:700; font-size:.85rem;
+    cursor:pointer; font-family:inherit; }
+  @media (max-width:420px) { .vthumbs { display:none; } .vbtns { display:flex; } }
+  .vthumb .vlabel { position:absolute; left:0; right:0; bottom:0; padding:.9rem .5rem .35rem;
+    background:linear-gradient(transparent, rgba(0,0,0,.75)); color:#fff; font-size:.7rem; }
+  .vthumb::after { content:"▶"; position:absolute; top:50%; left:50%; transform:translate(-50%,-50%);
+    color:#fff; font-size:1.6rem; text-shadow:0 1px 6px rgba(0,0,0,.8); }
+  /* margin:auto ESPLICITO: il reset globale * {margin:0} annullava la
+     centratura nativa del dialog e il player si apriva in alto a sinistra */
+  dialog.vplayer { border:0; padding:0; background:transparent; max-width:92vw;
+    margin:auto; position:fixed; inset:0; }
+  dialog.vplayer::backdrop { background:rgba(0,0,0,.85); }
+  dialog.vplayer video { max-width:92vw; max-height:86vh; border-radius:14px; background:#000; }
+  dialog.vplayer .vplayer-barra { display:flex; justify-content:flex-end; align-items:center;
+    gap:.5rem; margin-bottom:.5rem; }
+  /* 2.75rem e' il bersaglio minimo per il dito: la ✕ da sola sarebbe 20px. */
+  dialog.vplayer .vplayer-barra button { font:inherit; font-size:.9rem; color:#fff;
+    background:rgba(255,255,255,.14); border:1px solid rgba(255,255,255,.28);
+    border-radius:999px; padding:.45rem .9rem; cursor:pointer;
+    min-height:2.75rem; min-width:2.75rem; }
+  dialog.vplayer .vplayer-barra button:hover { background:rgba(255,255,255,.24); }
+  dialog.vplayer .vplayer-chiudi { font-size:1.1rem; line-height:1; }
+  details.tr { border:1px solid #e2ddd6; border-radius:10px; padding:.2rem .9rem .6rem; }
+  details.tr summary { cursor:pointer; font-weight:600; padding:.55rem 0; }
+  .tr-copy { font-size:.72rem; padding:.3rem .7rem; border:0; border-radius:6px;
+    background:#2563eb; color:#fff; cursor:pointer; font-weight:600; margin:.3rem 0 .5rem; }
+  .epnav { display:flex; justify-content:space-between; gap:1rem; margin:2rem 0 0;
+    font-size:.82rem; font-family:monospace; }
+  .epnav a { text-decoration:none; }
+  /* Header + tab bar (spec-016, Task 5): stessa forma di
+     public/console/podcast-render.css, riusando i nomi classe dove
+     combaciano — solo la meccanica tab/pannello è nuova qui. */
+  .episode-header .date-line { font-size:.72rem; font-family:monospace; color:#9ca3af;
+    text-transform:uppercase; letter-spacing:.08em; margin-bottom:.3rem; }
+  .ep-header-block { margin-bottom:.5rem; }
+  .ep-header-faces { margin:.6rem 0; }
+  .ep-header-faces .ep-faces { margin-left:0; }
+  .tabs { display:flex; gap:.25rem; border-bottom:1px solid #e2ddd6; margin:1.5rem 0; flex-wrap:wrap; }
+  .tab { font-family:monospace; font-size:.72rem; text-transform:uppercase; letter-spacing:.08em;
+    padding:.6rem .9rem; background:transparent; border:0; border-bottom:2px solid transparent;
+    color:#9ca3af; cursor:pointer; }
+  .tab[aria-selected="true"] { color:#1a1a1a; border-bottom-color:#2563eb; }
+  .tab-panel { display:block; }
+  .tab-panel[hidden] { display:none !important; }
+  /* Fallback dei pannelli senza dati (episodi storici senza un sidecar) —
+     porta di public/console/podcast-render.css:304-309, sui token pubblici. */
+  /* Header episodio a due colonne: barra tab e pannello nel primo schermo
+     (stesse regole del modulo condiviso, richiesta 2026-08-10). */
+  .ep-header-block { display:grid; grid-template-columns:minmax(0,1fr) 340px;
+    grid-template-rows:repeat(4,min-content); gap:.3rem 1.6rem;
+    align-items:start; margin-bottom:.5rem; }
+  .ep-header-block > [data-sb="data"] { grid-column:1; margin:0; }
+  .ep-header-block > [data-sb="titolo"] { grid-column:1; margin:.1rem 0; }
+  .ep-header-block > [data-sb="player"] { grid-column:1; }
+  .ep-header-block > [data-sb="nav"] { grid-column:1; }
+  .ep-header-block > [data-sb="facce"] { grid-column:2; grid-row:1; }
+  .ep-header-block > [data-sb="video"] { grid-column:2; grid-row:2/5;
+    display:flex; gap:.5rem; flex-wrap:wrap; }
+  .ep-header-block [data-sb="facce"] img { width:26px; height:26px; }
+  .ep-header-block [data-sb="video"] video { max-height:96px; width:auto; }
+  .ep-header-block audio { height:36px; width:100%; }
+  .tabs { position:sticky; top:0; z-index:5; background:#fff;
+    padding:.4rem 0; border-bottom:1px solid #e5e7eb; }
+  @media (max-width:760px) {
+    .ep-header-block { grid-template-columns:1fr; }
+    .ep-header-block > [data-sb="facce"],
+    .ep-header-block > [data-sb="video"] { grid-column:1; grid-row:auto; }
+  }
+  .state-note { padding:2rem 1rem; text-align:center; color:#9ca3af;
+    font-family:monospace; font-size:.85rem; }
+  @media (prefers-color-scheme:dark) {
+    body { background:#1f1d18; color:#e5e5e5; }
+    .ep, .tension, .signal-card { background:#2a2823; border-color:#3a352d; }
+    .ep-play { background:#3a352d; } .desc { color:#d4d4d4; }
+    .signal-text { color:#d4d4d4; }
+    .episode-header .date-line { color:#9ca3af; }
+    .tabs { border-color:#3a352d; }
+    .tab[aria-selected="true"] { color:#f5f5f5; }
+    .state-note { color:#9ca3af; }
+    .creator-footer { border-color:#3a352d; }
+    .creator-name { color:#f5f5f5; }
+    .creator-tagline, .creator-email a { color:#9ca3af; }
+    .creator-ai { color:#9a8f7d; }
+    .vlink input { background:#1c1a17; border-color:#3a352d; color:#9ca3af; }
+    .tutele { border-color:#3a352d; color:#9a8f7d; }
+    .tutele h3 { color:#a9a9a9; } .tutele strong { color:#d4d4d4; }
+    .ep-listen { background:#3a352d; }
+    .ep-faces img { border-color:#2a2823; background:#3a352d; }
+    details.tr { border-color:#3a352d; }
+  }
+</style></head><body>
+<a class="back back-link" href="/signal-brief/ai/">← Signal.AI</a><div class="ep-header-block"><header class="episode-header"><div class="date-line" data-sb="data">2026-12-25</div><h1 data-sb="titolo">L'agente che compra da solo</h1><span class="tono" data-sb="tono" title=""></span><div class="desc">Il discorso si sposta dal modello all'agente che agisce e spende. Dorsey riprogetta l'azienda, Collison costruisce i binari, Srinivas porta il numero.</div><div class="tagline">Digital Intelligence Podcast</div></header><audio controls preload="none" data-sb="player" src="https://op3.dev/e/media.casamon.dev/ai/podcast/episodes/2026-12-25.mp3"></audio><nav class="epnav" data-sb="nav"><a href="/signal-brief/ai/2026-12-24/">← 2026-12-24</a><span style="flex:1"></span></nav><div class="ep-header-faces" data-sb="facce"><span class="ep-faces"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/dario-amodei.jpg" alt="" title="Dario Amodei"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/francois-chollet.jpg" alt="" title="François Chollet"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/patrick-collison.jpg" alt="" title="Patrick Collison"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/sasha-luccioni.jpg" alt="" title="Sasha Luccioni"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/jack-dorsey.jpg" alt="" title="Jack Dorsey"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/aravind-srinivas.jpg" alt="" title="Aravind Srinivas"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/sam-altman.jpg" alt="" title="Sam Altman"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/geoffrey-hinton.jpg" alt="" title="Geoffrey Hinton"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/fei-fei-li.jpg" alt="" title="Fei-Fei Li"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/manual-andrew-ng.jpg" alt="" title="Andrew Ng"><img loading="lazy" src="https://media.casamon.dev/avatars/gen/benedict-evans.png" alt="" title="Benedict Evans"><img loading="lazy" src="https://media.casamon.dev/avatars/photo/vitalik-buterin.jpg" alt="" title="Vitalik Buterin"></span></div><div class="ep-header-video" data-sb="video"></div></div>
+<div class="tabs-block"><div class="tabs" role="tablist" id="sbTabs"><button class="tab" type="button" role="tab" data-tab="sintesi" aria-selected="true" onclick="sbTab('sintesi')">Sintesi</button><button class="tab" type="button" role="tab" data-tab="testo" aria-selected="false" onclick="sbTab('testo')">Testo</button><button class="tab" type="button" role="tab" data-tab="comparazione" aria-selected="false" onclick="sbTab('comparazione')">Comparazione</button><button class="tab" type="button" role="tab" data-tab="segnali" aria-selected="false" onclick="sbTab('segnali')">Segnali</button><button class="tab" type="button" role="tab" data-tab="fonti" aria-selected="false" onclick="sbTab('fonti')">Fonti</button></div>
+<div class="tab-panel panel" data-sb-panel="sintesi"><div class="synthesis"><p>Il filo più visibile di questa settimana è lo spostamento dell'oggetto in discussione: non più il modello, ma l'agente come unità economica. Chi costruisce infrastruttura finanziaria lo dice in modo esplicito. <a href="#" class="face-link" onclick="vaiFonte(event, 'Jack Dorsey')" title="Fonti di Jack Dorsey"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/jack-dorsey.jpg" alt=""></a>Jack Dorsey vuole che Block funzioni come una "mini-AGI", uno strato di intelligenza che rende l'azienda interrogabile e assottiglia la gerarchia: l'IA diventa qui forma organizzativa, non prodotto da vendere (<a href="https://danielmiessler.com/blog/company-as-intelligence" target="_blank" rel="noopener">Block come intelligenza</a>). Sul lato dei pagamenti, <a href="#" class="face-link" onclick="vaiFonte(event, 'Patrick Collison')" title="Fonti di Patrick Collison"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/patrick-collison.jpg" alt=""></a>Patrick Collison legge l'acquisizione di OpenRouter come costruzione di binari per il commercio agentico, cioè per acquisti decisi da software. E <a href="#" class="face-link" onclick="vaiFonte(event, 'Aravind Srinivas')" title="Fonti di Aravind Srinivas"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/aravind-srinivas.jpg" alt=""></a>Aravind Srinivas porta il dato che chiude il cerchio: il 74% dei token elaborati da Perplexity sono già compiti di agenti, non domande di persone.</p>
+<p>Da questa corsa nasce però una contro-corrente, e viene dall'interno dei laboratori. <a href="#" class="face-link" onclick="vaiFonte(event, 'Sam Altman')" title="Fonti di Sam Altman"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/sam-altman.jpg" alt=""></a>Sam Altman chiede un'agenzia federale dedicata ai sistemi più avanzati, ammettendo un "momento urgente" (<a href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/" target="_blank" rel="noopener">proposta</a>). Tradotto: chi accelera chiede anche il limite di velocità, perché il limite vincola soprattutto i concorrenti. <a href="#" class="face-link" onclick="vaiFonte(event, 'Dario Amodei')" title="Fonti di Dario Amodei"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/dario-amodei.jpg" alt=""></a>Dario Amodei usa parole simili — un "circuit breaker" di settore — partendo dall'ammissione che nessuno sa spiegare cosa accada dentro i modelli.</p>
+<p>Qui si apre la frattura vera, che riguarda l'apertura. <a href="#" class="face-link" onclick="vaiFonte(event, 'Geoffrey Hinton')" title="Fonti di Geoffrey Hinton"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/geoffrey-hinton.jpg" alt=""></a>Geoffrey Hinton sostiene che i modelli più potenti non vadano mai rilasciati come pesi aperti, perché adattabili ad attacchi informatici o biologici. <a href="#" class="face-link" onclick="vaiFonte(event, 'Fei-Fei Li')" title="Fonti di Fei-Fei Li"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/fei-fei-li.jpg" alt=""></a>Fei-Fei Li argomenta l'opposto, difendendo l'IA come scienza aperta con accesso a livelli per ricercatori e sorveglianza indipendente (<a href="https://x.com/drfeifei/status/2132907169934942436" target="_blank" rel="noopener">Could You Patent the Sun?</a>). La stessa posizione muove <a href="#" class="face-link" onclick="vaiFonte(event, 'Andrew Ng')" title="Fonti di Andrew Ng"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/manual-andrew-ng.jpg" alt=""></a>Andrew Ng contro il TRACE Act. Non è un dissenso tecnico: è una scommessa su dove stia il pericolo maggiore, nella diffusione o nella concentrazione.</p>
+<p>Un terzo gruppo raffredda entrambe le urgenze. <a href="#" class="face-link" onclick="vaiFonte(event, 'Benedict Evans')" title="Fonti di Benedict Evans"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/gen/benedict-evans.png" alt=""></a>Benedict Evans osserva che la capacità dei modelli corre più della loro applicazione reale, e che valore e flussi di lavoro restano irrisolti. <a href="#" class="face-link" onclick="vaiFonte(event, 'François Chollet')" title="Fonti di François Chollet"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/francois-chollet.jpg" alt=""></a>François Chollet indica il buco specifico: gli agenti sono pessimi nell'invenzione, pur sapendo eseguire quasi ogni sotto-compito (<a href="https://x.com/fchollet/status/2136139472102396126" target="_blank" rel="noopener">ARC e invenzione</a>).</p>
+<p>Resta il conto materiale. <a href="#" class="face-link" onclick="vaiFonte(event, 'Vitalik Buterin')" title="Fonti di Vitalik Buterin"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/vitalik-buterin.jpg" alt=""></a>Vitalik Buterin nota l'asimmetria tra attacco immediato e difesa lenta; <a href="#" class="face-link" onclick="vaiFonte(event, 'Sasha Luccioni')" title="Fonti di Sasha Luccioni"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/sasha-luccioni.jpg" alt=""></a>Sasha Luccioni sposta lo sguardo su data center, reti elettriche e acqua. La tensione di fondo non è ottimismo contro paura, ma chi possiede l'intelligenza e chi ne paga l'infrastruttura.</p></div></div>
+<div class="tab-panel panel" data-sb-panel="testo" hidden><button class="tr-copy" type="button" onclick="copiaTrascrizione(this)">copia il testo</button><div class="transcript-body"><h2>L'agente che compra da solo</h2>
+<p class="podcast-episode-desc">Il discorso si sposta dal modello all'agente che agisce e spende. Dorsey riprogetta l'azienda, Collison costruisce i binari, Srinivas porta il numero.</p>
+<div class="chapter" data-mood="geo"><hr></div>
+<p>Natale 2026. Mentre quasi tutti gli uffici sono chiusi, il baricentro di questa storia si è spostato di qualche centimetro, e vale la pena accorgersene subito. Ieri su Signal Brief il tema era il limite: chi costruisce i sistemi più potenti che chiede allo Stato di essere frenato. Quella richiesta non è sparita, si è ristretta e ha cambiato fondamento. Ma accanto le è cresciuta una cosa diversa, più concreta e più silenziosa. Non riguarda più cosa sa fare un modello. Riguarda cosa compra.</p>
+<div class="chapter" data-mood="soft"><hr></div>
+<p>Il 16 dicembre <a href="#" class="face-link" onclick="vaiFonte(event, 'Patrick Collison')" title="Fonti di Patrick Collison"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/patrick-collison.jpg" alt=""></a>Patrick Collison, in una conversazione con il fratello John, ha spiegato perché Stripe ha messo sul tavolo una cifra enorme, riportata in sette miliardi e mezzo di dollari, per comprare OpenRouter: un servizio che smista le richieste verso decine di modelli diversi. Collison ha osservato che l'utente tipo ormai lavora con una dozzina di modelli insieme, e che il vero affare non sta lì. Sta nel commercio agentico: acquisti decisi da software, per conto di qualcuno, senza che nessuno clicchi niente.</p>
+<p>Detta così sembra una questione da addetti ai lavori. Non lo è. Stripe passa la vita a costruire i tubi attraverso cui passano i pagamenti del mondo, e quando un'azienda così compra un casello autostradale sta dicendo che si aspetta traffico nuovo su quella strada. Non traffico di persone. Traffico di programmi che spendono.</p>
+<p>Chi ascolta può chiedersi se questa non sia l'ennesima promessa. Qui arriva il numero, e cambia la natura della conversazione. <a href="#" class="face-link" onclick="vaiFonte(event, 'Aravind Srinivas')" title="Fonti di Aravind Srinivas"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/aravind-srinivas.jpg" alt=""></a>Aravind Srinivas, che guida Perplexity, ha dichiarato che il settantaquattro per cento dei token elaborati dalla sua azienda — cioè del lavoro che i modelli fanno davvero, misurato a pezzetti di testo — non sono più domande di esseri umani. Sono compiti di agenti. Fino a pochi mesi fa lo spostamento era un aneddoto raccontato nei panel. Adesso è una percentuale su una bolletta. È la differenza tra dire che la gente si sta spostando in città e guardare il registro dei residenti.</p>
+<p>Il terzo filo arriva da <a href="#" class="face-link" onclick="vaiFonte(event, 'Jack Dorsey')" title="Fonti di Jack Dorsey"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/jack-dorsey.jpg" alt=""></a>Jack Dorsey, e ha una forma inattesa. Dorsey non sta vendendo intelligenza artificiale a nessuno. Vuole che Block, la sua azienda, funzioni come una mini-AGI: uno strato di intelligenza interno che renda l'azienda interrogabile dall'interno, così che un dipendente o un membro del consiglio possa fare una domanda all'azienda e ricevere una risposta. L'effetto collaterale dichiarato è l'assottigliamento della gerarchia — meno livelli di gente che riassume cose ad altra gente. Non è un prodotto. È una forma organizzativa.</p>
+<p>Messi insieme, questi tre gesti raccontano la stessa cosa da tre angoli: l'unità di misura non è più il modello, è l'agente che agisce e che spende.</p>
+<p>C'è un precedente che aiuta a collocarlo. Quando l'elettricità entrò nelle fabbriche, per vent'anni le aziende la usarono per sostituire il grande motore a vapore centrale con un grande motore elettrico centrale. Stessa fabbrica, stesso albero di trasmissione, stessa gerarchia di cinghie. I guadagni veri arrivarono quando qualcuno capì che si poteva mettere un piccolo motore su ogni singola macchina e ridisegnare l'intero capannone. Collison sta posando i cavi. Srinivas sta leggendo il contatore. Dorsey sta ridisegnando il capannone. Sono tre fasi dello stesso passaggio, che per una volta stanno accadendo nello stesso mese anziché a vent'anni di distanza.</p>
+<p>E poi, puntualmente, arriva la domanda di chi guarda tutto questo e non si fida della velocità.</p>
+<div class="chapter" data-mood="tech"><hr></div>
+<p><a href="#" class="face-link" onclick="vaiFonte(event, 'Dario Amodei')" title="Fonti di Dario Amodei"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/dario-amodei.jpg" alt=""></a>Dario Amodei guida Anthropic, uno dei laboratori che costruisce i modelli più avanzati in circolazione. La sua posizione di questi giorni è doppia, e la doppiezza è il punto.</p>
+<p>Il 17 dicembre ha promosso un lavoro di biologia chiamato Claude Conjectures: il modello avrebbe generato decine di migliaia di ipotesi di scoperta, e un gruppo di ricercatori ne ha verificata sperimentalmente una in due settimane — un nuovo enzima capace di tagliare il DNA guidato dall'RNA, battezzato FRIDGE. Anthropic ha messo fino a cento milioni di dollari in finanziamenti per far testare altri risultati. È accelerazione pura, e del tipo più difficile da criticare: non chatbot, laboratori.</p>
+<p>Pochi giorni prima, in un'intervista televisiva molto ripresa, lo stesso Amodei ha detto che chi costruisce questi sistemi non sa ancora spiegare cosa accada al loro interno. Ha usato un paragone che vale la pena ripetere perché è suo e perché è buono: addestrare un modello somiglia più a far crescere una pianta che a progettare un ponte. Da lì è arrivata la richiesta: un limite di velocità per la frontiera, un circuit breaker di settore, un interruttore che faccia scattare la corrente quando il carico diventa troppo alto.</p>
+<p>Ecco cosa è cambiato rispetto a ieri. La richiesta di un vincolo esterno, che la settimana scorsa era un coro di tre voci che si legittimavano a vicenda, oggi si è ridotta a un duetto — Amodei e <a href="#" class="face-link" onclick="vaiFonte(event, 'Sam Altman')" title="Fonti di Sam Altman"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/sam-altman.jpg" alt=""></a>Sam Altman — ma ha trovato un fondamento più solido e più scomodo. Non è più "fermateci perché così il freno vale anche per i concorrenti". È diventato "fermateci perché non sappiamo cosa c'è dentro". Altman mantiene la sua proposta di un'agenzia federale dedicata solo ai laboratori più avanzati, e sostiene che OpenAI abbia sostanzialmente rallentato i miglioramenti di capacità per ragioni di sicurezza — un'affermazione sua, non verificata dall'esterno, che arriva nella stessa settimana in cui celebra GPT-6.3 Astra per il lavoro professionale end-to-end.</p>
+<p>Amodei ha anche respinto come troppo alta la stima di un ricercatore che assegnava oltre il dieci per cento di probabilità all'estinzione umana, dicendo che le probabilità contano meno dell'avere ogni singolo passo quasi privo di rischio catastrofico. E ha precisato che oggi Anthropic non considera nessun suo modello troppo pericoloso per essere rilasciato. Un circuit breaker chiesto da chi tiene ancora la mano sull'interruttore è una cosa curiosa. Non insincera, necessariamente. Curiosa.</p>
+<div class="chapter" data-mood="tech"><hr></div>
+<p>Se Amodei chiede un freno, <a href="#" class="face-link" onclick="vaiFonte(event, 'François Chollet')" title="Fonti di François Chollet"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/francois-chollet.jpg" alt=""></a>François Chollet osserva il motore e nota che gira in una marcia sbagliata. Chollet è l'autore di ARC, la famiglia di test che misura non quanto un modello sa, ma quanto riesce a capire regole nuove mentre ci gioca.</p>
+<p>Il 24 dicembre il New York Times ha dedicato un pezzo ad ARC-AGI-3, la versione interattiva: giochi in cui il sistema deve scoprire le regole provando, non recuperare una risposta già vista da qualche parte. Il dato riportato è notevole e va detto per intero, perché smentisce chi lo ha costruito: i sistemi di frontiera sono passati da circa mezzo punto percentuale al lancio a prestazioni umane o superiori molto più in fretta di quanto Chollet si aspettasse, e in modo più generale.</p>
+<p>Ma nel suo intervento diretto Chollet ha indicato dove resta il buco, e non è dove si guarda di solito. Sostiene che gli agenti di oggi sono pessimi nell'inventare, pur essendo capaci di eseguire quasi ogni singolo pezzo del lavoro che l'invenzione richiede. Manca il processo d'insieme: formulare un obiettivo, generare concetti, orchestrare i tentativi. Aggiunge che probabilmente è una cosa addestrabile, il che è insieme rassicurante e meno rassicurante di quanto sembri.</p>
+<p>Questa osservazione si incastra esattamente nel filo di oggi. L'agente che compra da solo per conto tuo, quello su cui Stripe sta costruendo i binari, non deve inventare niente: deve eseguire bene un compito definito. È la mansione perfetta per una macchina brava nei sotto-compiti e incapace di visione d'insieme. Il settantaquattro per cento di Srinivas e il "pessimi nell'invenzione" di Chollet non si contraddicono — descrivono lo stesso animale da due lati. Un esecutore straordinario e un inventore mediocre.</p>
+<p>Chollet mantiene anche, secondo i resoconti, circa il sessanta per cento di fiducia nella sua tesi che il software come industria stia per prendersi una scossa seria, e la ritiene più forte nel breve periodo e in settori selezionati che non ovunque. È una percentuale, non una profezia, ed è salutare vedere qualcuno che dichiara il proprio margine di dubbio in cifre.</p>
+<div class="chapter" data-mood="tech"><hr></div>
+<p>Vale la pena fermarsi un attimo e rimettere in fila dove siamo. Il discorso si è spostato dal modello all'agente che agisce e spende: Collison ne costruisce i binari di pagamento, Srinivas ne misura il traffico, Dorsey ne fa una forma d'azienda. Contro questa corsa si alza una richiesta di freno, ridotta a due voci ma fondata sull'ammissione di non capire cosa accada dentro i sistemi. Chollet indica cosa questi agenti ancora non sanno fare. Restano due conti da pagare, e sono entrambi molto materiali.</p>
+<p>Il primo lo tiene <a href="#" class="face-link" onclick="vaiFonte(event, 'Vitalik Buterin')" title="Fonti di Vitalik Buterin"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/vitalik-buterin.jpg" alt=""></a>Vitalik Buterin, il fondatore di Ethereum, che da mesi guarda l'intelligenza artificiale con l'occhio di chi deve difendere un sistema pieno di soldi da chiunque passi. Sul suo profilo ha scritto una frase quasi nostalgica: ricordate il 2013, quando le prove a conoscenza zero — quelle dimostrazioni che permettono di verificare qualcosa senza mostrarlo — ci sembravano matematica lunare? Oggi sono infrastruttura ordinaria.</p>
+<p>Il senso di quel ricordo è operativo. Buterin ha ringraziato chi sta accelerando il passaggio di Ethereum a una crittografia resistente sia ai computer quantistici sia all'intelligenza artificiale, e ha spiegato che l'aumento di circa tre volte del limite di gas previsto dal prossimo aggiornamento serve ad assorbire firme più pesanti in attesa di sistemi più leggeri. Sta anche lavorando a lunarproxy, un intermediario locale che permette di usare un modello remoto senza rivelare chi sta facendo la domanda.</p>
+<p>La sua posizione sull'intelligenza artificiale è però la cosa più interessante, e corregge un luogo comune. Sostiene che le capacità offensive si possono schierare subito, mentre le difese funzionano solo quando sono adottate da tutti, e quindi arrivano sempre dopo. Da cui la conclusione: accelerare la frontiera non è di per sé una posizione a favore della libertà, come spesso viene presentata. Il rischio non è una questione di capacità, è una questione di tempi. Ha aggiunto che un attacco guidato dall'intelligenza artificiale potrebbe cancellare circa il novanta per cento del suo patrimonio se la sicurezza di Ethereum cedesse, e che continuerebbe comunque a tenerlo.</p>
+<p>È un modo di ragionare che ricorda le mura delle città medievali: la polvere da sparo arrivò in pochi anni, i bastioni bassi e spessi capaci di reggerla ci misero un secolo.</p>
+<div class="chapter" data-mood="tech"><hr></div>
+<p>L'altro conto lo presenta <a href="#" class="face-link" onclick="vaiFonte(event, 'Sasha Luccioni')" title="Fonti di Sasha Luccioni"><img class="face-inline" loading="lazy" src="https://media.casamon.dev/avatars/photo/sasha-luccioni.jpg" alt=""></a>Sasha Luccioni, che studia l'impronta ambientale dei sistemi di intelligenza artificiale e oggi lavora come cofondatrice e responsabile scientifica del Sustainable AI Group.</p>
+<p>Il 9 dicembre OpenAI ha pubblicato un rapporto ambientale, e Luccioni lo ha definito la divulgazione più completa vista finora: contiene i valori mediani, medi e del novantesimo percentile per energia, acqua e carbonio. Non è un endorsement. Ha subito aggiunto che mancano le cose che servono per decidere davvero: la suddivisione per famiglia di modelli, per lunghezza della domanda, per tipo di compito. E ha messo in guardia su un punto che parla direttamente al filo di oggi: i carichi di lavoro degli agenti possono avere code molto più pesanti di una domanda normale. Un agente che lavora per venti minuti non consuma come una persona che fa una domanda.</p>
+<p>A NeurIPS, la grande conferenza di settore, il suo intervento ha allargato lo sguardo oltre l'efficienza dei modelli: opposizione delle comunità locali ai data center, costo dell'elettricità per tutti, pressione sulle reti, e il rischio di mandare all'indietro i progressi sul clima. È uno spostamento di mestiere, da misurare i modelli a sorvegliare l'intera filiera, chiedendo a laboratori e governi dati verificabili.</p>
+<p>Questo è l'elemento nuovo rispetto a ieri, quando il vincolo di cui si discuteva era solo quello normativo. Adesso accanto alla legge c'è il cemento: terreni, cabine elettriche, acqua di raffreddamento. Due limiti di natura diversa. Uno si negozia a Washington, l'altro con il consiglio comunale di una contea che non vuole la sottostazione.</p>
+<div class="chapter" data-mood="upbeat"><hr></div>
+<p>Progetti da osservare.</p>
+<p>Il primo è goose, nato dentro Block e poi donato alla Agentic AI Foundation della Linux Foundation. È un agente che gira sul computer di chi lo usa, aperto e componibile. È il pezzo operativo della mini-AGI di cui parla Dorsey: l'intelligenza interna che rende l'azienda interrogabile ha bisogno di qualcosa che esegua, e quel qualcosa è questo.</p>
+<p>Poi OpenRouter, il gateway che smista le richieste tra modelli diversi e che Stripe ha concordato di acquisire. Chiamarlo centralino è ingeneroso ma rende l'idea: decide a chi passare la chiamata e quanto costa. Collison lo legge come il binario su cui correrà il commercio deciso dal software.</p>
+<p>Il terzo è WebsiteBench, un test che chiede a un agente di ricostruire un sito intero avendo solo un browser per esplorarlo. Non misura se sa scrivere codice: misura se sa tenere insieme un obiettivo lungo. È esattamente il divario che Chollet indica tra eseguire pezzi e costruire qualcosa di completo, messo in forma di prova.</p>
+<p>Quarto, Agent Vault: una cassaforte per le credenziali degli agenti, che fa da intermediario in modo che le chiavi non finiscano mai nelle mani del modello. Risponde con un gesto pratico all'asimmetria tra attacco e difesa di cui parla Buterin — se un agente deve comprare per conto tuo, qualcuno deve custodire la carta di credito.</p>
+<p>Infine, Dedicated Memory Writers, un lavoro di ricerca che propone di affidare a componenti dedicati la decisione su cosa un agente debba ricordare nel lungo periodo. Sembra un dettaglio ingegneristico. È il problema di cosa un esecutore tiene e cosa butta, e quindi di quanto può essere affidabile su compiti che durano.</p>
+<div class="chapter" data-mood="soft"><hr></div>
+<p>Resta quella frase di Amodei: addestrare un modello somiglia a far crescere una pianta più che a progettare un ponte. Nello stesso mese in cui il settore ammette di non sapere cosa cresca, consegna a quella pianta la carta di credito. Non è contraddizione, è il ritmo ordinario di ogni infrastruttura: prima si posa, poi si capisce. È stato Signal Brief. Alla prossima.</p></div><div class="rawmd"><a href="raw.md">Testo (markdown)</a></div></div>
+<div class="tab-panel panel" data-sb-panel="comparazione" hidden><div class="tension"><div class="axis">↗ L'agente come unità economica</div><div class="side">L'oggetto del discorso si sposta dal modello all'agente che agisce e spende: binari di pagamento per acquisti decisi da software e token già in maggioranza agentici.</div></div><div class="tension"><div class="axis">↗ L'IA come forma organizzativa</div><div class="side">L'intelligenza non è più un prodotto da vendere ma uno strato interno che rende l'azienda interrogabile e appiattisce la gerarchia.</div></div><div class="tension"><div class="axis">↗ Misura quantitativa della transizione</div><div class="side">Compare un dato di traffico (74% dei token come compiti di agenti) che sostituisce l'aneddoto come prova dello spostamento in corso.</div></div><div class="tension"><div class="axis">↗ Il conto materiale dell'infrastruttura</div><div class="side">Entra in scena il costo fisico — data center, reti elettriche, acqua — come vincolo reale accanto a quello normativo.</div></div><div class="tension"><div class="axis">↗ Asimmetria tra attacco e difesa</div><div class="side">L'offesa abilitata dall'IA è immediata mentre la difesa è lenta: il rischio diventa una questione di tempi, non solo di capacità.</div></div><div class="tension"><div class="axis">↗ Il fronte legislativo dell'apertura</div><div class="side">Il dibattito sui pesi aperti smette di essere di principio e si attacca a un provvedimento concreto da contrastare.</div></div><div class="tension"><div class="axis">⚖ Dove sta il pericolo maggiore: nella diffusione dei modelli o nella loro concentrazione</div><div class="side">Geoffrey Hinton: i pesi dei sistemi più potenti non vanno mai rilasciati, perché riadattabili ad attacchi informatici o biologici · Fei-Fei Li: l'IA va difesa come scienza aperta, con accesso a livelli per i ricercatori e sorveglianza indipendente · Andrew Ng: la restrizione per legge, come il TRACE Act, è il vero danno</div></div><div class="tension"><div class="axis">⚖ Accelerare l'economia degli agenti o imporle un freno di settore</div><div class="side">Jack Dorsey: l'azienda stessa va riprogettata come mini-AGI · Patrick Collison: servono binari di pagamento per il commercio deciso da software · Dario Amodei: serve un circuit breaker, perché nessuno sa spiegare cosa accada dentro i modelli</div></div><div class="tension"><div class="axis">⚖ La capacità dei modelli è già trasformativa o corre a vuoto rispetto all'uso reale</div><div class="side">Aravind Srinivas: il 74% dei token è già lavoro di agenti, non domande di persone · Benedict Evans: valore e flussi di lavoro restano irrisolti, la capacità supera l'applicazione · François Chollet: gli agenti eseguono quasi tutto ma non sanno inventare</div></div><div class="tension"><div class="axis">⚖ Chi regola: lo Stato per legge o i laboratori per autodisciplina</div><div class="side">Sam Altman: serve un'agenzia federale dedicata ai sistemi più avanzati · Andrew Ng: l'intervento legislativo sull'apertura va contrastato</div></div><div class="tension"><div class="axis">⚖ Il rischio da governare è cognitivo o materiale</div><div class="side">Geoffrey Hinton: l'uso malevolo delle capacità è la minaccia centrale · Sasha Luccioni: il conto vero sono data center, reti elettriche e acqua · Vitalik Buterin: il problema è il ritardo strutturale della difesa sull'attacco</div></div></div>
+<div class="tab-panel panel" data-sb-panel="segnali" hidden><section><h2>Progetti da osservare</h2><div class="tension"><div class="axis">Claude Opus 5.6 / Sonnet 5.6</div><div class=side>Nuovi modelli di punta di Anthropic, analizzati da Zvi a partire dalla system card. Sono il motore dei flussi agentici descritti da Karpathy e il centro della polemica sulle restrizioni alla ricerca aperta.</div></div><div class="tension"><div class="axis">GPT-6.3 Astra</div><div class=side>Modello OpenAI che Altman celebra per coding end-to-end, design e lavoro professionale. Esce mentre Altman chiede un'agenzia federale per i laboratori più avanzati.</div></div><div class="tension"><div class="axis">Grok 4.8</div><div class=side>Modello xAI passato, secondo i resoconti, a un'architettura "looped" da 1,8T parametri, con rilascio di prova dopo Natale. È già in addestramento un modello da 3,6T.</div></div><div class="tension"><div class="axis">goose</div><div class=side>Agente open source locale ed estensibile nato in Block e poi passato alla Agentic AI Foundation (Linux Foundation). È il tassello operativo della "mini-AGI" aziendale di Dorsey.</div></div><div class="tension"><div class="axis">OpenRouter</div><div class=side>Gateway di routing tra modelli che Stripe ha concordato di acquisire per ottimizzare instradamento e consumo di token. Collison lo legge come binario per il commercio agentico.</div></div><div class="tension"><div class="axis">WebsiteBench</div><div class=side>Benchmark che misura se un agente riesce a ricostruire un sito intero esplorandolo solo dal browser. Mette alla prova il divario indicato da Chollet tra eseguire sotto-compiti e costruire qualcosa di completo.</div></div><div class="tension"><div class="axis">Dedicated Memory Writers</div><div class=side>Paper che propone scrittori di memoria dedicati per decidere cosa un agente deve ricordare nel lungo periodo. Tocca il pezzo di architettura (memoria, contesto) che Karpathy indica come nuova competenza del programmatore.</div></div><div class="tension"><div class="axis">Hermes Agent</div><div class=side>Agente open source (MIT) di Nous Research, ora anche con app desktop per macOS, Windows e Linux. È il fronte aperto del dibattito sollevato da Interconnects e dalle critiche di Teknium a Karpathy.</div></div><div class="tension"><div class="axis">DR Tulu 2</div><div class=side>Agente open di deep research da 4B parametri di Ai2, addestrato con reinforcement learning in ambienti di ricerca simulati. Ai2 dichiara lo stato dell'arte tra gli agenti aperti su 9 benchmark su 10, dato non ancora replicato da terzi.</div></div><div class="tension"><div class="axis">llm</div><div class=side>CLI e libreria Python di Simon Willison per usare modelli diversi da un'unica interfaccia. Le release recenti aggiungono la gestione degli endpoint compatibili OpenAI e il supporto al reasoning, con datasette-llm 0.3a0 a inizio dicembre.</div></div></section></div>
+<div class="tab-panel panel" data-sb-panel="fonti" hidden><div class="fonte" data-fonte-nome="Dario Amodei"><span class="who">Dario Amodei</span><a href="https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo" target="_blank" rel="noopener">https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo</a><a href="https://www.axios.com/2026/12/15/dario-amodei-anthropic-2027-ai-warning" target="_blank" rel="noopener">https://www.axios.com/2026/12/15/dario-amodei-anthropic-2027-ai-warning</a><a href="https://www.bbc.com/news/articles/c6d71w0v1030o" target="_blank" rel="noopener">https://www.bbc.com/news/articles/c6d71w0v1030o</a></div><div class="fonte" data-fonte-nome="François Chollet"><span class="who">François Chollet</span><a href="https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html" target="_blank" rel="noopener">https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html</a><a href="https://agihunt.info/en/p/1a2a278a50ec77769a1b02495ba" target="_blank" rel="noopener">https://agihunt.info/en/p/1a2a278a50ec77769a1b02495ba</a><a href="https://qz.com/openai-gpt-6-astra-scores-100-arc-agi-3-benchmark-122426" target="_blank" rel="noopener">https://qz.com/openai-gpt-6-astra-scores-100-arc-agi-3-benchmark-122426</a></div><div class="fonte" data-fonte-nome="Patrick Collison"><span class="who">Patrick Collison</span><a href="https://www.reuters.com/technology/artificial-intelligence/" target="_blank" rel="noopener">https://www.reuters.com/technology/artificial-intelligence/</a><a href="https://africa.businessinsider.com/news/stripe-cofounders-say-passing-ai-writing-as-your-own-is-a-workplace-faux-pas/wl85cdl" target="_blank" rel="noopener">https://africa.businessinsider.com/news/stripe-cofounders-say-passing-ai-writing-as-your-own-is-a-workplace-faux-pas/wl85cdl</a><a href="https://aireleasetracker.com/releases/december-2026" target="_blank" rel="noopener">https://aireleasetracker.com/releases/december-2026</a></div><div class="fonte" data-fonte-nome="Sasha Luccioni"><span class="who">Sasha Luccioni</span><a href="https://www.canadianaffairs.news/2026/12/11/openai-reveals-extent-of-chatgpts-water-electricity-consumption/" target="_blank" rel="noopener">https://www.canadianaffairs.news/2026/12/11/openai-reveals-extent-of-chatgpts-water-electricity-consumption/</a><a href="https://themalaysianreserve.com/2026/12/22/openai-30m-queries-equal-showers-worth-of-water/" target="_blank" rel="noopener">https://themalaysianreserve.com/2026/12/22/openai-30m-queries-equal-showers-worth-of-water/</a><a href="https://www.latitudemedia.com/news/openais-energy-disclosure-is-a-mixed-bag/" target="_blank" rel="noopener">https://www.latitudemedia.com/news/openais-energy-disclosure-is-a-mixed-bag/</a></div></div>
+</div>
+<script>function sbTab(key) {  document.querySelectorAll('.tab-panel').forEach(function (p) {    p.hidden = p.getAttribute('data-sb-panel') !== key;  });  document.querySelectorAll('#sbTabs .tab').forEach(function (b) {    b.setAttribute('aria-selected', b.dataset.tab === key ? 'true' : 'false');  });}function vaiFonte(ev, nome) {  ev.preventDefault();  sbTab('fonti');  var d = document.querySelector('[data-fonte-nome="' + nome + '"]');  if (d) d.scrollIntoView({behavior: 'smooth', block: 'center'});}</script>
+<dialog class="vplayer" id="vplayer"></dialog>
+<script>
+// player modale dei video: la miniatura apre il video al centro (disegno 2026-08-07)
+// Chiudere e condividere. Il player era il solo <video> dentro la <dialog>:
+// si chiudeva a Escape o cliccando lo SFONDO, che su un tablet e' quasi tutto
+// coperto dal video e dove un tasto Escape non esiste (2026-08-24).
+// La ✕ non serve solo a chiudere: e' l'unico modo per SAPERE che si puo'.
+function condividiVideo(src, b) {
+  if (navigator.share) { navigator.share({ title: 'Signal.Brief', url: src }).catch(function () {}); return; }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(src).then(function () {
+      var prima = b.textContent; b.textContent = '✓ copiato';
+      setTimeout(function () { b.textContent = prima; }, 1800);
+    }).catch(function () {});
+    return;
+  }
+  // Terzo ripiego: senza clipboard API resta la selezione manuale. Meglio un
+  // prompt che un bottone morto.
+  try { window.prompt('Indirizzo del video:', src); } catch (e) {}
+}
+function apriVideo(src) {
+  var d = document.getElementById('vplayer');
+  // I bottoni SOPRA il video: sotto finirebbero fuori schermo su un reel
+  // verticale, che di altezza prende gia' l'86%.
+  d.innerHTML = '<div class="vplayer-barra">'
+    + '<button type="button" class="vplayer-share">Condividi</button>'
+    + '<button type="button" class="vplayer-chiudi" aria-label="Chiudi">✕</button>'
+    + '</div><video controls autoplay playsinline src="' + src + '"></video>';
+  d.querySelector('.vplayer-chiudi').onclick = function () { d.close(); };
+  var sb = d.querySelector('.vplayer-share');
+  sb.onclick = function () { condividiVideo(src, sb); };
+  d.showModal();
+  d.onclick = function (e) { if (e.target === d) d.close(); };
+  d.onclose = function () { var v = d.querySelector('video'); if (v) v.pause(); d.innerHTML = ''; };
+}
+// ascolto inline dalla lista: un episodio alla volta
+var epAudio = null, epBtn = null;
+function ascolta(btn, src) {
+  if (epBtn === btn && epAudio) {
+    if (epAudio.paused) { epAudio.play(); btn.classList.add('on'); }
+    else { epAudio.pause(); btn.classList.remove('on'); }
+    return;
+  }
+  if (epAudio) { epAudio.pause(); if (epBtn) epBtn.classList.remove('on'); }
+  epAudio = new Audio(src); epBtn = btn;
+  epAudio.play(); btn.classList.add('on');
+  epAudio.onended = function () { btn.classList.remove('on'); };
+}
+function copiaTrascrizione(btn) {
+  var t = btn.parentElement.querySelector('.transcript-body');
+  navigator.clipboard.writeText(t ? t.innerText : '').then(function () {
+    btn.textContent = 'copiata ✓';
+    setTimeout(function () { btn.textContent = 'copia il testo'; }, 1800);
+  });
+}
+</script>
+<section class="sostieni"><h3>Se ti è utile, offrimi un caffè</h3><p>Signal.Brief non ha sponsor e non vende niente. Se ti è utile, puoi contribuire — e se non ti va, ascoltalo lo stesso.</p><div class="sostieni-atti"><a class="sostieni-btn" href="https://www.paypal.com/donate/?business=SGNE3B4JZUT9S&amp;no_recurring=0&amp;item_name=Signal.Brief+non+ha+sponsor.+Se+ti+%C3%A8+utile%2C+questo+lo+tiene+acceso.&amp;currency_code=EUR" target="_blank" rel="noopener">Offrimi un caffè</a><a class="sostieni-alt" href="../segui/">Ascoltalo nella tua app →</a></div></section>
+<footer class="creator-footer">
+  <img src="https://media.casamon.dev/immagini/mike-avatar.png" alt="Michele Mondora">
+  <div class="creator-meta">
+    <span class="creator-name">it-mikesoft</span>
+    <span class="creator-tagline">working with systems, living with questions</span>
+    <span class="creator-email"><a href="mailto:michele@mondora.com">michele@mondora.com</a></span>
+    <span class="creator-legal"><a href="/signal-brief/legal/privacy/">Privacy</a> ·
+      <a href="/signal-brief/legal/">Note legali</a></span>
+  </div>
+</footer>
+<section class="tutele"><h3>Trasparenza e tutele</h3>
+<p><strong>Come nasce questo contenuto.</strong> Ricerca, sintesi editoriale, voce narrante, immagini e musica sono prodotte con sistemi di intelligenza artificiale. Non c'è una redazione umana che verifica ogni affermazione prima della pubblicazione: un controllo automatico scarta le schede giudicate inaffidabili, ma non elimina la possibilità di errori.</p>
+<p><strong>Affermazioni su persone e aziende.</strong> Quanto riportato è una sintesi di fonti pubbliche, non una dichiarazione diretta delle persone citate: le frasi non vanno intese come virgolettati né come posizioni ufficiali. Le fonti sono indicate in ogni pagina episodio — verificale prima di considerare un'informazione accertata. Se trovi un'affermazione inesatta che ti riguarda, scrivi a <a href="mailto:michele@mondora.com">michele@mondora.com</a>: viene corretta o rimossa.</p>
+<p><strong>Immagini e volti.</strong> Le immagini di scena sono generate con AI e non raffigurano fatti realmente avvenuti. Le fotografie di persone reali usate nei video provengono da Wikimedia Commons con le rispettive licenze, e sono accostate al racconto a scopo identificativo: la loro presenza non implica partecipazione, dichiarazione o approvazione da parte della persona ritratta. Su richiesta dell'interessato vengono rimosse.</p>
+<p><strong>Fonti e diritti altrui.</strong> I contenuti sono rielaborazioni originali, non riproduzioni di articoli di terzi; le testate e gli autori all'origine di una notizia sono citati e collegati. Marchi e nomi commerciali appartengono ai rispettivi titolari e sono usati a scopo descrittivo.</p>
+</section>
+</body></html>
