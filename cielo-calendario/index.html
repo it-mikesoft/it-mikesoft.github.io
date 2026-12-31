@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8">
+<title>Cielo e calendario</title>
+<meta name="claude:search" content="Mappa del cielo e calendario biodinamico a confronto. Si sceglie un istante e un luogo e si vedono la carta geocentrica dei pianeti con le loro orbite ad anello, il cielo sopra l'orizzonte, una videocamera 3D da spostare fra Sole e pianeti con simulazioni di periodi e coni colorati dalla Terra verso radici, fiori, foglie e frutti, le ore del mese secondo sistemi diversi (Thun, Hof Grub, IAU e altri) e il foglio mensile degli aspetti. Planetario, carta stellare, calendario lunare.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&display=swap">
+<style>
+
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15122e);--ink:light-dark(#1d1838,#f4f1ff);--soft:light-dark(#5b5574,#b9b2d8);--line:light-dark(#d9d5e8,#3a3560);--band:light-dark(#ece8fa,#201b44);--moon:light-dark(#8d7fd0,#9a8cf0);
+--R:light-dark(#8a4fc7,#a56be0);--F:light-dark(#ffd52e,#ffd94a);--L:light-dark(#3b82e0,#5b9cf2);--U:light-dark(#e2323c,#f0525b);--x:light-dark(#b9b6c4,#5a5675);--fig:light-dark(#2aa9dd,#4fc0ee);--sun:light-dark(#e865b0,#f583c4)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Alegreya Sans","Gill Sans",Calibri,sans-serif;font-variant-numeric:lining-nums;overflow-x:clip}
+.band{padding:32px max(16px,calc((100vw - 1240px)/2))}.tint{background:var(--band)}
+h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0}h2{font-size:28px;line-height:1.1;margin:0 0 6px}h3{font-size:18px;margin:20px 0 6px}p{margin:0 0 12px;max-width:68ch}.soft{color:var(--soft)}
+button,select,input{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--moon);border-radius:4px;min-height:44px;padding:0 12px;max-width:100%}button{cursor:pointer;white-space:nowrap}button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.row.fine{align-items:end}label{display:flex;flex-direction:column;font-size:14px;color:var(--soft)}
+.spunta{flex-direction:row;align-items:center;gap:8px;min-height:44px;margin-right:10px;font-size:16px;color:var(--ink);cursor:pointer}.spunta input{width:20px;min-height:20px;height:20px;margin:0;accent-color:var(--moon)}
+#app{height:100vh;height:100svh;min-height:560px;display:grid;grid-template-rows:minmax(0,1fr) auto;position:relative;overflow:hidden}
+#palco{position:relative;overflow:hidden}#palco.notte{background:#100d28;color:#f4f1ff;color-scheme:dark}
+#mappa,#tela{position:absolute;inset:0;width:100%;height:100%;display:block}#tela{touch-action:none;cursor:grab}#tela:active{cursor:grabbing}
+svg text{fill:var(--ink);font-family:"Alegreya Sans","Gill Sans",sans-serif}
+#dice{position:absolute;left:16px;top:10px;display:grid;grid-template-columns:auto auto;gap:0 12px;align-items:center;pointer-events:none;max-width:min(320px,75%)}#dice i{width:14px;height:100%;min-height:52px;grid-row:1/3;border-radius:3px}#dice b{font-size:36px;line-height:1}#dice span{font-size:16px;line-height:1.25}
+#o-apri{position:absolute;right:12px;top:10px}#dice{transition:opacity .4s}#dice.via{opacity:0}#dice i{transition:background .3s}
+#banco{border-top:1px solid var(--line);padding:6px 0 12px;background:var(--bg)}
+#comandi{display:flex;gap:10px;align-items:center;padding:4px 16px}#gioca{flex:none;width:64px;min-height:52px;background:var(--ink);color:var(--bg);border-color:var(--ink);display:grid;place-items:center}#gioca svg{width:24px;height:24px;fill:currentColor}#quando{font-size:24px;line-height:1.1;font-weight:700;flex:1;font-variant-numeric:lining-nums tabular-nums}
+#tempo{position:relative;height:50px;margin:4px 16px 0;border-radius:3px}#tempo canvas{position:absolute;inset:0;width:100%;height:100%}#tempo input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;padding:0;cursor:pointer}#cursore{position:absolute;left:-2px;top:0;bottom:18px;width:4px;background:var(--ink);box-shadow:0 0 0 1.5px var(--bg);pointer-events:none;will-change:transform}#cursore::after{content:'';position:absolute;left:-5px;top:calc(50% - 9px);width:14px;height:14px;border-radius:50%;background:var(--ink)}#tempo:focus-within{outline:3px solid var(--sun);outline-offset:3px}
+#opzioni{position:absolute;z-index:3;top:0;right:0;bottom:0;width:min(400px,100%);overflow-y:auto;background:var(--bg);border-left:1px solid var(--line);padding:12px 16px 24px}#opzioni h2{font-size:24px;flex:1}
+.due{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px}
+#foglio{border-collapse:collapse;font-size:14px;white-space:nowrap}#foglio td,#foglio th{border:1px solid var(--line);padding:3px 7px;text-align:left;vertical-align:top}#foglio th{font-size:17px}#foglio tr.qui>*{background:var(--bg);box-shadow:inset 0 2px var(--moon),inset 0 -2px var(--moon)}#foglio .si{color:light-dark(#0b6b3a,#7fe0a6);font-weight:700}#foglio .no{color:light-dark(#b3202a,#ff9298)}
+summary{cursor:pointer;font-weight:700;font-size:19px;min-height:44px;padding-top:8px}a{color:inherit}
+.sis{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:2px 12px;align-items:center;padding:7px 0;border-top:1px solid var(--line)}.sis b{font-weight:700}.sis small{color:var(--soft);font-size:14px}
+.org{width:44px;height:34px;border-radius:3px;display:grid;place-items:center;font-weight:700;color:#fff;font-size:14px}.F{background:var(--F);color:#1d1838}.R{background:var(--R)}.L{background:var(--L)}.U{background:var(--U)}.x{background:var(--x);color:var(--ink)}
+.eventi{list-style:none;margin:0;padding:0;font-size:16px}.eventi li{display:grid;grid-template-columns:54px minmax(0,1fr);padding:2px 0}
+.zod{position:relative}.zod>div{display:grid;grid-template-columns:190px minmax(0,1fr);gap:12px;align-items:center;margin:5px 0;font-size:16px}.zod .bar{position:relative;height:30px;background:var(--band)}.zod i{position:absolute;inset-block:0;border-left:2px solid var(--bg);font-style:normal;font-size:13px;line-height:30px;text-align:center;overflow:hidden;color:#fff}.zod i.F{color:#1d1838}.zod u{position:absolute;inset-block:-5px;width:3px;background:var(--ink);box-shadow:0 0 0 1px var(--bg)}
+#giorni{columns:2;column-gap:40px;margin-top:12px}.g{display:grid;grid-template-columns:78px 24px minmax(0,1fr);gap:8px;align-items:center;break-inside:avoid;padding:3px 0}.g button{border:0;background:none;text-align:left;padding:0;min-height:40px}.g.qui button{font-weight:700;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px}.g .st{position:relative;cursor:pointer}.st div{height:15px;margin:1px 0}.st .tp{height:4px}.st u{position:absolute;inset-block:-3px;width:3px;background:var(--ink);box-shadow:0 0 0 1px var(--bg)}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px}.key span{display:flex;gap:6px;align-items:center}.key i{width:22px;height:15px;display:block}
+.num{font-size:44px;line-height:1;font-weight:700}
+#campi{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px;margin:12px 0}summary{cursor:pointer;font-weight:700;font-size:19px;min-height:44px;padding-top:8px}a{color:inherit}
+.scroll{overflow-x:auto}
+@media(max-width:860px){.due{grid-template-columns:minmax(0,1fr);gap:16px}#giorni{columns:1}.zod>div{grid-template-columns:minmax(0,1fr);gap:2px}.zod i{font-size:0}#comandi{display:grid;grid-template-columns:auto minmax(0,1fr) auto}#comandi select{width:100%}#punto{grid-column:1/3}#comandi{grid-template-columns:64px minmax(0,1fr) minmax(0,1fr)}#quando{grid-column:2/4}#adesso:not([hidden]){grid-row:1;grid-column:3;justify-self:end}#adesso:not([hidden])~#quando,#quando:has(+#adesso:not([hidden])){grid-column:2/3}}
+@media(max-width:480px){#dice b{font-size:30px}#quando{font-size:20px}}
+@media(max-height:640px){#quando{font-size:20px}#tempo{height:42px}}
+</style></head><body>
+<main>
+<div id="app"><h1>Cielo e calendario</h1>
+<div id="palco"><svg id="mappa" role="img" aria-label="Mappa del cielo" viewBox="-966 -966 1932 1932"></svg><canvas id="tela" tabindex="0" role="application" aria-label="Videocamera nello spazio. Frecce per girare, più e meno per avvicinarsi, W A S D per volare, Q ed E per scendere e salire."></canvas>
+<div id="dice" role="status"><i></i><b></b><span></span></div>
+<button id="o-apri" aria-expanded="false" aria-controls="opzioni">Opzioni</button></div>
+<div id="banco"><div id="comandi"><button id="gioca" aria-label="Avvia"></button><div id="quando"></div><button id="adesso" hidden>Adesso</button><select id="punto" aria-label="Punto di vista"></select><select id="cosa" aria-label="Periodo o simulazione"></select></div>
+<div id="tempo"><canvas id="linea"></canvas><i id="cursore"></i><input type="range" id="corsa" min="0" max="10000" step="1" aria-label="Istante nel periodo"></div></div>
+<aside id="opzioni" hidden aria-label="Opzioni"><div class="row"><h2>Opzioni</h2><button id="o-chiudi">Chiudi</button></div>
+<h3>Calendario</h3><select id="sc" aria-label="Calendario"></select>
+<h3>Coni dalla Terra</h3><div class="row" id="coni-voci"></div><div class="key" id="chiave2" style="margin-top:10px"></div>
+<h3>Vai a una data</h3><input type="date" id="data" aria-label="Data" min="1700-01-02" max="2199-12-31">
+<h3>Luogo</h3><select id="luogo" aria-label="Luogo"></select><p class="soft" id="gps" role="status" style="margin:4px 0 0;font-size:15px"></p>
+<div class="row" id="libero" style="margin-top:8px"><label>Latitudine<input id="lat" type="number" min="-89" max="89" step="0.01"></label><label>Longitudine est<input id="lon" type="number" min="-180" max="180" step="0.01"></label><label>Fuso orario<input id="fuso" list="fusi" spellcheck="false"><datalist id="fusi"></datalist></label></div>
+<h3>Periodo a scelta</h3><div class="row fine"><label>Dal<input type="datetime-local" id="p-da" min="1700-01-02T00:00" max="2199-12-31T00:00"></label><label>Al<input type="datetime-local" id="p-al" min="1700-01-02T00:00" max="2199-12-31T00:00"></label><button id="p-via">Simula</button></div><p id="p-msg" role="status" style="margin:6px 0 0"></p>
+<h3>Velocità</h3><select id="svelto" aria-label="Velocità"><option value="0">Tempo reale</option><option value="0.5">Metà</option><option value="1" selected>Normale</option><option value="2">Doppia</option><option value="4">Quadrupla</option></select>
+<details><summary>Videocamera</summary><p class="soft" id="c-dove"></p><h3>Guarda verso</h3><select id="c-guarda" aria-label="Guarda verso"></select>
+<h3>Scia di</h3><div class="row" id="scie"></div>
+<h3>Mostra</h3><div class="row" id="opz"></div>
+<h3>Vola</h3><div class="row" id="volo"></div></details></aside>
+</div>
+<section id="s-ora" class="band due"><div><h2>In questo momento</h2><p id="cielo" class="soft"></p><div id="stato"></div></div><div><h2>Eventi del giorno</h2><ul class="eventi" id="eventi"></ul></div></section>
+<section class="band tint"><h2>Dove passano i confini</h2><p class="soft">Stesso cielo, confini diversi. Longitudine eclittica della data, da 0° a 360°. La linea scura è la Luna.</p><div class="zod" id="zod"></div>
+<details id="dornach"><summary>Inserisci i confini di Dornach</summary><p>Non ho trovato una tabella pubblica dei confini usati dallo Sternkalender. Copia dalla tua edizione l’inizio di ogni costellazione in gradi: resta salvato solo in questo browser. Lascia vuoto Ofiuco se non è separato.</p><div id="campi"></div><div class="row"><label>I gradi sono riferiti a<select id="quadro"><option value="data">equinozio della data</option><option value="stelle">stelle (J2000)</option></select></label><button id="salva">Usa questi confini</button><button id="togli">Svuota</button></div><p id="msg" role="status"></p></details></section>
+
+<section id="s-mese" class="band"><h2 id="titolo-mese"></h2>
+<div class="row"><label>Sopra<select id="sa"></select></label><label>Sotto<select id="sb"></select></label><button id="mp">Mese prima</button><button id="md">Mese dopo</button></div>
+<div style="display:flex;flex-wrap:wrap;gap:10px 40px;margin:16px 0" id="misure"></div>
+<div class="key" id="chiave"></div><div id="giorni"></div></section>
+
+<section id="s-foglio" class="band tint"><h2>Foglio del mese</h2><p>Alla maniera dei fogli di Hof Grub, ricalcolato per il luogo e il fuso scelti. Verde: trigoni e opposizioni, che quei fogli consigliano per la semina. Rosso: congiunzioni, quadrature e nodo lunare, che sconsigliano. L’ora della costellazione è quella d’ingresso della Luna.</p><div class="scroll" tabindex="0" role="region" aria-label="Foglio del mese"><table id="foglio"></table></div></section>
+
+<section class="band"><h2>Quanto fidarsi</h2><p>Tutto è calcolato nel browser, niente è copiato da calendari stampati. Le regole di Thun e di Hof Grub sono state ricavate misurando i loro calendari, non sono formule pubblicate dagli autori. La videocamera usa distanze e grandezze vere: i corpi lontani restano puntini, ingranditi quanto basta per vederli. Nella carta ogni pianeta ha la direzione esatta e la distanza in una scala sua: Sole, Mercurio, Venere e Marte condividono la stessa.</p><p>Solo Thun ha pause, trigoni e apogeo: per gli altri sistemi l’organo segue la costellazione della Luna, con gli abbinamenti di Thun. I segni tropicali e le parti uguali servono da confronto.</p><p class="soft">Posizioni: Astronomy Engine (MIT). Stelle e figure: d3-celestial (BSD).</p></section>
+</main>
+<script src="lib/astronomy-2.1.19.min.js"></script><script src="nucleo.js"></script><script src="stelle.js"></script><script src="camera.js"></script><script src="scena.js"></script><script src="pagina.js"></script>
+</body></html>
