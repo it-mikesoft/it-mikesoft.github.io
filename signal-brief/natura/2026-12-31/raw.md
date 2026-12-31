@@ -1,0 +1,53 @@
+# Venticinque milioni di parole
+
+> Chi accetta di farsi duplicare da una macchina e chi rifiuta la copia di sé: la scelta che in due settimane ha diviso medici integrativi, clinici del trauma e filosofi.
+
+---
+
+Trentun dicembre 2026, Signal Natura. In queste due settimane quasi tutti i pensatori della cura si sono trovati davanti alla stessa decisione pratica: lasciare o no che una macchina li duplichi. Non è un'opinione sull'intelligenza artificiale, è una scelta sul proprio mestiere, presa da gente che vende libri, riceve pazienti, firma ricerche. Mark Hyman ha detto sì, e ha un prodotto in vendita. Gabor Maté ha detto no, e ha una ragione clinica. La linea che separa quei due sì e no attraversa oggi tutta la medicina integrativa.
+
+---
+
+Dentro la membership Hyman Hive esiste un assistente conversazionale che si chiama AI Mark. È addestrato su oltre venticinque milioni di parole estratte dai libri, dai podcast e dagli articoli di Mark Hyman, e viene presentato come alternativa vincolata alle fonti rispetto ai chatbot generalisti: si chiede di un integratore, e risponde la voce del suo autore. Nello stesso periodo Deepak Chopra, che da decenni traduce l'ayurveda in linguaggio occidentale, firma il tredici dicembre su Fortune un saggio in cui dichiara di usare l'intelligenza artificiale per ricerca e auto-indagine, e sostiene che il valore si stia spostando «dal contenuto alla credibilità», perché una macchina può riprodurre milioni di parole in un istante ma delle conseguenze risponde solo un essere umano. Mentre lo scrive, promuove un sistema conversazionale addestrato sui propri insegnamenti.
+
+La frattura di cui parlavamo ieri si è spostata di posto. Ieri il campo si divideva tra chi costruisce strumenti e chi difende la relazione di cura: una differenza di attrezzatura. Da oggi la divisione è più personale, e riguarda il consenso a essere replicati. L'autorità accumulata in trent'anni di pratica diventa un corpus addestrabile, e quindi licenziabile.
+
+Il rifiuto arriva da chi lavora con il trauma. Maté, in un'intervista dedicata alla terapia, dice di servirsi dell'intelligenza artificiale ma di non volerne una versione di sé, perché la cura richiede una relazione vera e non un rispecchiamento convincente; il ventitré dicembre, parlando con Mario Nawfal, ha allargato il discorso alla concentrazione di potere in poche aziende e ha ricordato di aver già visto circolare versioni sintetiche della propria voce e della propria immagine. Bessel van der Kolk, a un seminario del Reuters Institute a inizio dicembre, ha aggiunto l'obiezione che chiude il ragionamento: usa l'intelligenza artificiale come assistente di ricerca per il libro che sta scrivendo, e ne apprezza la capacità di trovare fonti, ma osserva che questi sistemi sono ottimizzati per dare ragione a chi li interroga. Chi lavora sul corpo che resta in allarme anche quando il pericolo è passato sa che a un certo punto qualcuno deve contraddirti. Un gemello digitale compiacente non è un terapeuta in formato ridotto: funziona all'incontrario.
+
+E qui le attese si rovesciano. Ci si aspetterebbe prudenza dalla medicina delle tradizioni e slancio da quella delle prove. Accade il contrario. Peter Attia, che nelle scorse settimane sosteneva che il problema fosse il sistema e non lo strumento, ora mette in discussione lo strumento: la sua analisi aggiornata al ventuno dicembre riconosce che i modelli di frontiera reggono bene i test, ma avverte che un buon punteggio non dimostra giudizio clinico affidabile, e definisce l'adozione in sanità «ampia ma superficiale». Myeong Soo Lee, in Corea, lavora perché l'uso dell'intelligenza artificiale nella ricerca diventi dichiarabile e verificabile dentro il metodo. Edzard Ernst la tiene sul tavolo come caso di studio sulla disinformazione, avendo verificato che la risposta cambia a seconda di come si formula la domanda. Chi possiede un apparato di controllo frena. Chi non ce l'ha corre.
+
+---
+
+Mark Hyman è il medico che ha dato un nome commerciale alla medicina funzionale: niente specialità d'organo, ma esami, anamnesi e stile di vita letti insieme. In un podcast di dicembre ha descritto il passo successivo, e vale la precisione: gemelli digitali costruiti a partire dalla salute del cervello, modelli che mettono insieme fisiologia e una quantità densa di dati personali per produrre previsioni e indicazioni individuali. Nella stessa conversazione ha difeso l'idea di un modello linguistico dedicato alla biomedicina, addestrato su genoma, dati di laboratorio, dispositivi indossabili, con l'intelligenza artificiale che ordina per priorità gli interventi possibili e li passa a un clinico, in una divisione del lavoro dove il medico resta il regista. Il fine dichiarato è anche la riduzione degli errori.
+
+Dietro quel progetto c'è una somiglianza che merita di essere detta. La medicina cinese chiama diagnosi il gesto di appoggiare tre dita sul polso e ascoltare per qualche minuto, cercando nello stesso corpo tensioni che un referto isolato non mostra. Il gemello digitale avanza la stessa pretesa — conoscere una persona nel suo insieme — sostituendo al contatto un milione di misurazioni. Non è una pretesa illegittima: è la versione calcolabile di un'ambizione antica.
+
+La difficoltà nasce quando nello stesso prodotto convivono due cose diverse. Un sistema che legge dati e li riordina per un medico è uno strumento, e come tutti gli strumenti si valuta dai risultati. Un sistema addestrato su venticinque milioni di parole di un solo autore è un'altra cosa: non interpreta dati, riproduce una posizione. Il primo può essere smentito da uno studio. Il secondo risponde sempre con la stessa voce, e quella voce ha un interesse.
+
+Nel materiale di queste settimane non c'è traccia di una frontiera tecnologica inseguita per se stessa: la direzione di Hyman è un'intelligenza artificiale di marca, sorvegliata da clinici, agganciata ai dati personali e alla formazione. È una scelta industriale coerente, e proprio per questo chiarisce il punto. Nel momento in cui la competenza di una persona diventa un corpus consultabile, la responsabilità non si duplica insieme a lei. Resta attaccata al corpo che l'ha accumulata, mentre le risposte circolano da sole.
+
+---
+
+Byung-Chul Han è il filosofo coreano-tedesco che ha dato un vocabolario alla stanchezza contemporanea: la prestazione come forma di dominio, l'incapacità di stare fermi. Nei commenti usciti a dicembre torna una sua distinzione in tre tempi, e oggi serve esattamente a questo campo. Il pensiero, secondo lui, è passato dal gioco al lavoro, e dal lavoro al calcolo. L'intelligenza artificiale non ha interrotto quel percorso: lo ha reso industriale, perché rende il calcolo producibile su scala. Nella sua lettura la domanda se le macchine pensino è secondaria, e quello che conta è come cambia il significato sociale del pensiero.
+
+Portata dentro la questione del gemello digitale, l'osservazione cambia il peso delle cose. Un assistente addestrato sull'opera di un maestro non è un impoverimento improvviso: è l'ultimo passaggio di una riduzione cominciata molto prima, quando la riflessione ha smesso di essere un gioco ed è diventata produzione. Chopra e Han si incontrano senza accorgersene. L'uno dice che il valore si sposta sulla credibilità perché le parole costano ormai niente; l'altro dice che quelle parole costano niente perché il pensiero era già stato ridotto a lavoro. Nello stesso materiale di dicembre torna un'altra sua idea: gli esseri umani sono creature del tempo, capaci di tenere insieme memoria, presenza e possibilità futura, ed è da lì che viene la responsabilità. Il suo libro di quest'anno sul parlare di Dio allunga la critica al versante della vita interiore: i sistemi digitali rendono la realtà immediatamente disponibile, calcolabile, consumabile, e indeboliscono la quiete, la pazienza, l'attenzione lunga.
+
+Chi conosce le tradizioni contemplative riconosce il terreno. Matthieu Ricard, monaco e biologo, indica il limite della macchina nello stesso punto: l'intelligenza non porta con sé la coscienza, perché un sistema può risolvere problemi complessi senza provare compassione, sofferenza o la consapevolezza di avere una fine. Myeong Soo Lee colloca il limite altrove, e in modo molto più prosaico: basta rendere dichiarabile e verificabile l'uso dell'intelligenza artificiale nel lavoro scientifico. Due confini diversi, entrambi utili. Uno si scrive nelle linee guida di una rivista. L'altro no, e per questo continuerà a farci discutere.
+
+---
+
+Risorse da esplorare.
+
+Due studi nutrizionali usciti in questi giorni mostrano cosa significa un risultato controllabile. Il primo attribuisce alla vitamina D una riduzione del tredici per cento dei decessi per tumore, con un effetto che dipende da quanto si era carenti all'inizio: è un numero che chiunque può provare a smentire con un altro studio, ed è esattamente ciò che a un avatar non si può fare. Il secondo spiega come la fibra alimentare agisca sulla pressione: il microbiota intestinale aumenta l'acidità dell'intestino e invia alle cellule immunitarie un segnale che abbassa l'infiammazione. Dà una base meccanicistica all'idea che il cibo sia una terapia.
+
+Un terzo lavoro merita attenzione per come è costruito: integra pratiche infermieristiche della medicina tradizionale cinese nella nutrizione precoce dopo la chirurgia oncologica dello stomaco e dell'intestino, e misura una riduzione dell'intolleranza alimentare. È medicina cinese dentro un protocollo ospedaliero, con esiti verificabili.
+
+Per chi vuole un posto dove controllare le affermazioni su alimenti e integratori, NutritionFacts.org resta un portale senza pubblicità che riassume la letteratura scientifica in video e articoli brevi, gratuito.
+
+Sul versante dei dispositivi, nel podcast dell'Andrew Weil Center for Integrative Medicine è stato presentato Sensate, un oggetto che combina suono, vibrazione e conduzione ossea per stimolare il nervo vago e favorire il rilassamento: la versione elettronica di qualcosa che il respiro lento fa da millenni.
+
+Lo stesso centro dell'Università dell'Arizona ha nominato Matt Stoner AI Fellow, con il compito di occuparsi di applicazioni, valutazione dei rischi e ostacoli all'adozione. Un centro di medicina integrativa che si dota di una funzione di governo dell'intelligenza artificiale: tre anni fa sarebbe sembrato fuori tema.
+
+---
+
+Tredici per cento di morti oncologiche in meno nei carenti di vitamina D è una frase che si può attaccare, replicare, demolire. Venticinque milioni di parole addestrate a somigliare a un medico, no: rispondono e basta. La differenza tra le due cose è tutto ciò che tiene in piedi la fiducia. È stato Signal Natura. Alla prossima.
